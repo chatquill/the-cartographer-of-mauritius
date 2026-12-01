@@ -39,7 +39,20 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"materials": {
+"pachira_aquatica_01_bark": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/plants/pachira/pachira_aquatica_01_bark_var.tres",
+"use_external/path": "res://assets/plants/pachira/pachira_aquatica_01_bark_var.tres"
+},
+"pachira_aquatica_01_leaves": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/plants/pachira/pachira_aquatica_01_leaves_var.tres",
+"use_external/path": "res://assets/plants/pachira/pachira_aquatica_01_leaves_var.tres"
+}
+}
+}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
 gltf/texture_map_mode=1

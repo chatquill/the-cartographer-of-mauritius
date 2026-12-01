@@ -35,6 +35,14 @@ PLANTS = {
     # Same canopy tree with buttress roots and hanging lianas (dense forest).
     "jacaranda_jungle": ("jacaranda_tree", "tree", [(9000, 0.012, 14000, 9.5), (2500, 0.003, 3500, 19.0), (800, 0.0008, 0, 36.0), (200, 0.00015, 0, 80.0)]),
     "tree_small": ("tree_small_02", "tree", [(4000, 0.014, 6000, 8.5), (1200, 0.0035, 1500, 17.0), (400, 0.0009, 0, 33.0), (120, 0.00018, 0, 75.0)]),
+    # Solid props (rocks, logs): triangle targets per LOD; decimation suits them well.
+    "boulder_a": ("namaqualand_boulder_02", "solid", [3000, 900, 260, 70]),
+    "boulder_b": ("namaqualand_boulder_04", "solid", [3000, 900, 260, 70]),
+    "boulder_c": ("namaqualand_boulder_05", "solid", [3000, 900, 260, 70]),
+    "rock_cluster": ("namaqualand_rocks_01", "solid", [4000, 1200, 300, 80]),
+    "log": ("dead_tree_trunk", "solid", [3500, 1000, 250, 60]),
+    "branches": ("dry_branches_medium_01", "solid", [5000, 1500, 400]),
+    "stump": ("tree_stump_01", "solid", [2500, 800, 200, 50]),
     "pachira": ("pachira_aquatica_01", "plant", [(0.5, 1.3), (0.15, 2.2), (0.05, 3.8)]),
     "fern": ("fern_02", "plant", [(1.0, 1.0), (0.45, 1.4), (0.15, 2.4)]),
     "calathea": ("calathea_orbifolia_01", "plant", [(1.0, 1.0), (0.4, 1.5), (0.12, 2.6)]),
@@ -356,6 +364,12 @@ def build(name, asset, kind, lods):
         for o in [src, trunk, leaves, twigs]:
             if o:
                 bpy.data.objects.remove(o)
+    elif kind == "solid":
+        for lod, target in enumerate(lods):
+            o = duplicate(src)
+            decimate_to(o, target)
+            results.append(join([o], f"{pretty}LOD{lod}"))
+        bpy.data.objects.remove(src)
     else:
         for lod, (keep, max_scale) in enumerate(lods):
             results.append(join([thin_islands(duplicate(src), keep, max_scale, rng)], f"{pretty}LOD{lod}"))

@@ -29,10 +29,10 @@
  {
   "id": 3,
   "name": "rock",
-  "asset": "rock_face_03",
+  "asset": "cliff_side",
   "albedo": "rock_albedo_height.png",
   "normal": "rock_normal_rough.png",
-  "source": "https://polyhaven.com/a/rock_face_03",
+  "source": "https://polyhaven.com/a/cliff_side",
   "license": "CC0"
  },
  {
@@ -47,10 +47,10 @@
  {
   "id": 5,
   "name": "river_stones",
-  "asset": "rocky_terrain_02",
+  "asset": "river_small_rocks",
   "albedo": "river_stones_albedo_height.png",
   "normal": "river_stones_normal_rough.png",
-  "source": "https://polyhaven.com/a/rocky_terrain_02",
+  "source": "https://polyhaven.com/a/river_small_rocks",
   "license": "CC0"
  },
  {
@@ -60,6 +60,15 @@
   "albedo": "leaf_litter_albedo_height.png",
   "normal": "leaf_litter_normal_rough.png",
   "source": "https://polyhaven.com/a/forest_leaves_02",
+  "license": "CC0"
+ },
+ {
+  "id": 7,
+  "name": "laterite",
+  "asset": "red_laterite_soil_stones",
+  "albedo": "laterite_albedo_height.png",
+  "normal": "laterite_normal_rough.png",
+  "source": "https://polyhaven.com/a/red_laterite_soil_stones",
   "license": "CC0"
  }
 ]

@@ -20,10 +20,11 @@ const TEXTURES := [
 	[0, "sand", 0.12, Color(1.0, 0.97, 0.92), 1.4],
 	[1, "grass", 0.18, Color(0.86, 0.95, 0.74), 1.6],
 	[2, "forest_floor", 0.2, Color(0.82, 0.8, 0.7), 1.8],
-	[3, "rock", 0.06, Color(0.82, 0.82, 0.8), 2.0],
+	[3, "rock", 0.05, Color(0.55, 0.55, 0.56), 2.2],  # cliff_side, darkened toward basalt
 	[4, "mud", 0.15, Color(0.85, 0.82, 0.75), 1.6],
 	[5, "river_stones", 0.12, Color(1, 1, 1), 1.8],
 	[6, "leaf_litter", 0.22, Color(0.9, 0.86, 0.78), 1.8],
+	[7, "laterite", 0.16, Color(0.95, 0.9, 0.86), 1.8],
 ]
 const DETILING_ROTATION := 0.35
 const DETILING_SHIFT := 0.4

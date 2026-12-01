@@ -1,0 +1,391 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "RockClusterLOD0"
+  },
+  {
+   "mesh": 1,
+   "name": "RockClusterLOD1"
+  },
+  {
+   "mesh": 2,
+   "name": "RockClusterLOD2"
+  },
+  {
+   "mesh": 3,
+   "name": "RockClusterLOD3"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "namaqualand_rocks_02",
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 2
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "RockClusterLOD0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "RockClusterLOD1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "RockClusterLOD2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "RockClusterLOD3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "indices": 15,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "mimeType": "image/jpeg",
+   "name": "namaqualand_rocks_01_nor_gl_1k",
+   "uri": "textures/namaqualand_rocks_01_nor_gl_1k.jpg"
+  },
+  {
+   "mimeType": "image/jpeg",
+   "name": "namaqualand_rocks_01_diff_1k",
+   "uri": "textures/namaqualand_rocks_01_diff_1k.jpg"
+  },
+  {
+   "mimeType": "image/png",
+   "name": "namaqualand_rocks_01_arm_1k",
+   "uri": "textures/namaqualand_rocks_01_arm_1k.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2662,
+   "max": [
+    0.09668680280447006,
+    0.1514960676431656,
+    0.10805891454219818
+   ],
+   "min": [
+    -1.3536598682403564,
+    -0.0016312197549268603,
+    -0.107699453830719
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2662,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2662,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 11997,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 935,
+   "max": [
+    0.09668680280447006,
+    0.14856994152069092,
+    0.10715778172016144
+   ],
+   "min": [
+    -1.3535239696502686,
+    -0.003055260516703129,
+    -0.10729348659515381
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 935,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 935,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 3600,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 318,
+   "max": [
+    0.09507402032613754,
+    0.14122238755226135,
+    0.10529377311468124
+   ],
+   "min": [
+    -1.350673794746399,
+    0.0021152643021196127,
+    -0.10622645169496536
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 318,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 318,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 900,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 131,
+   "max": [
+    0.08718979358673096,
+    0.1291555017232895,
+    0.10505373030900955
+   ],
+   "min": [
+    -1.3376299142837524,
+    0.002584500005468726,
+    -0.1068175658583641
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 131,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 131,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "componentType": 5123,
+   "count": 240,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 31944,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 31944,
+   "byteOffset": 31944,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 21296,
+   "byteOffset": 63888,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 23994,
+   "byteOffset": 85184,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 11220,
+   "byteOffset": 109180,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 11220,
+   "byteOffset": 120400,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 7480,
+   "byteOffset": 131620,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 7200,
+   "byteOffset": 139100,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3816,
+   "byteOffset": 146300,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3816,
+   "byteOffset": 150116,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 2544,
+   "byteOffset": 153932,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1800,
+   "byteOffset": 156476,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1572,
+   "byteOffset": 158276,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1572,
+   "byteOffset": 159848,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1048,
+   "byteOffset": 161420,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 480,
+   "byteOffset": 162468,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 162948,
+   "uri": "rock_cluster.bin"
+  }
+ ]
+}

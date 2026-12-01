@@ -98,3 +98,35 @@ def test_world_utm_round_trip():
 def test_world_box_fits_terrain3d_limits():
     (x0, x1), (z0, z1) = config.REGION_X_RANGE, config.REGION_Z_RANGE
     assert -16 <= x0 and x1 <= 15 and -16 <= z0 and z1 <= 15
+
+
+def test_steep_open_ground_shows_laterite():
+    h = np.tile(np.arange(64, dtype=np.float32) * 2.4, (64, 1)) + 60.0  # ~31 degrees
+    land = np.ones_like(h, dtype=bool)
+    base, overlay, blend = control.decode(control.paint(h, land, _masks(h.shape)))
+    lat = control.TEX["laterite"]
+    assert ((base == lat) | ((overlay == lat) & (blend > 60))).mean() > 0.3
+
+
+def test_hollows_get_mud():
+    h = np.full((64, 64), 40.0, dtype=np.float32)
+    h[28:36, 28:36] = 36.0  # a 4 m deep hollow
+    land = np.ones_like(h, dtype=bool)
+    masks = _masks(h.shape)
+    masks["forest"][:] = True
+    _, overlay, blend = control.decode(control.paint(h, land, masks))
+    assert (overlay[30:34, 30:34] == control.TEX["mud"]).all()
+    assert (blend[30:34, 30:34] > 100).all()
+
+
+def test_colour_map_darkens_wet_ground_and_varies():
+    h = np.full((64, 64), 20.0, dtype=np.float32)
+    land = np.ones_like(h, dtype=bool)
+    masks = _masks(h.shape)
+    masks["river"][:, :8] = True
+    rgba = control.colour(h, land, masks).view(np.uint8).reshape(64, 64, 4)
+    wet = rgba[:, :4, :3].astype(float).mean()
+    dry = rgba[:, 40:, :3].astype(float).mean()
+    assert wet < dry
+    assert rgba[..., :3].std() > 1.0
+    assert (rgba[:, :4, 3] < 128).all()  # wet ground is glossier (alpha < 0.5 = less rough)

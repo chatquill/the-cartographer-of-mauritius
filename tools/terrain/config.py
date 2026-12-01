@@ -63,10 +63,11 @@ TEXTURES = [
     (0, "sand", "coast_sand_01"),
     (1, "grass", "sparse_grass"),
     (2, "forest_floor", "forest_ground_04"),
-    (3, "rock", "rock_face_03"),
+    (3, "rock", "cliff_side"),
     (4, "mud", "brown_mud_leaves_01"),
-    (5, "river_stones", "rocky_terrain_02"),
+    (5, "river_stones", "river_small_rocks"),
     (6, "leaf_litter", "forest_leaves_02"),
+    (7, "laterite", "red_laterite_soil_stones"),
 ]
 TEXTURE_RES = "2k"
 

@@ -41,10 +41,20 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "materials": {
+"tree_small_02_branches": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/plants/tree_small/tree_small_02_branches_var.tres",
+"use_external/path": "res://assets/plants/tree_small/tree_small_02_branches_var.tres"
+},
 "tree_small_02_leaves": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://assets/plants/tree_small/tree_small_02_leaves_foliage.tres",
-"use_external/path": "res://assets/plants/tree_small/tree_small_02_leaves_foliage.tres"
+"use_external/fallback_path": "res://assets/plants/tree_small/tree_small_02_leaves_var.tres",
+"use_external/path": "res://assets/plants/tree_small/tree_small_02_leaves_var.tres"
+},
+"tree_small_02_trunk": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/plants/tree_small/tree_small_02_trunk_var.tres",
+"use_external/path": "res://assets/plants/tree_small/tree_small_02_trunk_var.tres"
 }
 }
 }

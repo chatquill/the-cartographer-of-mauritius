@@ -19,6 +19,7 @@ const TEX_ROCK := 3
 const TEX_MUD := 4
 const TEX_RIVER_STONES := 5
 const TEX_LEAF_LITTER := 6
+const TEX_LATERITE := 7
 
 ## Height of the canopy model (jacaranda) at scale 1, metres.
 const MODEL_HEIGHT := 18.0
@@ -108,7 +109,41 @@ const SPECIES := [
 		"scale": Vector2(0.9, 1.5), "height": Vector2(0.8, 700.0), "max_slope": 35.0,
 		"lods": [8.0, 25.0, 70.0], "shadow_impostor": 0, "shadows": false,
 	},
+	# Rocks and forest debris: placed by their own rules in the bake (ROCKS below), with
+	# collision for the big ones (game/world/prop_colliders.gd). Weights are unused.
+	{"name": "boulder_a", "scene": "res://assets/plants/boulder_a/boulder_a.gltf", "layer": "rock", "weights": {},
+		"scale": Vector2(1, 1), "height": Vector2(-10, 1000), "max_slope": 90.0, "lods": [40.0, 160.0, 900.0], "shadow_impostor": 0},
+	{"name": "boulder_b", "scene": "res://assets/plants/boulder_b/boulder_b.gltf", "layer": "rock", "weights": {},
+		"scale": Vector2(1, 1), "height": Vector2(-10, 1000), "max_slope": 90.0, "lods": [40.0, 160.0, 900.0], "shadow_impostor": 0},
+	{"name": "boulder_c", "scene": "res://assets/plants/boulder_c/boulder_c.gltf", "layer": "rock", "weights": {},
+		"scale": Vector2(1, 1), "height": Vector2(-10, 1000), "max_slope": 90.0, "lods": [40.0, 160.0, 900.0], "shadow_impostor": 0},
+	{"name": "log", "scene": "res://assets/plants/log/log.gltf", "layer": "debris", "weights": {},
+		"scale": Vector2(1, 1), "height": Vector2(-10, 1000), "max_slope": 90.0, "lods": [20.0, 60.0, 200.0], "shadow_impostor": 0, "shadows": false},
+	{"name": "stump", "scene": "res://assets/plants/stump/stump.gltf", "layer": "debris", "weights": {},
+		"scale": Vector2(1, 1), "height": Vector2(-10, 1000), "max_slope": 90.0, "lods": [20.0, 60.0, 200.0], "shadow_impostor": 0, "shadows": false},
 ]
+
+## Rock placement (the bake's rock pass), by terrain situation. size: scale range for the
+## boulder models (~1.5 m across at scale 1); share: chance per ROCK_SPACING cell.
+## Situations: scree under steep faces, ridge/summit outcrops, moderate slopes, riverbeds,
+## shore, forest floor clutter. Big rocks get collision (COLLIDE_ABOVE metres tall).
+const ROCK_SPACING := 5.0
+## Small stones, rock clusters and dry branches are not here: the runtime Litter layer
+## (game/world/undergrowth_scatter.gd) scatters them near the player.
+const ROCKS := {
+	"scree": {"share": 0.4, "size": Vector2(0.6, 2.4)},
+	"outcrop": {"share": 0.2, "size": Vector2(2.0, 5.5)},
+	"slope": {"share": 0.012, "size": Vector2(0.8, 2.2)},
+	"river": {"share": 0.12, "size": Vector2(0.6, 1.6)},
+	"shore": {"share": 0.03, "size": Vector2(0.6, 1.8)},
+}
+## Forest debris: logs, stumps and dry branches under forest, one chance per cell.
+const DEBRIS_SPACING := 11.0
+const DEBRIS_SHARE := 0.12
+const COLLIDE_ABOVE := 0.55
+## Mixes change from place to place: every tree species has its own noise field (this many
+## metres across) multiplying its weight.
+const PATCH_SIZE := 420.0
 
 
 static func ground_of(base_id: int, height: float) -> Ground:
@@ -117,6 +152,8 @@ static func ground_of(base_id: int, height: float) -> Ground:
 	match base_id:
 		TEX_LEAF_LITTER, TEX_FOREST_FLOOR:
 			return Ground.FOREST
+		TEX_LATERITE:
+			return Ground.OPEN
 		TEX_GRASS:
 			return Ground.OPEN
 		TEX_SAND:
@@ -137,7 +174,7 @@ static func species_index(species_name: String) -> int:
 
 
 ## Picks a species of `layer` for this ground, height and slope (roll in 0..1), or -1.
-static func pick_species(ground: Ground, height: float, slope_deg: float, roll: float, layer := "tree") -> int:
+static func pick_species(ground: Ground, height: float, slope_deg: float, roll: float, layer := "tree", mult := PackedFloat32Array()) -> int:
 	var total := 0.0
 	var allowed: Array[int] = []
 	for i in SPECIES.size():
@@ -146,7 +183,7 @@ static func pick_species(ground: Ground, height: float, slope_deg: float, roll: 
 			continue
 		if height < s["height"].x or height > s["height"].y or slope_deg > s["max_slope"]:
 			continue
-		var w: float = s["weights"].get(ground, 0.0)
+		var w: float = s["weights"].get(ground, 0.0) * (mult[i] if i < mult.size() else 1.0)
 		if w > 0.0:
 			allowed.append(i)
 			total += w
@@ -154,7 +191,7 @@ static func pick_species(ground: Ground, height: float, slope_deg: float, roll: 
 		return -1
 	var x := roll * total
 	for i in allowed:
-		x -= SPECIES[i]["weights"][ground]
+		x -= SPECIES[i]["weights"][ground] * (mult[i] if i < mult.size() else 1.0)
 		if x <= 0.0:
 			return i
 	return allowed[-1]
@@ -175,7 +212,7 @@ static func mesh_asset(index: int) -> Terrain3DMeshAsset:
 	for lod in lods.size():
 		ma.set_lod_range(lod, lods[lod])
 	ma.last_lod = lods.size() - 1
-	ma.last_shadow_lod = mini(2, lods.size() - 1)
+	ma.last_shadow_lod = mini(1 if s["layer"] == "rock" else 2, lods.size() - 1)
 	ma.shadow_impostor = s["shadow_impostor"]
 	ma.fade_margin = 6.0
 	if not s.get("shadows", true):

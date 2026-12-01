@@ -16,6 +16,36 @@ Nothing is hand-placed: trees, undergrowth and grass all follow rules driven by 
 
 Ground types and their densities are in one place each: `vegetation_catalog.gd` (trees) and the `density_*` exports on the `Undergrowth` and `Grass` nodes of a level.
 
+## Variation: nothing copy-pasted (no extra draw calls)
+
+All variation comes from per-instance data the GPU already has (the instance transform) or from shaders; no extra meshes, materials or draw calls.
+
+| What | How |
+| --- | --- |
+| Colour of every tree, shrub, grass clump, rock | `game/world/foliage/variation.gdshaderinc`: hue / saturation / brightness from a hash of the instance position |
+| Dry, yellowing, sparse or dead individuals | foliage shader: ~5% fully dry (straw-brown, gappy), ~18% partly yellowing, ~12% sparse crowns (noise holes) |
+| Different silhouettes from one model | crown warp in the vertex shader (bark and leaves share it so they stay attached), plus per-axis scale (x/z 0.85–1.15, y 0.85–1.2) and up to ~4° lean in the bake |
+| Patchy species mixes | every tree species has its own 420 m noise field multiplying its weight (`PATCH_SIZE`); undergrowth and grass the same at 35 m / 22 m |
+| Ground colour | Terrain3D colour map from `tools/terrain/control.py colour()`: wet ground (rivers, marsh, hollows, low land) darker, greener and glossier; slopes paler and redder; high ground cooler; two scales of noise |
+
+Shader materials are wired into the plant models by `tools/assets/foliage_materials.py` (leaves → `foliage.gdshader`, trunks → `bark.gdshader`, rocks and logs → `rock.gdshader`).
+
+## Rocks, cliffs and forest debris
+
+| What | Rule (bake, `ROCKS` in the catalogue) |
+| --- | --- |
+| Scree and boulder fields | slopes ≥ 18° next to a face steeper than 45°; dense, 0.4–2.2 m |
+| Outcrops on ridges and summits | above 120 m, ≥ 3 m higher than the surroundings; 2–5.5 m (house-sized at the top end) |
+| Scattered stones | slopes 12°+ elsewhere |
+| Riverbeds and stream banks | river gravel or low mud ground |
+| Shore | sand ground |
+| Forest floor clutter, logs, stumps, dry branches | leaf-litter ground, slope < 30° |
+| Cliff faces (≥ 45°) | no loose rocks; the ground shows `cliff_side` rock, darkened toward basalt, with Terrain3D's side projection so it does not stretch |
+
+Rocks are three Poly Haven boulder scans and a small-rock cluster, shaded as dark weathered basalt with moss on top faces (more on low wet ground) and lichen higher up. Big rocks (> 0.55 m showing), logs and stumps have collision: the bake writes `<scene>_colliders.bin` and `game/world/prop_colliders.gd` builds convex shapes in 64 m cells near the player.
+
+Ground textures (Terrain3D ids, `tools/terrain/config.py`): sand, grass, forest floor (dirt), rock (`cliff_side`), mud, river gravel (`river_small_rocks`), leaf litter, red laterite soil (`red_laterite_soil_stones`). Laterite shows on worn slopes (20°+) and ridges; mud fills hollows (≥ 1.2 m below the local average) and lines rivers and marsh.
+
 ## Native 1598 flora and the stand-ins used
 
 Realistic CC0 models of Mauritian species do not exist, so each native plant from `data/species.json` is played by the closest-looking free model. Nothing obviously foreign (no pines, eucalyptus, cane).
@@ -45,7 +75,8 @@ From the repo root:
 3. `"C:/Program Files/Blender Foundation/Blender 5.3/blender.exe" -b -P tools/assets/build_palm.py` — the procedural coastal palm; `build_procedural.py` — pandanus, tree fern and the hero-tree roots.
 4. `godot --headless --path game --import`, then `python tools/assets/fix_imports.py` (textures: VRAM-compressed with mipmaps) and `python tools/assets/foliage_materials.py` (wind-swaying leaf materials wired into the glTF imports), then `--import` again.
 5. Grass: `godot --headless --path game -s res://world/grass/build_grass.gd` (on a fresh checkout: run, `--import`, run again so the material links the texture).
-6. Rebuild the terrain scene (it writes the mesh assets from the catalogue): `godot --headless --path game -s res://terrain/tools/build_grand_port_scene.gd`. Baked instances survive this; only re-importing terrain data wipes them.
+6. Rocks and debris are built by the same `build_lods.py` ("solid" kind: plain decimation).
+7. Rebuild the terrain scene (it writes the mesh assets from the catalogue): `godot --headless --path game -s res://terrain/tools/build_grand_port_scene.gd`. Baked instances survive this; only re-importing terrain data wipes them.
 
 ## Re-bake for a new terrain extent (e.g. the whole island)
 
@@ -57,7 +88,7 @@ From the repo root:
    - Clearings (camps, survey points) are the `CLEARINGS` list at the top of the bake script; add the island's camps and cairns there.
    - Do not re-save the assets `.tres` from a headless script other than the scene builder: headless Terrain3D drops its texture list when saving.
 3. In the level scene, point the `Undergrowth` and `Grass` nodes' `mask_bounds` at the new extent (they also read the painted ground, so nothing else changes).
-4. The bake also writes `<scene>_hero_trees.json`; point the level's `HeroTrees` node at it.
+4. The bake also writes `<scene>_hero_trees.json` and `<scene>_colliders.bin`; point the level's `HeroTrees` and `PropColliders` nodes at them.
 5. Expect the counts to scale with land area: Grand Port (about 100 km² of land) bakes about 1.6 million trees and shrubs (about 90 MB of region data) and 91 hero trees. The whole island (~2,000 km²) would be ~20x that; check memory and disk before committing (see `docs/research/terrain-memory-test.md`), and consider a lower `SPACING` density away from the player's early regions if it is too much.
 
 ## Performance notes (RTX 4060, 1080p)

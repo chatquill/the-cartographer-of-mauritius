@@ -41,10 +41,20 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "materials": {
+"jacaranda_tree_branches": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/plants/jacaranda/jacaranda_tree_branches_var.tres",
+"use_external/path": "res://assets/plants/jacaranda/jacaranda_tree_branches_var.tres"
+},
 "jacaranda_tree_leaves": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://assets/plants/jacaranda/jacaranda_tree_leaves_foliage.tres",
-"use_external/path": "res://assets/plants/jacaranda/jacaranda_tree_leaves_foliage.tres"
+"use_external/fallback_path": "res://assets/plants/jacaranda/jacaranda_tree_leaves_var.tres",
+"use_external/path": "res://assets/plants/jacaranda/jacaranda_tree_leaves_var.tres"
+},
+"jacaranda_tree_trunk": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/plants/jacaranda/jacaranda_tree_trunk_var.tres",
+"use_external/path": "res://assets/plants/jacaranda/jacaranda_tree_trunk_var.tres"
 }
 }
 }

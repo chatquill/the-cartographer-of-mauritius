@@ -42,6 +42,8 @@ func _run(manifest_path: String, out_dir: String, heights_only: bool) -> int:
 		images[Terrain3DRegion.TYPE_HEIGHT] = _load_raw(tile_dir.path_join(reg.name + ".f32"), size)
 		if manifest.has_control and not heights_only:
 			images[Terrain3DRegion.TYPE_CONTROL] = _load_raw(tile_dir.path_join(reg.name + ".u32"), size)
+		if manifest.get("has_color", false) and not heights_only:
+			images[Terrain3DRegion.TYPE_COLOR] = _load_rgba(tile_dir.path_join(reg.name + ".c32"), size)
 		if images[Terrain3DRegion.TYPE_HEIGHT] == null:
 			return 1
 		var pos := Vector3(reg.world_x, 0.0, reg.world_z)
@@ -56,6 +58,15 @@ func _run(manifest_path: String, out_dir: String, heights_only: bool) -> int:
 	terrain.data.save_directory(out_dir)
 	print("saved %d regions to %s" % [terrain.data.get_region_count(), out_dir])
 	return 0
+
+
+## Colour map tiles: RGBA8 (R in the low byte), written by tools/terrain/control.py colour().
+func _load_rgba(path: String, size: int) -> Image:
+	var bytes := FileAccess.get_file_as_bytes(path)
+	if bytes.size() != size * size * 4:
+		push_error("bad colour tile %s (%d bytes)" % [path, bytes.size()])
+		return null
+	return Image.create_from_data(size, size, false, Image.FORMAT_RGBA8, bytes)
 
 
 ## Raw little-endian 32-bit tiles. Control tiles are uint32 bit fields stored in an RF image,

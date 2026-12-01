@@ -127,10 +127,9 @@ func _build_chunk(key: Vector2i, level: Node) -> Node3D:
 		for i in steps:
 			var p := origin + (Vector2(i, j) + Vector2(rng.randf(), rng.randf())) * spacing
 			var roll := rng.randf()
-			var pick := _pick(rng.randf() * _weight_total)
-			if patch_size > 0.0 and plants.size() == 2:
-				var n := 0.5 + 0.5 * _patch_noise.get_noise_2d(p.x, p.y)
-				pick = 1 if rng.randf() < smoothstep(0.35, 0.65, n) else 0
+			var pick := _pick_patchy(p, rng.randf()) if patch_size > 0.0 else _pick(rng.randf() * _weight_total)
+			var stretch := Vector3(rng.randf_range(0.8, 1.2), rng.randf_range(0.75, 1.3), rng.randf_range(0.8, 1.2))
+			var lean := Vector3(rng.randf_range(-0.12, 0.12), 0.0, rng.randf_range(-0.12, 0.12))
 			var s := rng.randf_range(scale_range.x, scale_range.y)
 			var yaw := rng.randf() * TAU
 			if roll > _density(p, level):
@@ -138,7 +137,8 @@ func _build_chunk(key: Vector2i, level: Node) -> Node3D:
 			var h := _ground(p, origin, grid, clearings)
 			if is_nan(h):
 				continue
-			per_plant[pick].append(Transform3D(Basis(Vector3.UP, yaw).scaled(Vector3.ONE * s), Vector3(p.x, h - 0.05, p.y)))
+			var basis := Basis.from_euler(lean) * Basis(Vector3.UP, yaw) * Basis.from_scale(stretch * s)
+			per_plant[pick].append(Transform3D(basis, Vector3(p.x, h - 0.05, p.y)))
 	var chunk := Node3D.new()
 	chunk.position = Vector3(origin.x + chunk_size * 0.5, 0.0, origin.y + chunk_size * 0.5)
 	add_child(chunk)
@@ -166,6 +166,24 @@ func _density(p: Vector2, level: Node) -> float:
 		VegetationCatalog.Ground.WET:
 			return density_wet
 	return 0.0
+
+
+## Each plant has its own noise field, so mixes change from patch to patch.
+func _pick_patchy(p: Vector2, roll: float) -> int:
+	var w := PackedFloat32Array()
+	var total := 0.0
+	for i in plants.size():
+		var base: float = weights[i] if i < weights.size() else 1.0
+		var n := 0.5 + 0.5 * _patch_noise.get_noise_3d(p.x, p.y, i * 97.0)
+		var wi := base * pow(n, 3.0) + base * 0.03
+		w.append(wi)
+		total += wi
+	var x := roll * total
+	for i in w.size():
+		x -= w[i]
+		if x <= 0.0:
+			return i
+	return w.size() - 1
 
 
 func _pick(x: float) -> int:

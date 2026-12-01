@@ -1,0 +1,391 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "StumpLOD0"
+  },
+  {
+   "mesh": 1,
+   "name": "StumpLOD1"
+  },
+  {
+   "mesh": 2,
+   "name": "StumpLOD2"
+  },
+  {
+   "mesh": 3,
+   "name": "StumpLOD3"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "tree_stump_01",
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 2
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "StumpLOD0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "StumpLOD1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "StumpLOD2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "StumpLOD3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "indices": 15,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "mimeType": "image/jpeg",
+   "name": "tree_stump_01_nor_gl_1k",
+   "uri": "textures/tree_stump_01_nor_gl_1k.jpg"
+  },
+  {
+   "mimeType": "image/jpeg",
+   "name": "tree_stump_01_diff_1k",
+   "uri": "textures/tree_stump_01_diff_1k.jpg"
+  },
+  {
+   "mimeType": "image/png",
+   "name": "tree_stump_01_arm_1k",
+   "uri": "textures/tree_stump_01_arm_1k.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1935,
+   "max": [
+    0.6389878392219543,
+    0.3774169683456421,
+    0.8296501040458679
+   ],
+   "min": [
+    -0.7856147289276123,
+    -0.19359225034713745,
+    -0.7602656483650208
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1935,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1935,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 7500,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 740,
+   "max": [
+    0.6383534073829651,
+    0.37155258655548096,
+    0.8296501040458679
+   ],
+   "min": [
+    -0.7905524969100952,
+    -0.19618776440620422,
+    -0.761386513710022
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 740,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 740,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 2397,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 263,
+   "max": [
+    0.642053484916687,
+    0.364857017993927,
+    0.8335390686988831
+   ],
+   "min": [
+    -0.7905524969100952,
+    -0.19813896715641022,
+    -0.7597535848617554
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 263,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 263,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 597,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 106,
+   "max": [
+    0.642053484916687,
+    0.33786582946777344,
+    0.8185945749282837
+   ],
+   "min": [
+    -0.7972810864448547,
+    -0.21552613377571106,
+    -0.7192050814628601
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 106,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 106,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "componentType": 5123,
+   "count": 150,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 23220,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 23220,
+   "byteOffset": 23220,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 15480,
+   "byteOffset": 46440,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 15000,
+   "byteOffset": 61920,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 8880,
+   "byteOffset": 76920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 8880,
+   "byteOffset": 85800,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 5920,
+   "byteOffset": 94680,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 4794,
+   "byteOffset": 100600,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3156,
+   "byteOffset": 105396,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3156,
+   "byteOffset": 108552,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 2104,
+   "byteOffset": 111708,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1194,
+   "byteOffset": 113812,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1272,
+   "byteOffset": 115008,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1272,
+   "byteOffset": 116280,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 848,
+   "byteOffset": 117552,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 300,
+   "byteOffset": 118400,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 118700,
+   "uri": "stump.bin"
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "BoulderALOD0"
+  },
+  {
+   "mesh": 1,
+   "name": "BoulderALOD1"
+  },
+  {
+   "mesh": 2,
+   "name": "BoulderALOD2"
+  },
+  {
+   "mesh": 3,
+   "name": "BoulderALOD3"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "boulder_02",
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 2
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "BoulderALOD0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "BoulderALOD1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "BoulderALOD2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "BoulderALOD3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "indices": 15,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "mimeType": "image/jpeg",
+   "name": "namaqualand_boulder_02_nor_gl_1k",
+   "uri": "textures/namaqualand_boulder_02_nor_gl_1k.jpg"
+  },
+  {
+   "mimeType": "image/jpeg",
+   "name": "namaqualand_boulder_02_diff_1k",
+   "uri": "textures/namaqualand_boulder_02_diff_1k.jpg"
+  },
+  {
+   "mimeType": "image/png",
+   "name": "namaqualand_boulder_02_arm_1k",
+   "uri": "textures/namaqualand_boulder_02_arm_1k.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2544,
+   "max": [
+    1.3453598022460938,
+    0.8189350366592407,
+    0.6218173503875732
+   ],
+   "min": [
+    -1.1711616516113281,
+    -0.057645272463560104,
+    -0.6075159907341003
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2544,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2544,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 9000,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 940,
+   "max": [
+    1.3524932861328125,
+    0.8178441524505615,
+    0.6249337792396545
+   ],
+   "min": [
+    -1.165164589881897,
+    -0.054348066449165344,
+    -0.5998683571815491
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 940,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 940,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 2700,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 383,
+   "max": [
+    1.344846487045288,
+    0.7985116243362427,
+    0.6148974895477295
+   ],
+   "min": [
+    -1.143922209739685,
+    -0.05166497454047203,
+    -0.6009888648986816
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 383,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 383,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 780,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 154,
+   "max": [
+    1.3006901741027832,
+    0.7653518319129944,
+    0.6052836179733276
+   ],
+   "min": [
+    -1.128757357597351,
+    -0.034513261169195175,
+    -0.6009888648986816
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 154,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 154,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "componentType": 5123,
+   "count": 210,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 30528,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 30528,
+   "byteOffset": 30528,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 20352,
+   "byteOffset": 61056,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 18000,
+   "byteOffset": 81408,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 11280,
+   "byteOffset": 99408,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 11280,
+   "byteOffset": 110688,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 7520,
+   "byteOffset": 121968,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 5400,
+   "byteOffset": 129488,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 4596,
+   "byteOffset": 134888,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 4596,
+   "byteOffset": 139484,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3064,
+   "byteOffset": 144080,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1560,
+   "byteOffset": 147144,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1848,
+   "byteOffset": 148704,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1848,
+   "byteOffset": 150552,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1232,
+   "byteOffset": 152400,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 420,
+   "byteOffset": 153632,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 154052,
+   "uri": "boulder_a.bin"
+  }
+ ]
+}

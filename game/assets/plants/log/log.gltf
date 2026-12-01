@@ -1,0 +1,391 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "LogLOD0"
+  },
+  {
+   "mesh": 1,
+   "name": "LogLOD1"
+  },
+  {
+   "mesh": 2,
+   "name": "LogLOD2"
+  },
+  {
+   "mesh": 3,
+   "name": "LogLOD3"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "dead_tree_trunk",
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 2
+    }
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "LogLOD0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "LogLOD1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "LogLOD2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "LogLOD3",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 12,
+      "NORMAL": 13,
+      "TEXCOORD_0": 14
+     },
+     "indices": 15,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "mimeType": "image/jpeg",
+   "name": "dead_tree_trunk_nor_gl_1k",
+   "uri": "textures/dead_tree_trunk_nor_gl_1k.jpg"
+  },
+  {
+   "mimeType": "image/jpeg",
+   "name": "dead_tree_trunk_diff_1k",
+   "uri": "textures/dead_tree_trunk_diff_1k.jpg"
+  },
+  {
+   "mimeType": "image/png",
+   "name": "dead_tree_trunk_arm_1k",
+   "uri": "textures/dead_tree_trunk_arm_1k.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2373,
+   "max": [
+    1.5101087093353271,
+    0.26072922348976135,
+    0.10636096447706223
+   ],
+   "min": [
+    -1.5383683443069458,
+    -0.02908199094235897,
+    -0.16862846910953522
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 2373,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 2373,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 10497,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 778,
+   "max": [
+    1.5094213485717773,
+    0.2512732744216919,
+    0.10641080141067505
+   ],
+   "min": [
+    -1.5383683443069458,
+    -0.029818056151270866,
+    -0.16646341979503632
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 778,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 778,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 3000,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 239,
+   "max": [
+    1.5085880756378174,
+    0.24071462452411652,
+    0.10786303877830505
+   ],
+   "min": [
+    -1.528582215309143,
+    -0.028527315706014633,
+    -0.17104139924049377
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 239,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 239,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 750,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 12,
+   "componentType": 5126,
+   "count": 81,
+   "max": [
+    1.5085880756378174,
+    0.21868464350700378,
+    0.09074408560991287
+   ],
+   "min": [
+    -1.5269540548324585,
+    -0.031661562621593475,
+    -0.15658648312091827
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 13,
+   "componentType": 5126,
+   "count": 81,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 14,
+   "componentType": 5126,
+   "count": 81,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 15,
+   "componentType": 5123,
+   "count": 180,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 28476,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 28476,
+   "byteOffset": 28476,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 18984,
+   "byteOffset": 56952,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 20994,
+   "byteOffset": 75936,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 9336,
+   "byteOffset": 96932,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 9336,
+   "byteOffset": 106268,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 6224,
+   "byteOffset": 115604,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 6000,
+   "byteOffset": 121828,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 2868,
+   "byteOffset": 127828,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 2868,
+   "byteOffset": 130696,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1912,
+   "byteOffset": 133564,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1500,
+   "byteOffset": 135476,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 972,
+   "byteOffset": 136976,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 972,
+   "byteOffset": 137948,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 648,
+   "byteOffset": 138920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 360,
+   "byteOffset": 139568,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 139928,
+   "uri": "log.bin"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://world/foliage/rock.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/plants/log/textures/dead_tree_trunk_diff_1k.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/plants/log/textures/dead_tree_trunk_nor_gl_1k.jpg" id="3"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/has_normal = true
+shader_parameter/basalt = 0.0
+shader_parameter/moss = 0.8

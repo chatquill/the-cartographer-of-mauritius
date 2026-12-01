@@ -23,6 +23,11 @@ HIGH_FROM, HIGH_FULL = 280.0, 520.0
 CLEARING_BELOW = 0.42
 # Low, wet ground near rivers and marsh gets mud mixed into the litter.
 WET_BELOW = 12.0
+# Worn ground: red-brown laterite soil shows through on slopes from LATERITE_FROM degrees.
+LATERITE_FROM, LATERITE_FULL = 20.0, 34.0
+# Hollows (ground this many metres below its surroundings) collect water: mud.
+HOLLOW_FROM, HOLLOW_FULL = 1.2, 3.0
+HOLLOW_RADIUS = 6  # vertices (24 m) for the local average
 
 
 def encode(base: np.ndarray, overlay: np.ndarray, blend: np.ndarray,
@@ -69,6 +74,15 @@ def value_noise(x: np.ndarray, z: np.ndarray, cell: float, seed: int) -> np.ndar
     return (a * (1 - ux) + b * ux) * (1 - uz) + (c * (1 - ux) + d * ux) * uz
 
 
+def box_blur(a: np.ndarray, r: int) -> np.ndarray:
+    """Mean over a (2r+1)^2 square, edges padded."""
+    p = np.pad(a.astype(np.float64), r + 1, mode="edge")
+    c = p.cumsum(0).cumsum(1)
+    k = 2 * r + 1
+    s = c[k:, k:] - c[:-k, k:] - c[k:, :-k] + c[:-k, :-k]
+    return (s / (k * k))[: a.shape[0], : a.shape[1]].astype(np.float32)
+
+
 def world_grid(shape: tuple[int, int], origin: tuple[float, float]) -> tuple[np.ndarray, np.ndarray]:
     zs, xs = np.mgrid[0:shape[0], 0:shape[1]].astype(np.float64)
     return origin[0] + xs * config.VERTEX_SPACING, origin[1] + zs * config.VERTEX_SPACING
@@ -111,11 +125,20 @@ def paint(height: np.ndarray, land: np.ndarray, masks: dict[str, np.ndarray],
     overlay[shore] = TEX["sand"]
     blend[shore] = 255 - _ramp(height[shore], SHORE_SAND, SHORE_BLEND)
 
-    # Slopes: grass on open slopes, rock on steep ones.
-    sloped = slope >= GRASS_FROM
+    # Hollows hold water: mud.
+    hollow = box_blur(height, HOLLOW_RADIUS) - height
+    wet_hollow = land & (hollow > HOLLOW_FROM) & (slope < 15.0)
+    overlay[wet_hollow] = TEX["mud"]
+    blend[wet_hollow] = np.maximum(blend[wet_hollow], _ramp(hollow[wet_hollow], HOLLOW_FROM, HOLLOW_FULL))
+
+    # Worn slopes and ridges: red-brown laterite soil shows through.
+    sloped = slope >= LATERITE_FROM
     base[sloped & ~forest] = TEX["grass"]
-    overlay[sloped] = TEX["grass"]
-    blend[sloped] = np.maximum(blend[sloped], _ramp(slope[sloped], GRASS_FROM, GRASS_FULL) // 2)
+    overlay[sloped] = TEX["laterite"]
+    blend[sloped] = np.maximum(blend[sloped], _ramp(slope[sloped], LATERITE_FROM, LATERITE_FULL))
+    ridge = land & (-hollow > 2.5) & (height > 150.0) & ~sloped
+    overlay[ridge] = TEX["laterite"]
+    blend[ridge] = np.maximum(blend[ridge], _ramp(-hollow[ridge], 2.5, 6.0) // 2 + 60)
     steep = slope >= ROCK_FROM
     base[steep] = TEX["grass"]
     overlay[steep] = TEX["rock"]
@@ -147,3 +170,32 @@ def paint(height: np.ndarray, land: np.ndarray, masks: dict[str, np.ndarray],
     blend[lakes] = 0
 
     return encode(base, overlay, blend, navigation=land & ~lakes)
+
+
+def colour(height: np.ndarray, land: np.ndarray, masks: dict[str, np.ndarray],
+           origin: tuple[float, float] = (0.0, 0.0)) -> np.ndarray:
+    """Terrain3D colour map (RGBA8 packed in uint32, R in the low byte): multiplies the
+    ground textures. Wet ground (rivers, marsh, hollows, low land) darker, greener and
+    glossier; slopes paler and redder; high ground cooler; large and small noise patches.
+    Alpha is roughness (0.5 = unchanged, lower = wetter shine)."""
+    x, z = world_grid(height.shape, origin)
+    slope = slope_degrees(height)
+    water = (masks["river"] | masks["wetland"] | (masks["water"] & land)).astype(np.float32)
+    near_water = np.clip(box_blur(water, 4) * 4.0, 0.0, 1.0)
+    hollow = np.clip((box_blur(height, HOLLOW_RADIUS) - height - 0.5) / 2.5, 0.0, 1.0)
+    low = np.clip((4.0 - height) / 4.0, 0.0, 1.0) * land
+    wet = np.clip(np.maximum.reduce([near_water, hollow, low * 0.5]), 0.0, 1.0)
+    steep = np.clip((slope - 15.0) / 25.0, 0.0, 1.0)
+    high = np.clip((height - 250.0) / 400.0, 0.0, 1.0)
+    n1 = value_noise(x, z, 140.0, 41)
+    n2 = value_noise(x, z, 30.0, 42)
+    v = 0.8 + 0.14 * n1 + 0.06 * n2 - 0.22 * wet
+    r = v * (1.0 + 0.07 * steep - 0.05 * wet + 0.04 * (n2 - 0.5))
+    g = v * (1.0 + 0.04 * wet - 0.02 * high)
+    b = v * (1.0 - 0.06 * steep + 0.04 * high - 0.03 * (n1 - 0.5))
+    a = 0.5 - 0.3 * wet
+    rgba = np.stack([r, g, b, a], axis=-1)
+    rgba = np.clip(rgba, 0.0, 1.0)
+    rgba[~land] = (1.0, 1.0, 1.0, 0.5)
+    bytes8 = (rgba * 255.0 + 0.5).astype(np.uint8)
+    return bytes8.view(np.uint32).reshape(height.shape)

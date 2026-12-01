@@ -35,6 +35,7 @@ def write_manifest(path: Path, regions: list[Region], *, has_control: bool,
         "height_min": heights_min,
         "height_max": heights_max,
         "has_control": has_control,
+        "has_color": has_control,
         "regions": [
             {"name": region_name(r), "rx": r.rx, "rz": r.rz,
              "world_x": r.world_x, "world_z": r.world_z}

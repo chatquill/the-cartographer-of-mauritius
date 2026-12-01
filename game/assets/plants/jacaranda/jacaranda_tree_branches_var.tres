@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://world/foliage/bark.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/plants/jacaranda/textures/jacaranda_tree_branches_diff_1k.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/plants/jacaranda/textures/jacaranda_tree_branches_nor_gl_1k.jpg" id="3"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/has_normal = true
+shader_parameter/plant_height = 18.0
+shader_parameter/warp = 1.6

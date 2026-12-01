@@ -41,10 +41,15 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "materials": {
+"fern_trunk": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/plants/tree_fern/fern_trunk_var.tres",
+"use_external/path": "res://assets/plants/tree_fern/fern_trunk_var.tres"
+},
 "tree_fern_frond": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://assets/plants/tree_fern/tree_fern_frond_foliage.tres",
-"use_external/path": "res://assets/plants/tree_fern/tree_fern_frond_foliage.tres"
+"use_external/fallback_path": "res://assets/plants/tree_fern/tree_fern_frond_var.tres",
+"use_external/path": "res://assets/plants/tree_fern/tree_fern_frond_var.tres"
 }
 }
 }

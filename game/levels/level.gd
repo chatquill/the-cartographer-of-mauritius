@@ -62,6 +62,9 @@ func _ready() -> void:
 func on_player_teleported() -> void:
 	if _terrain and _terrain.has_method("refresh_collision"):
 		_terrain.refresh_collision()
+	var props := get_node_or_null("PropColliders")
+	if props and props.has_method("build_around"):
+		props.build_around(player.global_position)
 
 
 func get_terrain() -> Node3D:

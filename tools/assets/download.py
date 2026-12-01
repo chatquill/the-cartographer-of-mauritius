@@ -20,6 +20,15 @@ MODELS = {  # asset id -> resolution of the textures
     "jacaranda_tree": "1k",
     "tree_small_02": "1k",
     "pachira_aquatica_01": "1k",
+    # rocks and forest debris
+    "namaqualand_boulder_02": "1k",
+    "namaqualand_boulder_04": "1k",
+    "namaqualand_boulder_05": "1k",
+    "boulder_01": "1k",
+    "namaqualand_rocks_01": "1k",
+    "dead_tree_trunk": "1k",
+    "dry_branches_medium_01": "1k",
+    "tree_stump_01": "1k",
 }
 HDRIS = {"rustig_koppie_puresky": "2k"}
 TEXTURES = {"bark_brown_02": "1k"}  # palm trunk bark

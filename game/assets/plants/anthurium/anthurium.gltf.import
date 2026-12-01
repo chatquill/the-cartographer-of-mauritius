@@ -43,8 +43,8 @@ _subresources={
 "materials": {
 "anthurium_botany_01": {
 "use_external/enabled": true,
-"use_external/fallback_path": "res://assets/plants/anthurium/anthurium_botany_01_foliage.tres",
-"use_external/path": "res://assets/plants/anthurium/anthurium_botany_01_foliage.tres"
+"use_external/fallback_path": "res://assets/plants/anthurium/anthurium_botany_01_var.tres",
+"use_external/path": "res://assets/plants/anthurium/anthurium_botany_01_var.tres"
 }
 }
 }

@@ -1,0 +1,316 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "FernLOD0"
+  },
+  {
+   "mesh": 1,
+   "name": "FernLOD1"
+  },
+  {
+   "mesh": 2,
+   "name": "FernLOD2"
+  }
+ ],
+ "materials": [
+  {
+   "alphaMode": "MASK",
+   "doubleSided": true,
+   "name": "fern_02",
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0,
+    "metallicRoughnessTexture": {
+     "index": 2
+    }
+   },
+   "alphaCutoff": 0.5
+  }
+ ],
+ "meshes": [
+  {
+   "name": "FernLOD0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "FernLOD1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "FernLOD2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "mimeType": "image/jpeg",
+   "name": "fern_02_nor_gl_1k",
+   "uri": "textures/fern_02_nor_gl_1k.jpg"
+  },
+  {
+   "mimeType": "image/png",
+   "name": "fern_02_diff-fern_02_alpha_rgba",
+   "uri": "textures/fern_02_diff-fern_02_alpha_rgba.png"
+  },
+  {
+   "mimeType": "image/png",
+   "name": "fern_02_arm_1k",
+   "uri": "textures/fern_02_arm_1k.png"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 4392,
+   "max": [
+    1.4443871974945068,
+    0.39718443155288696,
+    1.3021531105041504
+   ],
+   "min": [
+    -0.5281425714492798,
+    -0.030510280281305313,
+    -0.421874463558197
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 4392,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 4392,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 18696,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 2123,
+   "max": [
+    1.2820630073547363,
+    0.3587166666984558,
+    1.3710651397705078
+   ],
+   "min": [
+    -0.2815655767917633,
+    -0.07853277772665024,
+    -0.4637371897697449
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 2123,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 2123,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 9024,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 963,
+   "max": [
+    1.39464271068573,
+    0.520125687122345,
+    1.5433449745178223
+   ],
+   "min": [
+    -0.6765279173851013,
+    -0.20328867435455322,
+    -0.6021209955215454
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 963,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 963,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 4128,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 52704,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 52704,
+   "byteOffset": 52704,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 35136,
+   "byteOffset": 105408,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 37392,
+   "byteOffset": 140544,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 25476,
+   "byteOffset": 177936,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 25476,
+   "byteOffset": 203412,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 16984,
+   "byteOffset": 228888,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 18048,
+   "byteOffset": 245872,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 11556,
+   "byteOffset": 263920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 11556,
+   "byteOffset": 275476,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 7704,
+   "byteOffset": 287032,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 8256,
+   "byteOffset": 294736,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 302992,
+   "uri": "fern.bin"
+  }
+ ]
+}

@@ -14,7 +14,7 @@ import config
 import download
 
 log = logging.getLogger(__name__)
-SIZE = 1024
+SIZE = 2048
 
 # Godot import settings Terrain3D wants: VRAM compressed, mipmaps, not a normal map.
 IMPORT_TEMPLATE = """[remap]

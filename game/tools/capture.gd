@@ -1,7 +1,7 @@
 extends Node
 ## Developer tool: run the game with
 ##   -- --capture=<file.png> [--capture-delay=<seconds>] [--capture-sketch]
-##      [--capture-first-person] [--capture-map=<file.png>] [--capture-survey] [--capture-book=<file.png>]
+##      [--capture-first-person] [--capture-vista=x:z:yaw:pitch --capture-vista-shot=<png>] [--capture-map=<file.png>] [--capture-survey] [--capture-book=<file.png>]
 ## --capture-sketch aims at the nearest creature and holds the sketch action for real.
 ## --capture-survey walks the player to the survey point and builds the cairn before the map shot.
 ## Prints status lines (CAPTURE ...) so automated runs can check the level works, then quits.
@@ -41,6 +41,27 @@ func _run() -> void:
 		# start x, z, uphill direction x, z (Grand Port: a ~50 degree and a ~33 degree slope)
 		await _slope_walk(Vector2(18170, 13186), Vector2(1, 0), "steep ~50 deg")
 		await _slope_walk(Vector2(17240, 11774), Vector2(0.45, -0.48), "moderate ~33 deg")
+	if _args.has("--capture-fps-test"):
+		Game.player.first_person = true
+		var vp := get_viewport().get_viewport_rid()
+		RenderingServer.viewport_set_measure_render_time(vp, true)
+		for i in 8:
+			await _wait(1.0)
+			print("CAPTURE fps t=%d fps=%d triangles=%d draws=%d" % [i, Engine.get_frames_per_second(),
+				RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME),
+				RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME)])
+			print("CAPTURE timing process=%.1fms physics=%.1fms render_cpu=%.1fms render_gpu=%.1fms" % [
+				Performance.get_monitor(Performance.TIME_PROCESS) * 1000.0,
+				Performance.get_monitor(Performance.TIME_PHYSICS_PROCESS) * 1000.0,
+				RenderingServer.viewport_get_measured_render_time_cpu(vp) + RenderingServer.get_frame_setup_time_cpu(),
+				RenderingServer.viewport_get_measured_render_time_gpu(vp)])
+	if _args.has("--capture-vista"):
+		# x:z:yaw_deg:pitch_deg, first person at eye level
+		var v: PackedStringArray = _args["--capture-vista"].split(":")
+		await _vista(float(v[0]), float(v[1]), float(v[2]), float(v[3]))
+		_report()
+		await _save(_args.get("--capture-vista-shot", ""))
+		Game.player.first_person = false
 	var map: Node = Game.level.get_node_or_null("MapScreen") if Game.level else null
 	if _args.has("--capture-survey"):
 		await _build_cairn()
@@ -114,6 +135,16 @@ func _slope_walk(start: Vector2, uphill: Vector2, label: String) -> void:
 	print("CAPTURE slope %s: uphill progress %.1f m, climbed %.1f m, health %.0f" % [label, moved, p.global_position.y - from.y, p.health.current])
 
 
+func _vista(x: float, z: float, yaw_deg: float, pitch_deg: float) -> void:
+	var p: CharacterBody3D = Game.player
+	var h: float = Game.level.ground_height(x, z)
+	p.teleport(Vector3(x, h + 0.3, z))
+	p.first_person = true
+	p.set_look_yaw(deg_to_rad(yaw_deg))
+	p.pivot.rotation.x = deg_to_rad(pitch_deg)
+	await _wait(5.0)  # let undergrowth chunks and LODs settle
+
+
 func _go_near_creature() -> void:
 	var p: CharacterBody3D = Game.player
 	var creatures := get_tree().get_nodes_in_group(&"creature")
@@ -185,7 +216,10 @@ func _report() -> void:
 	if p == null:
 		print("CAPTURE status: no player")
 		return
-	print("CAPTURE status: player=%s on_floor=%s health=%.0f map='%s'" % [
-		p.global_position.snapped(Vector3.ONE * 0.1), p.is_on_floor(), p.health.current, Game.progress_text()])
+	print("CAPTURE status: player=%s on_floor=%s health=%.0f map='%s' fps=%d triangles=%d draws=%d" % [
+		p.global_position.snapped(Vector3.ONE * 0.1), p.is_on_floor(), p.health.current, Game.progress_text(),
+		Engine.get_frames_per_second(),
+		RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME),
+		RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME)])
 	for c in get_tree().get_nodes_in_group(&"creature"):
 		print("CAPTURE creature %s at %s state=%s" % [c.name, c.global_position.snapped(Vector3.ONE * 0.1), c.brain.state_name()])

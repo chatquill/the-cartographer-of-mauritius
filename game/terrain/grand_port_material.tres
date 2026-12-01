@@ -1,3 +1,5 @@
 [gd_resource type="Terrain3DMaterial" format=3]
 
 [resource]
+macro_variation_enabled = true
+projection_enabled = true

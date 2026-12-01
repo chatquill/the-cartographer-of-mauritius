@@ -12,26 +12,36 @@
 [ext_resource type="Texture2D" path="res://terrain/textures/mud_normal_rough.png" id="10_x3dia"]
 [ext_resource type="Texture2D" path="res://terrain/textures/river_stones_albedo_height.png" id="11_2bu21"]
 [ext_resource type="Texture2D" path="res://terrain/textures/river_stones_normal_rough.png" id="12_5we0i"]
+[ext_resource type="PackedScene" path="res://assets/plants/island_tree_01/island_tree_01.gltf" id="13_tree1"]
+[ext_resource type="PackedScene" path="res://assets/plants/island_tree_02/island_tree_02.gltf" id="14_tree2"]
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_7rwyx"]
 name = "sand"
 albedo_texture = ExtResource("1_x0is8")
 normal_texture = ExtResource("2_grtak")
 uv_scale = 0.12
+detiling_rotation = 0.3
+detiling_shift = 0.3
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_pe5da"]
 name = "grass"
-albedo_color = Color(0.85, 1, 0.75, 1)
 id = 1
 albedo_texture = ExtResource("3_n7xua")
 normal_texture = ExtResource("4_qxq66")
+albedo_color = Color(0.85, 0.95, 0.75, 1)
+uv_scale = 0.2
+detiling_rotation = 0.35
+detiling_shift = 0.4
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_q53fh"]
 name = "forest_floor"
-albedo_color = Color(0.6, 0.78, 0.42, 1)
 id = 2
 albedo_texture = ExtResource("5_8tp3w")
 normal_texture = ExtResource("6_hs3cv")
+albedo_color = Color(0.72, 0.82, 0.56, 1)
+uv_scale = 0.22
+detiling_rotation = 0.35
+detiling_shift = 0.4
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_40bt6"]
 name = "rock"
@@ -39,6 +49,9 @@ id = 3
 albedo_texture = ExtResource("7_k51an")
 normal_texture = ExtResource("8_7jxp6")
 uv_scale = 0.05
+detiling_rotation = 0.2
+detiling_shift = 0.3
+albedo_color = Color(0.8, 0.8, 0.78, 1)
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_2icr2"]
 name = "mud"
@@ -52,5 +65,31 @@ id = 5
 albedo_texture = ExtResource("11_2bu21")
 normal_texture = ExtResource("12_5we0i")
 
+[sub_resource type="Terrain3DMeshAsset" id="Mesh_tree1"]
+name = "island_tree_01"
+scene_file = ExtResource("13_tree1")
+last_lod = 3
+last_shadow_lod = 2
+shadow_impostor = 2
+lod0_range = 15.0
+lod1_range = 45.0
+lod2_range = 150.0
+lod3_range = 1400.0
+fade_margin = 6.0
+
+[sub_resource type="Terrain3DMeshAsset" id="Mesh_tree2"]
+name = "island_tree_02"
+id = 1
+scene_file = ExtResource("14_tree2")
+last_lod = 3
+last_shadow_lod = 2
+shadow_impostor = 2
+lod0_range = 15.0
+lod1_range = 45.0
+lod2_range = 150.0
+lod3_range = 1400.0
+fade_margin = 6.0
+
 [resource]
 texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_7rwyx"), SubResource("Terrain3DTextureAsset_pe5da"), SubResource("Terrain3DTextureAsset_q53fh"), SubResource("Terrain3DTextureAsset_40bt6"), SubResource("Terrain3DTextureAsset_2icr2"), SubResource("Terrain3DTextureAsset_8xm3k")])
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Mesh_tree1"), SubResource("Mesh_tree2")])

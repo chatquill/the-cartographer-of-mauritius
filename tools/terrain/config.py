@@ -67,6 +67,6 @@ TEXTURES = [
     (4, "mud", "brown_mud_leaves_01"),
     (5, "river_stones", "rocky_terrain_02"),
 ]
-TEXTURE_RES = "1k"
+TEXTURE_RES = "2k"
 
 MASK_NAMES = ["water", "beach", "cliff", "wetland", "river", "forest"]

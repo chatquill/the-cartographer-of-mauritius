@@ -1,15 +1,18 @@
 extends CanvasLayer
 ## Journal / map screen (M, Tab or Back). Pauses the game. Two pages: the map and
 ## the sketchbook. Reads Game.reveal; never changes it.
+## The map is a parchment chart in the 1590s Dutch style, built from the real terrain
+## and data/*.json in the background (ChartBuilder) and only composited when opened.
 
 const PAGE_MAP := 0
 const PAGE_SKETCHBOOK := 1
-## Height texture size cap for the map (samples per side).
-const MAX_HEIGHT_SAMPLES := 512
 ## Longest side of the map on screen, in pixels.
-const MAP_SIZE := 860.0
-## Contour spacing: 10 m on small maps, 25 m on big ones.
-const BIG_MAP := 3000.0
+const MAP_SIZE := 840.0
+## A sketched landmark this close (metres) to a chart place is that place.
+const SKETCH_MATCH_M := 400.0
+const MAP_STRINGS := "res://map/i18n/map_strings.en.translation"
+
+static var _strings_added := false
 
 var _root: Control
 var _title: Label
@@ -20,22 +23,57 @@ var _markers: Control
 var _book_panel: PanelContainer
 var _page: Control
 var _page_index := PAGE_MAP
-var _heights_tex: Texture2D
 var _bounds := Rect2(0, 0, 1, 1)
+var _labels: ChartLabels
+var _names_button: Button
+var _builder: ChartBuilder
+var _mask_tex: ImageTexture
 
 
 func _ready() -> void:
 	layer = 10
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	_add_strings()
+	_builder = ChartBuilder.new()
+	add_child(_builder)
+	_builder.built.connect(_on_chart_built)
 	_build()
 	_root.visible = false
-	_warm_heights.call_deferred()
+	_start_chart.call_deferred()
 
 
-func _warm_heights() -> void:
-	if Game.reveal:
-		_bounds = Game.reveal.mask.bounds
-		_heights_tex = _build_heights(Game.reveal.mask)
+static func _add_strings() -> void:
+	if _strings_added or not ResourceLoader.exists(MAP_STRINGS):
+		return
+	TranslationServer.add_translation(load(MAP_STRINGS))
+	_strings_added = true
+
+
+## Starts building the chart as soon as the level's map exists, long before it is opened.
+func _start_chart() -> void:
+	if Game.reveal == null:
+		return
+	_bounds = Game.reveal.mask.bounds
+	var terrain: Node = Game.level.get_terrain() if Game.level and Game.level.has_method("get_terrain") else null
+	_builder.start(terrain, _bounds)
+
+
+func _on_chart_built() -> void:
+	var mat := _map_image.material as ShaderMaterial
+	mat.set_shader_parameter("heights", _builder.heights_texture)
+	mat.set_shader_parameter("has_heights", _builder.heights_texture != null)
+	for layer_name in _builder.textures:
+		mat.set_shader_parameter(layer_name, _builder.textures[layer_name])
+	mat.set_shader_parameter("has_layers", _builder.textures.size() == ChartBuilder.LAYERS.size())
+	_labels.geometry = _builder.geometry
+	_labels.invalidate()
+	if is_open():
+		_refresh()
+
+
+## True once the chart layers are cached (opening the map then only uploads the mask).
+func is_chart_ready() -> bool:
+	return _builder.is_done()
 
 
 func is_open() -> bool:
@@ -76,41 +114,46 @@ func close() -> void:
 
 func _refresh() -> void:
 	var mask := Game.reveal.mask
-	if _bounds != mask.bounds or _heights_tex == null:
-		_bounds = mask.bounds
-		_heights_tex = _build_heights(mask)
+	if _bounds != mask.bounds:
+		_start_chart()
+	# Only the reveal mask is new on each open; the chart layers are cached textures.
 	var img := Image.create_from_data(mask.width, mask.height, false, Image.FORMAT_R8, mask.to_bytes())
+	if _mask_tex and _mask_tex.get_size() == Vector2(img.get_size()):
+		_mask_tex.update(img)
+	else:
+		_mask_tex = ImageTexture.create_from_image(img)
 	var mat := _map_image.material as ShaderMaterial
-	mat.set_shader_parameter("mask", ImageTexture.create_from_image(img))
-	mat.set_shader_parameter("heights", _heights_tex)
-	mat.set_shader_parameter("has_heights", _heights_tex != null)
+	mat.set_shader_parameter("mask", _mask_tex)
 	_markers.set("bounds", _bounds)
 	# Keep the map's real proportions (the Grand Port slice is taller than wide).
 	var aspect := _bounds.size.x / _bounds.size.y
 	_map_stack.custom_minimum_size = Vector2(MAP_SIZE * minf(aspect, 1.0), MAP_SIZE * minf(1.0 / aspect, 1.0))
-	mat.set_shader_parameter("contour_step", 25.0 if maxf(_bounds.size.x, _bounds.size.y) > BIG_MAP else 10.0)
+	_match_sketches()
 	_markers.queue_redraw()
+	_labels.queue_redraw()
+	_update_names_button()
+
+
+## Sketched landmarks (journal ids) are matched to chart places by position, so the
+## chart labels them in full ink and the markers don't write a second name.
+func _match_sketches() -> void:
+	var chart_ids := {}
+	var labelled := {}
+	for node in get_tree().get_nodes_in_group(Sketchable.GROUP):
+		var s := node as Sketchable
+		if s == null or s.entry == null or s.entry.kind != Journal.Kind.LANDMARK:
+			continue
+		var f := _labels.feature_near(Vector2(s.global_position.x, s.global_position.z), SKETCH_MATCH_M)
+		if f == null:
+			continue
+		labelled[s.entry.id] = true
+		if Game.journal.has_entry(s.entry.id):
+			chart_ids[f.id] = true
+	_labels.sketched = chart_ids
+	_markers.set("chart_ids", labelled)
 	_page.queue_redraw()
 	_title.text = Game.progress_text()
 	_show_page(_page_index)
-
-
-## Samples the level terrain once (if it offers get_height) so the map can draw coast and contours.
-func _build_heights(mask: RevealMask) -> Texture2D:
-	var terrain: Node3D = Game.level.get_terrain() if Game.level and Game.level.has_method("get_terrain") else null
-	if terrain == null or not terrain.has_method("get_height"):
-		return null
-	# The shader samples by UV, so a coarser grid is fine and keeps big maps fast.
-	var step := maxi(1, ceili(maxf(mask.width, mask.height) / float(MAX_HEIGHT_SAMPLES)))
-	var w_px := ceili(mask.width / float(step))
-	var h_px := ceili(mask.height / float(step))
-	var cell := mask.bounds.size / Vector2(w_px, h_px)
-	var img := Image.create(w_px, h_px, false, Image.FORMAT_RF)
-	for y in h_px:
-		for x in w_px:
-			var w := mask.bounds.position + (Vector2(x, y) + Vector2(0.5, 0.5)) * cell
-			img.set_pixel(x, y, Color(terrain.get_height(w.x, w.y), 0, 0))
-	return ImageTexture.create_from_image(img)
 
 
 func _show_page(index: int) -> void:
@@ -149,6 +192,10 @@ func _build() -> void:
 	var hint := UiStyle.ink_label(tr("MAP_HINT"), 22)
 	hint.add_theme_color_override("font_color", UiStyle.PARCHMENT_DARK)
 	tabs.add_child(hint)
+	_names_button = _tab_button("", PAGE_MAP)
+	_names_button.add_theme_font_size_override("font_size", 22)
+	_names_button.pressed.connect(_toggle_dutch_names)
+	tabs.add_child(_names_button)
 
 	var centre := CenterContainer.new()
 	centre.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -186,10 +233,18 @@ func _build_map_page(parent: Control) -> void:
 	white.fill(Color.WHITE)
 	_map_image.texture = ImageTexture.create_from_image(white)
 	var mat := ShaderMaterial.new()
-	mat.shader = load("res://map/map_view.gdshader")
+	mat.shader = load("res://map/parchment.gdshader")
 	mat.set_shader_parameter("paper_noise", _paper_noise())
+	mat.set_shader_parameter("content_strength", Vector3(ChartInk.CONTENT[0], ChartInk.CONTENT[1], ChartInk.CONTENT[2]))
+	mat.set_shader_parameter("coast_strength", Vector3(ChartInk.COAST[0], ChartInk.COAST[1], ChartInk.COAST[2]))
 	_map_image.material = mat
 	stack.add_child(_map_image)
+	_labels = ChartLabels.new()
+	_labels.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_labels.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_labels.names.load_setting()
+	_labels.resized.connect(_labels.queue_redraw)
+	stack.add_child(_labels)
 	_markers = load("res://map/map_markers.gd").new()
 	_markers.set_anchors_preset(Control.PRESET_FULL_RECT)
 	stack.add_child(_markers)
@@ -214,6 +269,17 @@ func _pick_book_entry() -> void:
 			_page.set("entry", entry)
 			_page.queue_redraw()
 			return
+
+
+func _toggle_dutch_names() -> void:
+	_labels.names.use_dutch = not _labels.names.use_dutch
+	_labels.names.save_setting()
+	_labels.invalidate()
+	_update_names_button()
+
+
+func _update_names_button() -> void:
+	_names_button.text = tr("MAP_DUTCH_NAMES_ON" if _labels.names.use_dutch else "MAP_DUTCH_NAMES_OFF")
 
 
 func _paper_noise() -> NoiseTexture2D:

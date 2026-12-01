@@ -1,0 +1,1972 @@
+{
+  "_meta": {
+    "description": "Rivers, waterfalls, lakes, craters, marshes, caves, islets and coastal features of Mauritius for the 1598 game world.",
+    "fields": {
+      "kind": "river | waterfall | crater_lake | crater | marsh | plateau | geological | forest | reservoir | cave | islet | bay | headland | sea_cliff | rocky_coast | beach | lagoon | lagoon_bay | seabed_illusion",
+      "region": "GDD macro-region 1-12 (game assignment by location).",
+      "natural_in_1598": "true = existed in natural form; false = modern (reservoirs); null = unknown.",
+      "gdd_status": "real | invented | real, expanded | real area, invented cave | not in GDD",
+      "facts": "Numbers stated by a source in source_urls; null where no opened page gave one."
+    },
+    "verified_rule": "true only when an opened page (other than OSM for positions) confirms the record's name and every non-null number in facts. Position-only OSM records are false.",
+    "coordinates": "WGS84 centre points from OpenStreetMap (Overpass API, 2026-12-01); null where not looked up.",
+    "license": "Coordinates © OpenStreetMap contributors, ODbL."
+  },
+  "landmarks": [
+    {
+      "id": "grand_river_south_east",
+      "name": "Grand River South East",
+      "alt_names": [
+        "Grande Rivière Sud-Est",
+        "GRSE"
+      ],
+      "kind": "river",
+      "region": 2,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": 34
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.feow.org/ecoregions/details/586",
+        "https://en.wikipedia.org/wiki/Grand_River,_Mauritius"
+      ],
+      "verified": true,
+      "notes": "Longest river of Mauritius (FEOW)."
+    },
+    {
+      "id": "rivière_du_poste",
+      "name": "Rivière du Poste",
+      "alt_names": [],
+      "kind": "river",
+      "region": 12,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": 23
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.feow.org/ecoregions/details/586"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "grand_river_north_west",
+      "name": "Grand River North West",
+      "alt_names": [
+        "Grande Rivière Nord-Ouest"
+      ],
+      "kind": "river",
+      "region": 5,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": 22
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.feow.org/ecoregions/details/586"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "rivière_la_chaux",
+      "name": "Rivière La Chaux",
+      "alt_names": [],
+      "kind": "river",
+      "region": 12,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": 22
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.feow.org/ecoregions/details/586"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "rivière_des_créoles",
+      "name": "Rivière des Créoles",
+      "alt_names": [],
+      "kind": "river",
+      "region": 1,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": 20
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.feow.org/ecoregions/details/586"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "black_river",
+      "name": "Black River",
+      "alt_names": [
+        "Grande Rivière Noire"
+      ],
+      "kind": "river",
+      "region": 9,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Named in the GDD river list. No length found on an opened page."
+    },
+    {
+      "id": "rivière_tamarin",
+      "name": "Rivière Tamarin",
+      "alt_names": [
+        "Tamarin River"
+      ],
+      "kind": "river",
+      "region": 8,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Named in the GDD river list. No length found on an opened page."
+    },
+    {
+      "id": "rivière_des_galets",
+      "name": "Rivière des Galets",
+      "alt_names": [],
+      "kind": "river",
+      "region": 11,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Named in the GDD river list. No length found on an opened page."
+    },
+    {
+      "id": "rivière_savanne",
+      "name": "Rivière Savanne",
+      "alt_names": [
+        "Savanne River"
+      ],
+      "kind": "river",
+      "region": 11,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Named in the GDD river list. No length found on an opened page."
+    },
+    {
+      "id": "rivière_du_rempart",
+      "name": "Rivière du Rempart",
+      "alt_names": [],
+      "kind": "river",
+      "region": 6,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Named in the GDD river list. No length found on an opened page."
+    },
+    {
+      "id": "rivière_du_poste_de_flacq",
+      "name": "Rivière du Poste de Flacq",
+      "alt_names": [],
+      "kind": "river",
+      "region": 2,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Named in the GDD river list. No length found on an opened page."
+    },
+    {
+      "id": "rivière_des_lataniers",
+      "name": "Rivière des Lataniers",
+      "alt_names": [],
+      "kind": "river",
+      "region": 5,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Named in the GDD river list. No length found on an opened page."
+    },
+    {
+      "id": "rivière_du_tombeau",
+      "name": "Rivière du Tombeau",
+      "alt_names": [],
+      "kind": "river",
+      "region": 5,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Flows into Baie du Tombeau north of Port Louis."
+    },
+    {
+      "id": "rivière_citrons",
+      "name": "Rivière Citrons",
+      "alt_names": [
+        "Rivière Citron"
+      ],
+      "kind": "river",
+      "region": 5,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "length_km": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_rivers_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "chamarel_falls",
+      "name": "Chamarel Falls",
+      "alt_names": [
+        "Chamarel Waterfalls"
+      ],
+      "kind": "waterfall",
+      "region": 10,
+      "lat": -20.44305,
+      "lon": 57.38598,
+      "coord_source": "https://www.openstreetmap.org/node/248643391",
+      "facts": {
+        "height_m": 95,
+        "height_alt_m": 100,
+        "river": "Rivière du Cap"
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/248643391",
+        "https://en.wikipedia.org/wiki/Chamarel"
+      ],
+      "verified": true,
+      "notes": "Wikipedia gives 95 m and also mentions 100 m. GDD 'about 83–100 m, highest on the island': the 'highest' claim is not confirmed by an opened page."
+    },
+    {
+      "id": "tamarind_falls",
+      "name": "Tamarind Falls",
+      "alt_names": [
+        "Seven Cascades",
+        "Sept Cascades",
+        "Tamarin Falls"
+      ],
+      "kind": "waterfall",
+      "region": 8,
+      "lat": -20.35152,
+      "lon": 57.46352,
+      "coord_source": "https://www.openstreetmap.org/node/4601459069",
+      "facts": {
+        "tiers": 7,
+        "river": "Rivière Tamarin",
+        "height_m": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4601459069",
+        "https://en.wikipedia.org/wiki/Tamarind_Falls"
+      ],
+      "verified": true,
+      "notes": "Wikipedia: a series of seven cataracts on the Rivière Tamarin. OSM maps several more unnamed falls along the same gorge. No height on an opened page (GDD 'tallest about 45 m' unverified). The Tamarind Falls reservoir lies just upstream and is modern."
+    },
+    {
+      "id": "alexandra_falls",
+      "name": "Alexandra Falls",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 9,
+      "lat": -20.4335,
+      "lon": 57.45745,
+      "coord_source": "https://www.openstreetmap.org/node/828423207",
+      "facts": {
+        "height_m": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/828423207"
+      ],
+      "verified": false,
+      "notes": "Position from OSM; GDD 'about 700 m up' not checked against a page."
+    },
+    {
+      "id": "rochester_falls",
+      "name": "Rochester Falls",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 11,
+      "lat": -20.50258,
+      "lon": 57.51696,
+      "coord_source": "https://www.openstreetmap.org/node/1890598240",
+      "facts": {
+        "height_m": 10,
+        "foot_elevation_m": 152,
+        "river": "Rivière Savanne"
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1890598240",
+        "https://en.wikipedia.org/wiki/Rochester_Falls"
+      ],
+      "verified": true,
+      "notes": "About 10 m high on the Savanne River, 2.5 km from Souillac (Wikipedia). GDD 'widest fall' not confirmed by an opened page."
+    },
+    {
+      "id": "eau_bleue",
+      "name": "Eau Bleue",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 12,
+      "lat": -20.37224,
+      "lon": 57.62531,
+      "coord_source": "https://www.openstreetmap.org/node/12124401641",
+      "facts": {
+        "height_m": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/12124401641"
+      ],
+      "verified": false,
+      "notes": "OSM waterfall node. A modern 'Eau Bleue Reservoir' sits just upstream (OSM way 269888814): the pool may be natural, the lake above is not."
+    },
+    {
+      "id": "cascade_500_pieds",
+      "name": "Cascade 500 Pieds",
+      "alt_names": [
+        "500 Feet Waterfall"
+      ],
+      "kind": "waterfall",
+      "region": 9,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "height_m": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Not found as a named OSM feature and no opened page gives its position or height. Needs a reviewer."
+    },
+    {
+      "id": "grand_river_south_east_falls",
+      "name": "Grand River South East falls",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 2,
+      "lat": -20.28044,
+      "lon": 57.77466,
+      "coord_source": "https://www.openstreetmap.org/node/248139452",
+      "facts": {
+        "height_m": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/248139452",
+        "https://en.wikipedia.org/wiki/Grand_River,_Mauritius"
+      ],
+      "verified": false,
+      "notes": "OSM has an unnamed waterfall near the GRSE mouth at this point; that it is 'the' GRSE falls is an assumption."
+    },
+    {
+      "id": "exil,_léon_and_cécile_falls",
+      "name": "Exil, Léon and Cécile falls",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 8,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {
+        "height_m": null
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Names from GDD (part of the Tamarind Falls / Seven Cascades trail). Not found in OSM or on an opened page."
+    },
+    {
+      "id": "cascade_des_galets",
+      "name": "Cascade des Galets",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 9,
+      "lat": -20.44039,
+      "lon": 57.45815,
+      "coord_source": "https://www.openstreetmap.org/node/3808765595",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/3808765595"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Named waterfall in OSM; no height found."
+    },
+    {
+      "id": "cascade_mare_aux_joncs",
+      "name": "Cascade Mare aux Joncs",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 9,
+      "lat": -20.39078,
+      "lon": 57.44659,
+      "coord_source": "https://www.openstreetmap.org/node/10241434814",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/10241434814"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Named waterfall in OSM; no height found."
+    },
+    {
+      "id": "cascade_tortue",
+      "name": "Cascade Tortue",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 12,
+      "lat": -20.34275,
+      "lon": 57.6156,
+      "coord_source": "https://www.openstreetmap.org/node/4421004670",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4421004670"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Named waterfall in OSM; no height found."
+    },
+    {
+      "id": "cascade_mamzelle",
+      "name": "Cascade Mamzelle",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 11,
+      "lat": -20.52097,
+      "lon": 57.53937,
+      "coord_source": "https://www.openstreetmap.org/node/5737380656",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/5737380656"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Named waterfall in OSM; no height found."
+    },
+    {
+      "id": "minissy_waterfall",
+      "name": "Minissy Waterfall",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 5,
+      "lat": -20.23817,
+      "lon": 57.51484,
+      "coord_source": "https://www.openstreetmap.org/node/246622701",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/246622701"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Named waterfall in OSM; no height found."
+    },
+    {
+      "id": "citron_waterfall",
+      "name": "Citron Waterfall",
+      "alt_names": [],
+      "kind": "waterfall",
+      "region": 5,
+      "lat": -20.08396,
+      "lon": 57.52157,
+      "coord_source": "https://www.openstreetmap.org/node/12357443001",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/12357443001"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Named waterfall in OSM; no height found."
+    },
+    {
+      "id": "grand_bassin",
+      "name": "Grand Bassin",
+      "alt_names": [
+        "Ganga Talao"
+      ],
+      "kind": "crater_lake",
+      "region": 7,
+      "lat": -20.41821,
+      "lon": 57.49225,
+      "coord_source": "https://www.openstreetmap.org/relation/1789151",
+      "facts": {
+        "altitude_m": 550
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/relation/1789151",
+        "https://en.wikipedia.org/wiki/Ganga_Talao"
+      ],
+      "verified": true,
+      "notes": "Wikipedia: lake in a volcanic crater, about 550 m altitude. Natural lake (GDD). The Hindu shrine is modern and must not appear."
+    },
+    {
+      "id": "bassin_blanc",
+      "name": "Bassin Blanc",
+      "alt_names": [],
+      "kind": "crater_lake",
+      "region": 12,
+      "lat": -20.45338,
+      "lon": 57.47603,
+      "coord_source": "https://www.openstreetmap.org/node/4360748167",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4360748167"
+      ],
+      "verified": false,
+      "notes": "OSM tags it as a volcano crater. Natural crater lake per GDD (FEOW); FEOW page not re-opened for this record."
+    },
+    {
+      "id": "trou_aux_cerfs",
+      "name": "Trou aux Cerfs",
+      "alt_names": [
+        "Trou-aux-Cerfs",
+        "Murr's Crater"
+      ],
+      "kind": "crater",
+      "region": 7,
+      "lat": -20.31791,
+      "lon": 57.5115,
+      "coord_source": "https://www.openstreetmap.org/node/1891384067",
+      "facts": {
+        "summit_m": 605,
+        "diameter_m": "300–350",
+        "depth_m": 80
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891384067",
+        "https://en.wikipedia.org/wiki/Trou_aux_Cerfs"
+      ],
+      "verified": true,
+      "notes": "Wikipedia: 605 m high, 300–350 m across, about 80 m deep. OSM node tagged 525 m (probably the crater floor). A small lake on the floor is not confirmed here."
+    },
+    {
+      "id": "trou_kanaka",
+      "name": "Trou Kanaka",
+      "alt_names": [],
+      "kind": "crater",
+      "region": 7,
+      "lat": -20.40568,
+      "lon": 57.51872,
+      "coord_source": "https://www.openstreetmap.org/node/1012181018",
+      "facts": {
+        "altitude_m_osm": 570
+      },
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1012181018"
+      ],
+      "verified": false,
+      "notes": "OSM volcano node, 570 m. No other page opened."
+    },
+    {
+      "id": "mare_aux_songes",
+      "name": "Mare aux Songes",
+      "alt_names": [],
+      "kind": "marsh",
+      "region": 1,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mare_aux_Songes"
+      ],
+      "verified": false,
+      "notes": "Wikipedia: once a lake, now a swamp; main dodo fossil site. Exact outline not in OSM query results; coordinates left blank."
+    },
+    {
+      "id": "mare_aux_vacoas",
+      "name": "Mare aux Vacoas",
+      "alt_names": [],
+      "kind": "marsh",
+      "region": 7,
+      "lat": -20.37403,
+      "lon": 57.50509,
+      "coord_source": "https://www.openstreetmap.org/way/22882588",
+      "facts": {
+        "modern_reservoir_built": 1885
+      },
+      "natural_in_1598": null,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/22882588",
+        "https://en.wikipedia.org/wiki/Mare_aux_Vacoas"
+      ],
+      "verified": false,
+      "notes": "Today the island's largest reservoir (Wikipedia gives 1885 but cites no sources). What was there in 1598 (marsh, pond or valley) is not stated by any opened page; GDD's 'wide upland marsh' is a design choice."
+    },
+    {
+      "id": "plaine_champagne",
+      "name": "Plaine Champagne",
+      "alt_names": [],
+      "kind": "plateau",
+      "region": 9,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "GDD mentions it above 500 Pieds. Upland heath plateau; coordinates not looked up."
+    },
+    {
+      "id": "seven_coloured_earths",
+      "name": "Seven Coloured Earths",
+      "alt_names": [
+        "Terres des Sept Couleurs",
+        "Chamarel coloured earths"
+      ],
+      "kind": "geological",
+      "region": 10,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Chamarel"
+      ],
+      "verified": true,
+      "notes": "Wikipedia Chamarel page names it as a natural attraction near the village."
+    },
+    {
+      "id": "macchabée_forest",
+      "name": "Macchabée forest",
+      "alt_names": [
+        "Macchabé"
+      ],
+      "kind": "forest",
+      "region": 9,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Black_River_Gorges_National_Park"
+      ],
+      "verified": false,
+      "notes": "Upland forest in Black River Gorges National Park (67.54 km², proclaimed 1994)."
+    },
+    {
+      "id": "mare_longue_reservoir",
+      "name": "Mare Longue Reservoir",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 7,
+      "lat": -20.38075,
+      "lon": 57.45869,
+      "coord_source": "https://www.openstreetmap.org/way/461155021",
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "real (GDD: remove for 1598)",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/461155021"
+      ],
+      "verified": false,
+      "notes": "OSM tags this water body as a reservoir/dam. Remove from the 1598 terrain."
+    },
+    {
+      "id": "midlands_dam_reservoir",
+      "name": "Midlands Dam reservoir",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 7,
+      "lat": -20.32147,
+      "lon": 57.5885,
+      "coord_source": "https://www.openstreetmap.org/way/422499557",
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "real (GDD: remove for 1598)",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/422499557"
+      ],
+      "verified": false,
+      "notes": "OSM tags this water body as a reservoir/dam. Remove from the 1598 terrain."
+    },
+    {
+      "id": "la_ferme_reservoir",
+      "name": "La Ferme Reservoir",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 8,
+      "lat": -20.25585,
+      "lon": 57.43136,
+      "coord_source": "https://www.openstreetmap.org/way/158605915",
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "real (GDD: remove for 1598)",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/158605915"
+      ],
+      "verified": false,
+      "notes": "OSM tags this water body as a reservoir/dam. Remove from the 1598 terrain."
+    },
+    {
+      "id": "tamarind_falls_reservoir",
+      "name": "Tamarind Falls Reservoir",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 8,
+      "lat": -20.35837,
+      "lon": 57.46593,
+      "coord_source": "https://www.openstreetmap.org/relation/7419541",
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "real (GDD: remove for 1598)",
+      "source_urls": [
+        "https://www.openstreetmap.org/relation/7419541"
+      ],
+      "verified": false,
+      "notes": "OSM tags this water body as a reservoir/dam. Remove from the 1598 terrain."
+    },
+    {
+      "id": "piton_du_milieu_reservoir",
+      "name": "Piton du Milieu reservoir",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 7,
+      "lat": -20.29231,
+      "lon": 57.58045,
+      "coord_source": "https://www.openstreetmap.org/way/422876973",
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/422876973"
+      ],
+      "verified": false,
+      "notes": "OSM tags this water body as a reservoir/dam. Remove from the 1598 terrain. Not listed in the GDD's reservoir list."
+    },
+    {
+      "id": "bagatelle_dam",
+      "name": "Bagatelle Dam",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 5,
+      "lat": -20.2487,
+      "lon": 57.5223,
+      "coord_source": "https://www.openstreetmap.org/way/507755283",
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/507755283"
+      ],
+      "verified": false,
+      "notes": "OSM tags this water body as a reservoir/dam. Remove from the 1598 terrain. Not listed in the GDD's reservoir list."
+    },
+    {
+      "id": "valetta_lake",
+      "name": "Valetta Lake",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 7,
+      "lat": -20.25971,
+      "lon": 57.57247,
+      "coord_source": "https://www.openstreetmap.org/way/22894669",
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/22894669"
+      ],
+      "verified": false,
+      "notes": "OSM tags this water body as a reservoir/dam. Remove from the 1598 terrain. Not listed in the GDD's reservoir list."
+    },
+    {
+      "id": "eau_bleue_reservoir",
+      "name": "Eau Bleue Reservoir",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 12,
+      "lat": -20.35062,
+      "lon": 57.60517,
+      "coord_source": "https://www.openstreetmap.org/way/269888814",
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/269888814"
+      ],
+      "verified": false,
+      "notes": "OSM tags this water body as a reservoir/dam. Remove from the 1598 terrain. Not listed in the GDD's reservoir list."
+    },
+    {
+      "id": "la_nicolière_reservoir",
+      "name": "La Nicolière Reservoir",
+      "alt_names": [],
+      "kind": "reservoir",
+      "region": 6,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": false,
+      "gdd_status": "not in GDD",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Known reservoir in the north; not returned by the OSM name query. Find it on the DEM/OSM before terrain work. Not in the GDD."
+    },
+    {
+      "id": "plaine_des_roches_lava_tubes",
+      "name": "Plaine des Roches lava tubes",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 3,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real, expanded",
+      "source_urls": [
+        "https://digitalcommons.usf.edu/ijs/vol27/iss1/9/",
+        "https://mauritiusattractions.com/lava-tube-caves-mauritius-i-454.html"
+      ],
+      "verified": false,
+      "notes": "GDD: largest system, underground water reaching the shore (IJS paper). Paper not re-opened for this record."
+    },
+    {
+      "id": "roches_noires_tubes_(princess_margaret_cave)",
+      "name": "Roches Noires tubes (Princess Margaret Cave)",
+      "alt_names": [
+        "Princess Margaret Cave"
+      ],
+      "kind": "cave",
+      "region": 3,
+      "lat": -20.11677,
+      "lon": 57.70941,
+      "coord_source": "https://www.openstreetmap.org/node/11736582461",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/11736582461"
+      ],
+      "verified": false,
+      "notes": "OSM maps seven entrances of 'Princess Margaret Cave' near Roches Noires. Matching it to the GDD's 'Roches Noires tubes' is an assumption. The name is modern (colonial era)."
+    },
+    {
+      "id": "la_cave_madame",
+      "name": "La Cave Madame",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 3,
+      "lat": -20.11124,
+      "lon": 57.71886,
+      "coord_source": "https://www.openstreetmap.org/node/4999559478",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4999559478"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. OSM cave entrance, northeast."
+    },
+    {
+      "id": "pont_bon_dieu_tubes",
+      "name": "Pont Bon Dieu tubes",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 6,
+      "lat": -20.18498,
+      "lon": 57.64276,
+      "coord_source": "https://www.openstreetmap.org/node/991417597",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/991417597",
+        "https://datazone.birdlife.org/site/factsheet/pont-bon-dieu-iba-mauritius/text"
+      ],
+      "verified": false,
+      "notes": "OSM cave entrance 'Pont Bon Dieu'."
+    },
+    {
+      "id": "caverne_de_vacoas",
+      "name": "Caverne de Vacoas",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 7,
+      "lat": -20.30325,
+      "lon": 57.48205,
+      "coord_source": "https://www.openstreetmap.org/node/11259674037",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/11259674037"
+      ],
+      "verified": false,
+      "notes": "Real lava tube in OSM on the central plateau; could replace the GDD's invented 'Plateau tube'."
+    },
+    {
+      "id": "trois_cavernes",
+      "name": "Trois Cavernes",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 8,
+      "lat": -20.28011,
+      "lon": 57.40595,
+      "coord_source": "https://www.openstreetmap.org/node/2914991515",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/2914991515"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. OSM cave entrance in the west."
+    },
+    {
+      "id": "plateau_tube",
+      "name": "Plateau tube",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 7,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real area, invented cave",
+      "source_urls": [
+        "https://mauritiusattractions.com/lava-tube-caves-mauritius-i-454.html"
+      ],
+      "verified": false,
+      "notes": "Invented by the GDD."
+    },
+    {
+      "id": "surinam_tube",
+      "name": "Surinam tube",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 12,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real area, invented cave",
+      "source_urls": [
+        "https://mauritiusattractions.com/lava-tube-caves-mauritius-i-454.html"
+      ],
+      "verified": false,
+      "notes": "Invented by the GDD."
+    },
+    {
+      "id": "gorge_grotto",
+      "name": "Gorge grotto",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 9,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "invented",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Invented by the GDD."
+    },
+    {
+      "id": "le_morne_sea_cave",
+      "name": "Le Morne sea cave",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 10,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "invented",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Invented by the GDD."
+    },
+    {
+      "id": "gris_gris_sea_cave",
+      "name": "Gris Gris sea cave",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 11,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "invented",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Invented by the GDD."
+    },
+    {
+      "id": "lion_mountain_cave",
+      "name": "Lion Mountain cave",
+      "alt_names": [],
+      "kind": "cave",
+      "region": 1,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "invented",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Invented by the GDD."
+    },
+    {
+      "id": "île_aux_aigrettes",
+      "name": "Île aux Aigrettes",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.4202,
+      "lon": 57.7332,
+      "coord_source": "https://www.openstreetmap.org/way/13453590",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453590",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": "Coral islet with dry forest."
+    },
+    {
+      "id": "île_de_la_passe",
+      "name": "Île de la Passe",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.39898,
+      "lon": 57.76756,
+      "coord_source": "https://www.openstreetmap.org/way/13453578",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453578",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "île_aux_fouquets",
+      "name": "Île aux Fouquets",
+      "alt_names": [
+        "Île au Phare"
+      ],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.39548,
+      "lon": 57.77768,
+      "coord_source": "https://www.openstreetmap.org/way/13453496",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453496"
+      ],
+      "verified": false,
+      "notes": "The GDD's 'Île aux Phares' appears to be this lighthouse islet; OSM name is Île aux Fouquets. The lighthouse is modern."
+    },
+    {
+      "id": "îlot_vacoas",
+      "name": "Îlot Vacoas",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.39778,
+      "lon": 57.77071,
+      "coord_source": "https://www.openstreetmap.org/way/13453536",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453536"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Grand Port islet; Bojer's skink occurs here (Wikipedia)."
+    },
+    {
+      "id": "île_aux_fous",
+      "name": "Île aux Fous",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.38288,
+      "lon": 57.7879,
+      "coord_source": "https://www.openstreetmap.org/way/13453931",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453931"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "île_marianne",
+      "name": "Île Marianne",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.38049,
+      "lon": 57.7876,
+      "coord_source": "https://www.openstreetmap.org/way/13453953",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453953"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "rocher_des_oiseaux",
+      "name": "Rocher des Oiseaux",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.3803,
+      "lon": 57.78974,
+      "coord_source": "https://www.openstreetmap.org/way/663152828",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/663152828"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "îlot_des_deux_cocos",
+      "name": "Îlot des Deux Cocos",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.4503,
+      "lon": 57.71091,
+      "coord_source": "https://www.openstreetmap.org/way/13453940",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453940"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Blue Bay."
+    },
+    {
+      "id": "île_au_chat",
+      "name": "Île au Chat",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.38257,
+      "lon": 57.71577,
+      "coord_source": "https://www.openstreetmap.org/way/404517750",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/404517750"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Mahébourg bay."
+    },
+    {
+      "id": "île_au_singe",
+      "name": "Île au Singe",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 1,
+      "lat": -20.38326,
+      "lon": 57.71429,
+      "coord_source": "https://www.openstreetmap.org/way/404517749",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/404517749"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Mahébourg bay; 'singe' (monkey) refers to an introduced animal, so the name itself is post-1598."
+    },
+    {
+      "id": "île_aux_cerfs",
+      "name": "Île aux Cerfs",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 2,
+      "lat": -20.27203,
+      "lon": 57.8038,
+      "coord_source": "https://www.openstreetmap.org/relation/5337913",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/relation/5337913",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": "'Cerfs' (deer) were introduced after 1598; fine as a modern name only."
+    },
+    {
+      "id": "île_de_lest",
+      "name": "Île de l'Est",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 2,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Not returned by the OSM query; coordinates not checked."
+    },
+    {
+      "id": "île_aux_oiseaux",
+      "name": "Île aux Oiseaux",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 2,
+      "lat": -20.32729,
+      "lon": 57.81424,
+      "coord_source": "https://www.openstreetmap.org/way/358481121",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/358481121"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "île_dambre",
+      "name": "Île d'Ambre",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 3,
+      "lat": -20.03364,
+      "lon": 57.70055,
+      "coord_source": "https://www.openstreetmap.org/relation/13234568",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/relation/13234568",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "coin_de_mire",
+      "name": "Coin de Mire",
+      "alt_names": [
+        "Gunner's Quoin"
+      ],
+      "kind": "islet",
+      "region": 4,
+      "lat": -19.94194,
+      "lon": 57.61999,
+      "coord_source": "https://www.openstreetmap.org/way/13453568",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453568",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "flat_island",
+      "name": "Flat Island",
+      "alt_names": [
+        "Île Plate"
+      ],
+      "kind": "islet",
+      "region": 4,
+      "lat": -19.87616,
+      "lon": 57.65717,
+      "coord_source": "https://www.openstreetmap.org/way/267488957",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/267488957",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "gabriel_island",
+      "name": "Gabriel Island",
+      "alt_names": [
+        "Îlot Gabriel"
+      ],
+      "kind": "islet",
+      "region": 4,
+      "lat": -19.8864,
+      "lon": 57.6717,
+      "coord_source": "https://www.openstreetmap.org/way/267488959",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/267488959",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "pigeon_rock",
+      "name": "Pigeon Rock",
+      "alt_names": [
+        "Pigeon's Rock"
+      ],
+      "kind": "islet",
+      "region": 4,
+      "lat": -19.86272,
+      "lon": 57.6574,
+      "coord_source": "https://www.openstreetmap.org/way/267488960",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/267488960"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "round_island",
+      "name": "Round Island",
+      "alt_names": [
+        "Île Ronde"
+      ],
+      "kind": "islet",
+      "region": 4,
+      "lat": -19.85079,
+      "lon": 57.78871,
+      "coord_source": "https://www.openstreetmap.org/way/13453748",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453748",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+        "https://en.wikipedia.org/wiki/Leiolopisma_telfairii"
+      ],
+      "verified": true,
+      "notes": "Telfair's skink endemic here today; was once numerous on Mauritius and Flat Island (Wikipedia)."
+    },
+    {
+      "id": "serpent_island",
+      "name": "Serpent Island",
+      "alt_names": [
+        "Île aux Serpents"
+      ],
+      "kind": "islet",
+      "region": 4,
+      "lat": -19.81894,
+      "lon": 57.80559,
+      "coord_source": "https://www.openstreetmap.org/way/267826936",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/267826936",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "île_aux_bénitiers",
+      "name": "Île aux Bénitiers",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 10,
+      "lat": -20.42113,
+      "lon": 57.34592,
+      "coord_source": "https://www.openstreetmap.org/way/13453925",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453925"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "îlot_fourneau",
+      "name": "Îlot Fourneau",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 10,
+      "lat": -20.47075,
+      "lon": 57.33733,
+      "coord_source": "https://www.openstreetmap.org/way/13453753",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/13453753"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Le Morne lagoon."
+    },
+    {
+      "id": "malay_island",
+      "name": "Malay Island",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 8,
+      "lat": -20.39754,
+      "lon": 57.36541,
+      "coord_source": "https://www.openstreetmap.org/way/611244269",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/611244269"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Black River lagoon; English modern name."
+    },
+    {
+      "id": "îlot_fortier",
+      "name": "Îlot Fortier",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 8,
+      "lat": -20.38492,
+      "lon": 57.36942,
+      "coord_source": "https://www.openstreetmap.org/way/23006891",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/23006891"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Black River lagoon."
+    },
+    {
+      "id": "îlot_aux_sancho",
+      "name": "Îlot aux Sancho",
+      "alt_names": [],
+      "kind": "islet",
+      "region": 11,
+      "lat": -20.50394,
+      "lon": 57.44847,
+      "coord_source": "https://www.openstreetmap.org/node/828423325",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/828423325"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. South coast."
+    },
+    {
+      "id": "blue_bay",
+      "name": "Blue Bay",
+      "alt_names": [],
+      "kind": "bay",
+      "region": 1,
+      "lat": -20.4468,
+      "lon": 57.71229,
+      "coord_source": "https://www.openstreetmap.org/node/828422939",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/828422939"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "pointe_du_diable",
+      "name": "Pointe du Diable",
+      "alt_names": [],
+      "kind": "headland",
+      "region": 2,
+      "lat": -20.33747,
+      "lon": 57.77928,
+      "coord_source": "https://www.openstreetmap.org/node/5980698962",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/5980698962"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. OSM alt names: Pointe Canon."
+    },
+    {
+      "id": "anse_bambou",
+      "name": "Anse Bambou",
+      "alt_names": [],
+      "kind": "bay",
+      "region": 2,
+      "lat": -20.33882,
+      "lon": 57.76501,
+      "coord_source": "https://www.openstreetmap.org/node/9281206170",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9281206170"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "pointe_des_lascars",
+      "name": "Pointe des Lascars",
+      "alt_names": [],
+      "kind": "headland",
+      "region": 3,
+      "lat": -20.08653,
+      "lon": 57.71116,
+      "coord_source": "https://www.openstreetmap.org/node/124186775",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/124186775"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "paquet_bay",
+      "name": "Paquet Bay",
+      "alt_names": [],
+      "kind": "lagoon_bay",
+      "region": 3,
+      "lat": -20.00276,
+      "lon": 57.65337,
+      "coord_source": "https://www.openstreetmap.org/way/351208823",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/way/351208823"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "roche_qui_pleure",
+      "name": "Roche Qui Pleure",
+      "alt_names": [],
+      "kind": "sea_cliff",
+      "region": 11,
+      "lat": -20.52385,
+      "lon": 57.53528,
+      "coord_source": "https://www.openstreetmap.org/node/11056841080",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/11056841080"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Basalt cliff near Gris Gris where waves 'weep' down the rock."
+    },
+    {
+      "id": "le_morne_underwater_waterfall",
+      "name": "Le Morne 'underwater waterfall'",
+      "alt_names": [],
+      "kind": "seabed_illusion",
+      "region": 10,
+      "lat": -20.47405,
+      "lon": 57.30873,
+      "coord_source": "https://www.openstreetmap.org/node/12400046276",
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "not in GDD",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/12400046276"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. An optical effect of sand moving down the reef slope, seen only from the air. Not visible from the ground or a boat."
+    },
+    {
+      "id": "gris_gris",
+      "name": "Gris Gris",
+      "alt_names": [],
+      "kind": "sea_cliff",
+      "region": 11,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "souillac_coast",
+      "name": "Souillac coast",
+      "alt_names": [],
+      "kind": "sea_cliff",
+      "region": 11,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "pointe_aux_caves",
+      "name": "Pointe aux Caves",
+      "alt_names": [],
+      "kind": "rocky_coast",
+      "region": 8,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "cap_malheureux",
+      "name": "Cap Malheureux",
+      "alt_names": [],
+      "kind": "headland",
+      "region": 4,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "port_louis_natural_harbour",
+      "name": "Port Louis natural harbour",
+      "alt_names": [],
+      "kind": "bay",
+      "region": 5,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "baie_du_tombeau",
+      "name": "Baie du Tombeau",
+      "alt_names": [],
+      "kind": "bay",
+      "region": 5,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "tamarin_bay",
+      "name": "Tamarin Bay",
+      "alt_names": [],
+      "kind": "bay",
+      "region": 8,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "grand_baie",
+      "name": "Grand Baie",
+      "alt_names": [],
+      "kind": "bay",
+      "region": 4,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "grand_port_bay",
+      "name": "Grand Port bay",
+      "alt_names": [],
+      "kind": "bay",
+      "region": 1,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "le_morne_lagoon",
+      "name": "Le Morne lagoon",
+      "alt_names": [],
+      "kind": "lagoon",
+      "region": 10,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "poudre_dor_coast",
+      "name": "Poudre d'Or coast",
+      "alt_names": [],
+      "kind": "rocky_coast",
+      "region": 3,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "belle_mare_beach",
+      "name": "Belle Mare beach",
+      "alt_names": [],
+      "kind": "beach",
+      "region": 2,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "flic_en_flac_beach",
+      "name": "Flic en Flac beach",
+      "alt_names": [],
+      "kind": "beach",
+      "region": 8,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    },
+    {
+      "id": "baie_du_cap",
+      "name": "Baie du Cap",
+      "alt_names": [],
+      "kind": "bay",
+      "region": 10,
+      "lat": null,
+      "lon": null,
+      "coord_source": null,
+      "facts": {},
+      "natural_in_1598": true,
+      "gdd_status": "real",
+      "source_urls": [],
+      "verified": false,
+      "notes": "Named in the GDD coastline table. Coordinates not looked up; take from OSM in the terrain pipeline."
+    }
+  ]
+}

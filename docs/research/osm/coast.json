@@ -1,0 +1,105 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T08:58:09Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 124186775,
+  "lat": -20.0865281,
+  "lon": 57.7111622,
+  "tags": {
+    "alt_name": "Pointe des Lascars",
+    "name": "Pointe Lascars",
+    "natural": "cape"
+  }
+},
+{
+  "type": "node",
+  "id": 828422939,
+  "lat": -20.4468048,
+  "lon": 57.7122933,
+  "tags": {
+    "name": "Blue Bay",
+    "natural": "bay"
+  }
+},
+{
+  "type": "node",
+  "id": 5263666946,
+  "lat": -20.1792062,
+  "lon": 57.4264837,
+  "tags": {
+    "name": "Montagne Jacquot",
+    "name:en": "Mount Jacquot",
+    "name:fr": "Montagne Jacquot",
+    "name:mfe": "Montagne Jacquot",
+    "natural": "cliff",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 5980698962,
+  "lat": -20.3374719,
+  "lon": 57.7792829,
+  "tags": {
+    "alt_name": "Pointe-du-Diable;Pointe Canon",
+    "name": "Pointe du Diable",
+    "name:fr": "Pointe du Diable",
+    "natural": "cape",
+    "wikidata": "Q27763640"
+  }
+},
+{
+  "type": "node",
+  "id": 9281206170,
+  "lat": -20.3388239,
+  "lon": 57.7650063,
+  "tags": {
+    "name": "Anse Bambou",
+    "natural": "bay"
+  }
+},
+{
+  "type": "node",
+  "id": 11056841080,
+  "lat": -20.5238488,
+  "lon": 57.5352806,
+  "tags": {
+    "name": "Roche Qui Pleure",
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 1112422935,
+  "center": {
+    "lat": -20.2586235,
+    "lon": 57.3980817
+  },
+  "tags": {
+    "description": "Change in ground level",
+    "name": "talus",
+    "natural": "cliff"
+  }
+},
+{
+  "type": "way",
+  "id": 1346851475,
+  "center": {
+    "lat": -20.0192772,
+    "lon": 57.6785306
+  },
+  "tags": {
+    "name": "Bassin Bernard",
+    "natural": "bay"
+  }
+}
+
+  ]
+}

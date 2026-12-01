@@ -1,0 +1,26 @@
+# History check: the 1598 voyage
+
+Checked 2026-12-01 against the pages listed. "OK" means an opened page supports the GDD; "Correct" means a page contradicts it.
+
+| # | GDD claim | Verdict | What the sources say | Sources |
+| --- | --- | --- | --- | --- |
+| 1 | Five ships under vice-admiral Wybrand van Warwijck | OK | Eight ships left Texel on 1 May 1598 under admiral Jacob Cornelisz. van Neck (on the *Mauritius*) and vice-admiral van Warwijck (on the *Amsterdam*). They were split on 8 August 1598; van Neck kept three ships, van Warwijck had five. | [Huygens VOC 0010.1](https://resources.huygens.knaw.nl/das/detailVoyage/91064), [Dutch Mauritius](https://en.wikipedia.org/wiki/Dutch_Mauritius) |
+| 2 | Names of the five ships (not in GDD) | Added | *Amsterdam*, *Vriesland* (Friesland), *Gelderland*, *Utrecht* and *Zeelandia* (Zeeland). The other three (*Mauritius*, *Hollandia*, *Overijssel*) went with van Neck to Madagascar. | Huygens voyages [0010.1](https://resources.huygens.knaw.nl/das/detailVoyage/91064)–[0017.1](https://resources.huygens.knaw.nl/das/detailVoyage/91071), [nl.wikipedia: Wybrand van Warwijck](https://nl.wikipedia.org/wiki/Wybrand_van_Warwijck) |
+| 3 | The player's ship *Amsterdam* is "van Warwijck's flagship" | OK, with a nuance | The *Amsterdam* (master Kornelis Jansz. Fortuin, 500 tons) carried van Warwijck. It was the flagship of his squadron of five; the fleet's flagship was van Neck's *Mauritius*, which never reached the island. | [Huygens VOC 0010.1](https://resources.huygens.knaw.nl/das/detailVoyage/91064) |
+| 4 | Island sighted on 17 September | OK | Both Wikipedia pages give 17 September. | [Dutch Mauritius](https://en.wikipedia.org/wiki/Dutch_Mauritius), [nl.wikipedia](https://nl.wikipedia.org/wiki/Wybrand_van_Warwijck) |
+| 5 | Anchored on 20 September | Sources differ | English Wikipedia: entered the bay on 20 September. Huygens: took on provisions on the island from 19 September. Dutch Wikipedia: first men ashore the day after the sighting (18th), thanksgiving service two days later. Safer wording: "arrived 17–20 September". | as rows 1 and 4 |
+| 6 | Bay named Port de Warwick, now Grand Port | OK | "Port de Warwick" (English Wikipedia); the 1598 drawing by Heyndrick Jolinck is titled *Warwijck's Harbour*. The GDD's optional Dutch name "Warwijck Haven" fits this. | [Dutch Mauritius](https://en.wikipedia.org/wiki/Dutch_Mauritius), [Atlas of Mutual Heritage 5878](https://www.atlasofmutualheritage.nl/en/id/5878) |
+| 7 | Named "after Prince Maurice of Nassau" | Minor correction | In 1598 Maurits was Count Maurice of Nassau, stadtholder; he only became Prince of Orange in 1618. Period-safe wording: "after Maurice of Nassau, the stadtholder". English Wikipedia's claim that the island was also named after the ship *Mauritius* is doubtful, since that ship was not there (row 2). | [Maurice, Prince of Orange](https://en.wikipedia.org/wiki/Maurice,_Prince_of_Orange) |
+| 8 | Stayed until early October | OK | Left on 2 October (Wikipedia and Huygens). | rows 1 and 4 |
+| 9 | Heyndrick Jolinck's drawing, a reference for the map | OK, detail added | Jolinck was helmsman of the *Vriesland*; pen drawing, Sept or Oct 1598, Nationaal Archief 1.01.14 inv. 60 fol. 50. | [Atlas of Mutual Heritage 5878](https://www.atlasofmutualheritage.nl/en/id/5878) |
+| 10 | Telescopes first made in the Netherlands around 1608 | OK | Lipperhey's patent request is dated 2 October 1608, ten years after the game. The "new Dutch glass" liberty stands as written. | [History of the telescope](https://en.wikipedia.org/wiki/History_of_the_telescope) |
+| 11 | Arab and Portuguese sailors passed by, nobody settled | OK | The Cantino map (c. 1502) shows the island as *Dina Arobi*, an Arabic-derived name. The Portuguese reached it in 1507 (named *Cirne*) and never settled. Whether Arab sailors actually landed is not shown by the page. | [History of Mauritius](https://en.wikipedia.org/wiki/History_of_Mauritius) |
+| 12 | Dutch settled in 1638 and later left | OK | VOC settlement 1638–1710. | [Dutch Mauritius](https://en.wikipedia.org/wiki/Dutch_Mauritius) |
+| 13 | Dodo gone "within about 70 years" | Minor correction | The last widely accepted sighting was in 1662, 64 years after 1598. "Within about 65 years" is closer. | [Dodo](https://en.wikipedia.org/wiki/Dodo) |
+| 14 | Animals had no fear of people | OK | Dutch Wikipedia, summarising the voyage account: the birds knew no enemies and were easily caught by the dozen. | [nl.wikipedia](https://nl.wikipedia.org/wiki/Wybrand_van_Warwijck) |
+
+## Notes for the writers
+
+- **Ship's crew:** the Huygens record lists 106 people aboard the *Amsterdam* when it left.
+- **Naming:** the Dutch first called it *Prins Maurits van Nassaueiland* (English Wikipedia). The Atlas of Mutual Heritage says the island was called *Diego Rodriguez* before 1598. That conflicts with Wikipedia, where *Diogo Rodrigues* is Rodrigues island and Mauritius was *Cirne*. This needs a historian.
+- **Primary source to ask the reviewer about:** Keuning (ed.), *De tweede schipvaart der Nederlanders naar Oost-Indië onder Jacob Cornelisz. van Neck en Wybrant Warwijck, 1598–1600* (Linschoten-Vereeniging, 1938–1951). It holds the journals and was not consulted here.

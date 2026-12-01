@@ -1,0 +1,2337 @@
+{
+  "_meta": {
+    "description": "Creatures and plants in the GDD sketchbook, checked against Wikipedia pages that cite the IUCN Red List, plus suggested 1598 natives the GDD misses.",
+    "status_values": "Extinct | Threatened (IUCN CR/EN/VU) | Surviving (IUCN NT/LC) | Gone from Mauritius | null (not checked). gdd_status is what the GDD says.",
+    "iucn_category": "As stated on the source page (Wikipedia infobox citing the IUCN Red List). The IUCN site itself was not queried; re-check before writing final in-game text.",
+    "present_main_island_1598": "true = native and alive on the main island in 1598 per the source or its extinction date; false = not native; null = not established.",
+    "habitat_zone": "Zones from the GDD's habitat zone table.",
+    "verified_rule": "true when the opened page confirms the scientific name, the IUCN category and the species' presence on Mauritius. Group entries (seabirds, snails, butterflies) stay false until a species-level Mauritian source is found.",
+    "flags": "Problems with the GDD entry: wrong name, wrong status, not native, or placement doubts."
+  },
+  "species": [
+    {
+      "id": "dodo",
+      "group": "bird",
+      "common_name": "Dodo",
+      "gdd_scientific_name": "Raphus cucullatus",
+      "scientific_name": "Raphus cucullatus",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "1662 (last widely accepted sighting)",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest",
+        "Mangrove and marsh"
+      ],
+      "model_family": "Dodo (unique)",
+      "gdd_where": "Lowland forest, Mare aux Songes marsh, southeast coast",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dodo"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_red_rail",
+      "group": "bird",
+      "common_name": "Mauritius red rail",
+      "gdd_scientific_name": "Aphanapteryx bonasia",
+      "scientific_name": "Aphanapteryx bonasia",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "shortly after 1693",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Rail (unique)",
+      "gdd_where": "Forest floor, everywhere",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Aphanapteryx_bonasia"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "broad-billed_parrot",
+      "group": "bird",
+      "common_name": "Broad-billed parrot",
+      "gdd_scientific_name": "Lophopsittacus mauritianus",
+      "scientific_name": "Lophopsittacus mauritianus",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "by the 1680s",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Parrot: large, dark, huge beak",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Broad-billed_parrot"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_grey_parrot",
+      "group": "bird",
+      "common_name": "Mauritius grey parrot",
+      "gdd_scientific_name": "Psittacula bensoni",
+      "scientific_name": "Psittacula bensoni",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "1764",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Parrot: medium, grey",
+      "gdd_where": "Lowland and upland forest",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Psittacula_bensoni"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "echo_parakeet",
+      "group": "bird",
+      "common_name": "Echo parakeet",
+      "gdd_scientific_name": "Psittacula eques",
+      "scientific_name": "Psittacula eques",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Parrot: medium, green",
+      "gdd_where": "Black River Gorges",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Echo_parakeet"
+      ],
+      "verified": true,
+      "notes": "In 1598 it was widespread in forest, not only in the Gorges (today's refuge)."
+    },
+    {
+      "id": "mauritius_blue_pigeon",
+      "group": "bird",
+      "common_name": "Mauritius blue pigeon",
+      "gdd_scientific_name": "Alectroenas nitidissimus",
+      "scientific_name": "Alectroenas nitidissima",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "1830s",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Pigeon: blue, white and red",
+      "gdd_where": "Upland forest canopy",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [
+        "spelling: IOC emended the species name to nitidissima (2012)"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_blue_pigeon"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "pink_pigeon",
+      "group": "bird",
+      "common_name": "Pink pigeon",
+      "gdd_scientific_name": "Nesoenas mayeri",
+      "scientific_name": "Nesoenas mayeri",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Pigeon: pink and brown",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Pink_pigeon"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_sheldgoose",
+      "group": "bird",
+      "common_name": "Mauritius sheldgoose",
+      "gdd_scientific_name": "Alopochen mauritiana",
+      "scientific_name": "Alopochen mauritiana",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "1698",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Mangrove and marsh"
+      ],
+      "model_family": "Waterfowl: large",
+      "gdd_where": "Marshes, Mare aux Vacoas",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [
+        "placement: Wikipedia says accounts place it mostly on the north side of the island, not the central plateau"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_sheldgoose"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_duck_(mascarene_teal)",
+      "group": "bird",
+      "common_name": "Mauritius duck (Mascarene teal)",
+      "gdd_scientific_name": "Anas theodori",
+      "scientific_name": "Anas theodori",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "around 1700 on Mauritius",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Mangrove and marsh",
+        "Rivers and lakes"
+      ],
+      "model_family": "Waterfowl: small",
+      "gdd_where": "Marshes, crater lakes, river pools",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [
+        "name: usual English name is Mascarene teal"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mascarene_teal"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_night_heron",
+      "group": "bird",
+      "common_name": "Mauritius night heron",
+      "gdd_scientific_name": "Nycticorax mauritianus",
+      "scientific_name": "Nycticorax mauritianus",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "probably 1690s (uncertain)",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Mangrove and marsh"
+      ],
+      "model_family": "Heron (unique)",
+      "gdd_where": "River mouths, mangroves, at dusk",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_night_heron"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_kestrel",
+      "group": "bird",
+      "common_name": "Mauritius kestrel",
+      "gdd_scientific_name": "Falco punctatus",
+      "scientific_name": "Falco punctatus",
+      "status": "Threatened",
+      "iucn_category": "Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Cliffs and summits",
+        "Upland forest"
+      ],
+      "model_family": "Raptor: small falcon",
+      "gdd_where": "Gorge cliffs, Moka range",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_kestrel"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_owl",
+      "group": "bird",
+      "common_name": "Mauritius owl",
+      "gdd_scientific_name": "Mascarenotus sauzieri",
+      "scientific_name": "Otus sauzieri",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "by 1859",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest",
+        "Caves"
+      ],
+      "model_family": "Raptor: owl body",
+      "gdd_where": "Gorges and cave mouths, at night",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [
+        "name: Mascarenotus sauzieri is outdated; moved to Otus sauzieri after a 2018 DNA study"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_owl"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_cuckooshrike",
+      "group": "bird",
+      "common_name": "Mauritius cuckooshrike",
+      "gdd_scientific_name": "Lalage typica",
+      "scientific_name": "Lalage typica",
+      "status": "Threatened",
+      "iucn_category": "Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Songbird: medium, grey",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_cuckooshrike"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_bulbul",
+      "group": "bird",
+      "common_name": "Mauritius bulbul",
+      "gdd_scientific_name": "Hypsipetes olivaceus",
+      "scientific_name": "Hypsipetes olivaceus",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Songbird: medium, olive",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_bulbul"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_fody",
+      "group": "bird",
+      "common_name": "Mauritius fody",
+      "gdd_scientific_name": "Foudia rubra",
+      "scientific_name": "Foudia rubra",
+      "status": "Threatened",
+      "iucn_category": "Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Songbird: small, red head",
+      "gdd_where": "Wet forest",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_fody"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mascarene_paradise_flycatcher",
+      "group": "bird",
+      "common_name": "Mascarene paradise flycatcher",
+      "gdd_scientific_name": "Terpsiphone bourbonnensis",
+      "scientific_name": "Terpsiphone bourbonnensis desolata (Mauritius subspecies)",
+      "status": "Surviving",
+      "iucn_category": "Least Concern (species)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Dry lowland forest"
+      ],
+      "model_family": "Songbird: small, long tail",
+      "gdd_where": "Plaine des Roches lowland forest",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [
+        "status: GDD says Threatened; IUCN lists the species as Least Concern. Status of the Mauritius subspecies alone not checked"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mascarene_paradise_flycatcher"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_olive_white-eye",
+      "group": "bird",
+      "common_name": "Mauritius olive white-eye",
+      "gdd_scientific_name": "Zosterops chloronothos",
+      "scientific_name": "Zosterops chloronothos",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Songbird: tiny, olive",
+      "gdd_where": "Wet upland forest",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_olive_white-eye"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_grey_white-eye",
+      "group": "bird",
+      "common_name": "Mauritius grey white-eye",
+      "gdd_scientific_name": "Zosterops mauritianus",
+      "scientific_name": "Zosterops mauritianus",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Songbird: tiny, grey",
+      "gdd_where": "Everywhere",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritius_grey_white-eye"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "white-tailed_tropicbird",
+      "group": "bird",
+      "common_name": "White-tailed tropicbird",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Phaethon lepturus",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Cliffs and summits",
+        "Islets"
+      ],
+      "model_family": "Seabird: slim, long tail streamers",
+      "gdd_where": "Cliffs, northern islets",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/White-tailed_tropicbird"
+      ],
+      "verified": false,
+      "notes": "Breeding on Mauritius not stated on the opened page."
+    },
+    {
+      "id": "red-tailed_tropicbird",
+      "group": "bird",
+      "common_name": "Red-tailed tropicbird",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Phaethon rubricauda",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Cliffs and summits",
+        "Islets"
+      ],
+      "model_family": "Seabird: slim, long tail streamers",
+      "gdd_where": "Cliffs, northern islets",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Red-tailed_tropicbird"
+      ],
+      "verified": true,
+      "notes": "Page states it breeds on Mauritius islets."
+    },
+    {
+      "id": "petrels_and_shearwaters",
+      "group": "bird",
+      "common_name": "Petrels and shearwaters",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Pterodroma arminjoniana (Round Island petrel); Ardenna pacifica (wedge-tailed shearwater)",
+      "status": "Surviving",
+      "iucn_category": "Vulnerable (petrel); Least Concern (shearwater)",
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Islets",
+        "Open sea"
+      ],
+      "model_family": "Seabird: slim",
+      "gdd_where": "Round Island, northern islets",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [
+        "status: Round Island petrel is Vulnerable, so 'Surviving' undersells it"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Trindade_petrel",
+        "https://en.wikipedia.org/wiki/Wedge-tailed_shearwater"
+      ],
+      "verified": false,
+      "notes": "Wedge-tailed shearwater breeds on Round Island (page). Whether the petrel colony existed in 1598 is unknown."
+    },
+    {
+      "id": "terns_and_noddies",
+      "group": "bird",
+      "common_name": "Terns and noddies",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Anous tenuirostris (lesser noddy); Anous stolidus; Onychoprion fuscatus",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Islets",
+        "Lagoon"
+      ],
+      "model_family": "Seabird: slim, small",
+      "gdd_where": "Islets, reef edge",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Lesser_noddy",
+        "https://en.wikipedia.org/wiki/Brown_noddy",
+        "https://en.wikipedia.org/wiki/Sooty_tern"
+      ],
+      "verified": false,
+      "notes": "Lesser noddy page mentions Mauritius; others not."
+    },
+    {
+      "id": "boobies",
+      "group": "bird",
+      "common_name": "Boobies",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Sula dactylatra; Sula sula; Sula leucogaster",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Islets"
+      ],
+      "model_family": "Seabird: large",
+      "gdd_where": "Islets",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Masked_booby",
+        "https://en.wikipedia.org/wiki/Red-footed_booby",
+        "https://en.wikipedia.org/wiki/Brown_booby"
+      ],
+      "verified": false,
+      "notes": "Red-footed booby breeding stated for St Brandon, not the Mauritius islets. Present near Mauritius in 1598 not confirmed."
+    },
+    {
+      "id": "frigatebirds",
+      "group": "bird",
+      "common_name": "Frigatebirds",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Fregata minor; Fregata ariel",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Open sea"
+      ],
+      "model_family": "Seabird: large, forked tail",
+      "gdd_where": "Soaring over the north coast",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Great_frigatebird",
+        "https://en.wikipedia.org/wiki/Lesser_frigatebird"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "mascarene_swiftlet",
+      "group": "bird",
+      "common_name": "Mascarene swiftlet",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Aerodramus francicus",
+      "status": "Surviving",
+      "iucn_category": "Near Threatened",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Caves"
+      ],
+      "model_family": "Songbird: small, swift shape",
+      "gdd_where": "Lava tubes",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mascarene_swiftlet"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "saddle-backed_mauritius_giant_tortoise",
+      "group": "reptile",
+      "common_name": "Saddle-backed Mauritius giant tortoise",
+      "gdd_scientific_name": "Cylindraspis inepta",
+      "scientific_name": "Cylindraspis inepta",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest"
+      ],
+      "model_family": "Tortoise: saddle shell",
+      "gdd_where": "Dry lowlands, Île aux Aigrettes",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cylindraspis_inepta"
+      ],
+      "verified": true,
+      "notes": "Extinction year not stated on the page (around 1700s per general literature; unverified)."
+    },
+    {
+      "id": "domed_mauritius_giant_tortoise",
+      "group": "reptile",
+      "common_name": "Domed Mauritius giant tortoise",
+      "gdd_scientific_name": "Cylindraspis triserrata",
+      "scientific_name": "Cylindraspis triserrata",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest"
+      ],
+      "model_family": "Tortoise: domed shell",
+      "gdd_where": "Dry west and north lowlands, waterholes",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cylindraspis_triserrata"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_giant_skink",
+      "group": "reptile",
+      "common_name": "Mauritius giant skink",
+      "gdd_scientific_name": "Leiolopisma mauritiana",
+      "scientific_name": "Leiolopisma mauritiana",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Skink: very large",
+      "gdd_where": "Lowland forest floor",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Leiolopisma_mauritiana"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "telfairs_skink",
+      "group": "reptile",
+      "common_name": "Telfair's skink",
+      "gdd_scientific_name": "Leiolopisma telfairii",
+      "scientific_name": "Leiolopisma telfairii",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Islets",
+        "Dry lowland forest"
+      ],
+      "model_family": "Skink: large",
+      "gdd_where": "Round Island, rare on the mainland",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Leiolopisma_telfairii"
+      ],
+      "verified": true,
+      "notes": "Page: once numerous on Mauritius and Flat Island; supports the GDD's mainland presence in 1598."
+    },
+    {
+      "id": "bojers_skink",
+      "group": "reptile",
+      "common_name": "Bojer's skink",
+      "gdd_scientific_name": "Gongylomorphus bojerii",
+      "scientific_name": "Gongylomorphus bojerii",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Islets",
+        "Upland forest"
+      ],
+      "model_family": "Skink: small, bronze",
+      "gdd_where": "Islets, coastal rocks",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [
+        "placement: page says it also survives in patches of Black River Gorges, not only on islets"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bojer's_skink"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "boutons_skink",
+      "group": "reptile",
+      "common_name": "Bouton's skink",
+      "gdd_scientific_name": "Cryptoblepharus boutonii",
+      "scientific_name": "Cryptoblepharus boutonii",
+      "status": "Surviving",
+      "iucn_category": "Near Threatened",
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Beach and coast"
+      ],
+      "model_family": "Skink: small, slim",
+      "gdd_where": "Coastal rocks at the splash zone",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cryptoblepharus_boutonii"
+      ],
+      "verified": false,
+      "notes": "Mauritius occurrence not stated on the opened page; taxonomy of Mascarene Cryptoblepharus needs a reviewer."
+    },
+    {
+      "id": "ornate_day_gecko",
+      "group": "reptile",
+      "common_name": "Ornate day gecko",
+      "gdd_scientific_name": "Phelsuma ornata",
+      "scientific_name": "Phelsuma ornata",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Beach and coast",
+        "Dry lowland forest"
+      ],
+      "model_family": "Gecko: green with blue and red",
+      "gdd_where": "Palms, coastal forest",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Phelsuma_ornata"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "blue-tailed_day_gecko",
+      "group": "reptile",
+      "common_name": "Blue-tailed day gecko",
+      "gdd_scientific_name": "Phelsuma cepediana",
+      "scientific_name": "Phelsuma cepediana",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Gecko: green with blue tail",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Phelsuma_cepediana"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "lowland_forest_day_gecko",
+      "group": "reptile",
+      "common_name": "Lowland forest day gecko",
+      "gdd_scientific_name": "Phelsuma guimbeaui",
+      "scientific_name": "Phelsuma guimbeaui",
+      "status": "Threatened",
+      "iucn_category": "Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Gecko: green with red spots",
+      "gdd_where": "Lowland forest",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Phelsuma_guimbeaui"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "günthers_gecko",
+      "group": "reptile",
+      "common_name": "Günther's gecko",
+      "gdd_scientific_name": "Phelsuma guentheri",
+      "scientific_name": "Phelsuma guentheri",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Islets"
+      ],
+      "model_family": "Gecko: large, grey-brown",
+      "gdd_where": "Round Island, palms",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Phelsuma_guentheri"
+      ],
+      "verified": true,
+      "notes": "Survives only on Round Island; mainland presence in 1598 per GDD's assumption."
+    },
+    {
+      "id": "lesser_night_gecko",
+      "group": "reptile",
+      "common_name": "Lesser night gecko",
+      "gdd_scientific_name": "Nactus coindemirensis",
+      "scientific_name": "Nactus coindemirensis",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable",
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Islets"
+      ],
+      "model_family": "Gecko: small, brown",
+      "gdd_where": "Islets, under rocks at night",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Lesser_night_gecko"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "round_island_boa",
+      "group": "reptile",
+      "common_name": "Round Island boa",
+      "gdd_scientific_name": "Casarea dussumieri",
+      "scientific_name": "Casarea dussumieri",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable (infobox; page text also says Endangered)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Islets"
+      ],
+      "model_family": "Snake: slim boa",
+      "gdd_where": "Round Island palm litter, rare on the mainland",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Casarea_dussumieri"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "round_island_burrowing_boa",
+      "group": "reptile",
+      "common_name": "Round Island burrowing boa",
+      "gdd_scientific_name": "Bolyeria multocarinata",
+      "scientific_name": "Bolyeria multocarinata",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "1975 (last seen)",
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Islets"
+      ],
+      "model_family": "Snake: slim boa, darker",
+      "gdd_where": "Round Island, in loose soil",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bolyeria_multocarinata"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritian_blind_snake",
+      "group": "reptile",
+      "common_name": "Mauritian blind snake",
+      "gdd_scientific_name": "Typhlops cariei",
+      "scientific_name": "Madatyphlops cariei",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Snake: tiny, worm-like",
+      "gdd_where": "Leaf litter, found with the hand lens",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [
+        "name: accepted genus is Madatyphlops"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Madatyphlops_cariei"
+      ],
+      "verified": true,
+      "notes": "Known from subfossils; when it died out is not stated, so 1598 presence is a reasonable assumption."
+    },
+    {
+      "id": "green_sea_turtle",
+      "group": "reptile",
+      "common_name": "Green sea turtle",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Chelonia mydas",
+      "status": "Surviving",
+      "iucn_category": "Least Concern (global, reassessed 2025)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Lagoon",
+        "Beach and coast"
+      ],
+      "model_family": "Sea turtle",
+      "gdd_where": "Lagoon, nests on quiet beaches at night",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [
+        "status: IUCN moved the global population from Endangered to Least Concern in 2025; GDD says Threatened"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Green_sea_turtle"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "hawksbill_sea_turtle",
+      "group": "reptile",
+      "common_name": "Hawksbill sea turtle",
+      "gdd_scientific_name": "(not given)",
+      "scientific_name": "Eretmochelys imbricata",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Lagoon"
+      ],
+      "model_family": "Sea turtle: patterned shell",
+      "gdd_where": "Reef edge, coral",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritian_flying_fox",
+      "group": "mammal",
+      "common_name": "Mauritian flying fox",
+      "gdd_scientific_name": "Pteropus niger",
+      "scientific_name": "Pteropus niger",
+      "status": "Threatened",
+      "iucn_category": "Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest",
+        "Wet lowland forest",
+        "Caves"
+      ],
+      "model_family": "Fruit bat: large",
+      "gdd_where": "Forest roosts, Surinam tube, flies at dusk",
+      "in_gdd": true,
+      "gdd_status": "Threatened",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritian_flying_fox"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "lesser_mascarene_flying_fox",
+      "group": "mammal",
+      "common_name": "Lesser Mascarene flying fox",
+      "gdd_scientific_name": "Pteropus subniger",
+      "scientific_name": "Pteropus subniger",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "1864–1873",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest",
+        "Caves"
+      ],
+      "model_family": "Fruit bat: smaller, reddish",
+      "gdd_where": "Hollow trees, caves",
+      "in_gdd": true,
+      "gdd_status": "Extinct",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Lesser_Mascarene_flying_fox"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritian_tomb_bat",
+      "group": "mammal",
+      "common_name": "Mauritian tomb bat",
+      "gdd_scientific_name": "Taphozous mauritianus",
+      "scientific_name": "Taphozous mauritianus",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Cliffs and summits",
+        "Caves"
+      ],
+      "model_family": "Small bat",
+      "gdd_where": "Cliff cracks, cave mouths",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mauritian_tomb_bat"
+      ],
+      "verified": false,
+      "notes": "Widespread African species; Mauritius occurrence not stated on the opened page."
+    },
+    {
+      "id": "mascarene_free-tailed_bat",
+      "group": "mammal",
+      "common_name": "Mascarene free-tailed bat",
+      "gdd_scientific_name": "Mormopterus acetabulosus",
+      "scientific_name": "Mormopterus acetabulosus",
+      "status": "Threatened",
+      "iucn_category": "Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Caves"
+      ],
+      "model_family": "Small bat: darker",
+      "gdd_where": "Caves, hunts at dusk",
+      "in_gdd": true,
+      "gdd_status": "Surviving",
+      "flags": [
+        "status: GDD says Surviving; IUCN lists it as Endangered (2017)",
+        "name: Wikipedia title is 'Natal free-tailed bat'"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Natal_free-tailed_bat"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "dugong",
+      "group": "mammal",
+      "common_name": "Dugong",
+      "gdd_scientific_name": "Dugong dugon",
+      "scientific_name": "Dugong dugon",
+      "status": "Gone from Mauritius",
+      "iucn_category": "Vulnerable (global)",
+      "extinction": "disappeared from Mauritius waters (date not stated)",
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Lagoon"
+      ],
+      "model_family": "Dugong (unique)",
+      "gdd_where": "Seagrass in the lagoon, rare",
+      "in_gdd": true,
+      "gdd_status": "Gone from Mauritius",
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dugong"
+      ],
+      "verified": false,
+      "notes": "Page says dugongs disappeared from Mauritius waters but gives no date; presence in 1598 needs a historical source."
+    },
+    {
+      "id": "land_snails:_tropidophora",
+      "group": "invertebrate",
+      "common_name": "Land snails: Tropidophora",
+      "gdd_scientific_name": "Tropidophora",
+      "scientific_name": "Tropidophora (genus)",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Snail: shell variant 1",
+      "gdd_where": "Forest floor, hand lens",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tropidophora"
+      ],
+      "verified": false,
+      "notes": "Opened genus page did not confirm Mauritian species; reviewer to name a species."
+    },
+    {
+      "id": "land_snails:_pachystyla",
+      "group": "invertebrate",
+      "common_name": "Land snails: Pachystyla",
+      "gdd_scientific_name": "Pachystyla",
+      "scientific_name": "Pachystyla (genus)",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Snail: shell variant 2",
+      "gdd_where": "Upland forest, hand lens",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Pachystyla"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "land_snails:_gonospira",
+      "group": "invertebrate",
+      "common_name": "Land snails: Gonospira",
+      "gdd_scientific_name": "Gonospira",
+      "scientific_name": "Gonospira (genus)",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Upland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Snail: shell variant 3",
+      "gdd_where": "Tree bark, hand lens",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Gonospira"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "mauritian_giant_millipede",
+      "group": "invertebrate",
+      "common_name": "Mauritian giant millipede",
+      "gdd_scientific_name": null,
+      "scientific_name": null,
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Upland forest",
+        "Caves"
+      ],
+      "model_family": "Millipede",
+      "gdd_where": "Damp forest floor, caves",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "identity: no native giant millipede species found on an opened page"
+      ],
+      "source_urls": [],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "native_stick_insect",
+      "group": "invertebrate",
+      "common_name": "Native stick insect",
+      "gdd_scientific_name": null,
+      "scientific_name": null,
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Stick insect",
+      "gdd_where": "Shrubs, hand lens",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "identity: no species named; reviewer to supply one"
+      ],
+      "source_urls": [],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "butterflies_(3_kinds)",
+      "group": "invertebrate",
+      "common_name": "Butterflies (3 kinds)",
+      "gdd_scientific_name": null,
+      "scientific_name": "suggested: Papilio manlius; Euploea euphon; Salamis augustina vinsoni",
+      "status": null,
+      "iucn_category": "Near Threatened (P. manlius); Vulnerable (E. euphon)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Dry lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Butterfly: 3 wing patterns",
+      "gdd_where": "Clearings, flowers",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Papilio_manlius",
+        "https://en.wikipedia.org/wiki/Euploea_euphon",
+        "https://en.wikipedia.org/wiki/Salamis_augustina"
+      ],
+      "verified": false,
+      "notes": "Three Mascarene natives offered as the three kinds; endemic-to-Mauritius status of each stated on their pages."
+    },
+    {
+      "id": "beetles_(2_kinds)",
+      "group": "invertebrate",
+      "common_name": "Beetles (2 kinds)",
+      "gdd_scientific_name": null,
+      "scientific_name": null,
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Beetle: 2 colours",
+      "gdd_where": "Bark, dead wood",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "identity: no species named"
+      ],
+      "source_urls": [],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "freshwater_eel",
+      "group": "freshwater",
+      "common_name": "Freshwater eel",
+      "gdd_scientific_name": null,
+      "scientific_name": "Anguilla marmorata (suggested)",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Rivers and lakes"
+      ],
+      "model_family": "Eel",
+      "gdd_where": "River pools, under waterfalls",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Giant_mottled_eel"
+      ],
+      "verified": false,
+      "notes": "Mauritius not mentioned on the opened page."
+    },
+    {
+      "id": "gobies",
+      "group": "freshwater",
+      "common_name": "Gobies",
+      "gdd_scientific_name": null,
+      "scientific_name": "Sicyopterus lagocephalus (suggested)",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Rivers and lakes"
+      ],
+      "model_family": "Small fish",
+      "gdd_where": "Fast streams, clinging to rocks",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sicyopterus_lagocephalus"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "mullets",
+      "group": "freshwater",
+      "common_name": "Mullets",
+      "gdd_scientific_name": null,
+      "scientific_name": null,
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Rivers and lakes",
+        "Lagoon"
+      ],
+      "model_family": "Small fish: larger, silver",
+      "gdd_where": "River mouths",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "native_freshwater_shrimp",
+      "group": "freshwater",
+      "common_name": "Native freshwater shrimp",
+      "gdd_scientific_name": null,
+      "scientific_name": "Macrobrachium (genus, suggested)",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Rivers and lakes"
+      ],
+      "model_family": "Shrimp",
+      "gdd_where": "Clear streams",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Macrobrachium"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "humpback_whale",
+      "group": "mammal",
+      "common_name": "Humpback whale",
+      "gdd_scientific_name": null,
+      "scientific_name": "Megaptera novaeangliae",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Open sea"
+      ],
+      "model_family": "Whale",
+      "gdd_where": "Open sea off the west and south",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Humpback_whale"
+      ],
+      "verified": false,
+      "notes": "Seasonal presence off Mauritius in Sept–Oct not stated on the opened page."
+    },
+    {
+      "id": "spinner_dolphin",
+      "group": "mammal",
+      "common_name": "Spinner dolphin",
+      "gdd_scientific_name": null,
+      "scientific_name": "Stenella longirostris",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Lagoon",
+        "Open sea"
+      ],
+      "model_family": "Dolphin",
+      "gdd_where": "Tamarin bay, follows the longboat",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Spinner_dolphin"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "black_ebony",
+      "group": "plant",
+      "common_name": "Black ebony",
+      "gdd_scientific_name": "Diospyros tessellaria",
+      "scientific_name": "Diospyros tessellaria",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable (IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Hardwood: dark trunk, small leaves",
+      "gdd_where": "Lowland and mid forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Diospyros_tessellaria"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "tambalacoque___dodo_tree",
+      "group": "plant",
+      "common_name": "Tambalacoque / dodo tree",
+      "gdd_scientific_name": "Sideroxylon grandiflorum",
+      "scientific_name": "Sideroxylon grandiflorum",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Hardwood: tall, large fruit",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sideroxylon_grandiflorum"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "bois_de_natte",
+      "group": "plant",
+      "common_name": "Bois de natte",
+      "gdd_scientific_name": "Labourdonnaisia glauca, L. calophylloides",
+      "scientific_name": "Labourdonnaisia glauca; Labourdonnaisia calophylloides",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Hardwood: tall, straight trunk",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Labourdonnaisia"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "tatamaka",
+      "group": "plant",
+      "common_name": "Tatamaka",
+      "gdd_scientific_name": "Calophyllum euryphyllum",
+      "scientific_name": "Calophyllum tacamahaca",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Hardwood: glossy wide leaves",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "WRONG NAME: Calophyllum euryphyllum is a New Guinea species; the Mauritian takamaka is C. tacamahaca"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Calophyllum_tacamahaca"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "makak",
+      "group": "plant",
+      "common_name": "Makak",
+      "gdd_scientific_name": "Mimusops maxima",
+      "scientific_name": "Mimusops balata (M. maxima redirects here)",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Hardwood: tall, rounded crown",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "name: Wikipedia treats Mimusops maxima under M. balata; check current name and that 'makak' is this tree"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mimusops_balata"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "colophane",
+      "group": "plant",
+      "common_name": "Colophane",
+      "gdd_scientific_name": "Canarium paniculatum",
+      "scientific_name": "Canarium paniculatum",
+      "status": "Threatened",
+      "iucn_category": "Endangered (IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Hardwood: pale trunk",
+      "gdd_where": "Upland forest, resin on bark",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Canarium_paniculatum"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "olive_wood",
+      "group": "plant",
+      "common_name": "Olive wood",
+      "gdd_scientific_name": "Cassine orientalis",
+      "scientific_name": "Elaeodendron orientale",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Hardwood: small, twisted",
+      "gdd_where": "Mid forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "name: Cassine orientalis is a synonym of Elaeodendron orientale",
+        "duplicate: both this and Olea lancea are called 'bois d'olive'"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cassine_orientalis"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "bois_dolive",
+      "group": "plant",
+      "common_name": "Bois d'olive",
+      "gdd_scientific_name": "Olea lancea",
+      "scientific_name": "Olea lancea",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest"
+      ],
+      "model_family": "Hardwood: small, narrow leaves",
+      "gdd_where": "Dry lowlands",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Olea_lancea"
+      ],
+      "verified": true,
+      "notes": "Page: known from Madagascar, Mauritius, Réunion and Rodrigues."
+    },
+    {
+      "id": "mauritian_ironwood",
+      "group": "plant",
+      "common_name": "Mauritian ironwood",
+      "gdd_scientific_name": "Sideroxylon puberulum",
+      "scientific_name": "Sideroxylon puberulum",
+      "status": "Threatened",
+      "iucn_category": "Vulnerable",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest"
+      ],
+      "model_family": "Hardwood: dense, grey trunk",
+      "gdd_where": "Dry west",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "name: page calls it 'manglier rouge', not ironwood/bois de fer; check the common name"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sideroxylon_puberulum"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "mangroves",
+      "group": "plant",
+      "common_name": "Mangroves",
+      "gdd_scientific_name": "Rhizophora mucronata, Bruguiera gymnorhiza",
+      "scientific_name": "Rhizophora mucronata; Bruguiera gymnorhiza",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Mangrove and marsh"
+      ],
+      "model_family": "Mangrove: 2 root styles",
+      "gdd_where": "River mouths, Grand Port bay, Île d'Ambre",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Rhizophora_mucronata",
+        "https://en.wikipedia.org/wiki/Bruguiera_gymnorhiza"
+      ],
+      "verified": false,
+      "notes": "Bruguiera confirmed native; Rhizophora on Mauritius not confirmed on the opened page."
+    },
+    {
+      "id": "hurricane_palm",
+      "group": "plant",
+      "common_name": "Hurricane palm",
+      "gdd_scientific_name": "Dictyosperma album",
+      "scientific_name": "Dictyosperma album",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Beach and coast",
+        "Dry lowland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Feather palm",
+      "gdd_where": "Coastal and lowland forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dictyosperma_album"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "tectiphiala___dodo_palm",
+      "group": "plant",
+      "common_name": "Tectiphiala / dodo palm",
+      "gdd_scientific_name": "Tectiphiala ferox",
+      "scientific_name": "Tectiphiala ferox",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered (IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest",
+        "Mangrove and marsh"
+      ],
+      "model_family": "Feather palm: spiny trunk",
+      "gdd_where": "Upland marshy forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "name: the nickname 'dodo palm' is not on the opened page"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tectiphiala_ferox"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "bottle_palm",
+      "group": "plant",
+      "common_name": "Bottle palm",
+      "gdd_scientific_name": "Hyophorbe lagenicaulis",
+      "scientific_name": "Hyophorbe lagenicaulis",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered (IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Islets"
+      ],
+      "model_family": "Swollen-trunk palm: bottle shape",
+      "gdd_where": "Round Island, dry coast",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "placement: native only to Round Island; the main-island 'dry coast' is not supported"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hyophorbe_lagenicaulis"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "spindle_palm",
+      "group": "plant",
+      "common_name": "Spindle palm",
+      "gdd_scientific_name": "Hyophorbe verschaffeltii",
+      "scientific_name": "Hyophorbe verschaffeltii",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered",
+      "extinction": null,
+      "present_main_island_1598": false,
+      "habitat_zone": [],
+      "model_family": "Swollen-trunk palm: spindle shape",
+      "gdd_where": "Dry lowlands",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "NOT MAURITIAN: endemic to Rodrigues. Replace with Hyophorbe vaughanii (Mauritius)"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hyophorbe_verschaffeltii"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "latanier_palm",
+      "group": "plant",
+      "common_name": "Latanier palm",
+      "gdd_scientific_name": "Latania loddigesii",
+      "scientific_name": "Latania loddigesii",
+      "status": "Threatened",
+      "iucn_category": "Endangered (IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Beach and coast",
+        "Islets",
+        "Dry lowland forest"
+      ],
+      "model_family": "Fan palm",
+      "gdd_where": "Dry coast, northern islets",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Latania_loddigesii"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "vacoas___screw_pines",
+      "group": "plant",
+      "common_name": "Vacoas / screw pines",
+      "gdd_scientific_name": "Pandanus utilis, P. vandermeerschii, P. barklyi",
+      "scientific_name": "Pandanus utilis; Pandanus vandermeeschii; Pandanus barkleyi",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Rivers and lakes",
+        "Mangrove and marsh",
+        "Beach and coast"
+      ],
+      "model_family": "Pandanus: 3 sizes and leaf colours",
+      "gdd_where": "Streams, marshes, coast",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "origin: Pandanus utilis may be native or a Madagascar introduction (page says origin disputed)",
+        "spelling: pages spell vandermeeschii and barkleyi"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Pandanus_utilis",
+        "https://en.wikipedia.org/wiki/Pandanus_vandermeerschii",
+        "https://en.wikipedia.org/wiki/Pandanus_barkleyi"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "trochetia___boucle_doreille",
+      "group": "plant",
+      "common_name": "Trochetia / boucle d'oreille",
+      "gdd_scientific_name": "Trochetia boutoniana",
+      "scientific_name": "Ruizia boutoniana",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Cliffs and summits"
+      ],
+      "model_family": "Flowering shrub: hanging bell flowers",
+      "gdd_where": "Cliffs and ridges, Le Morne",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "name: Trochetia was merged into Ruizia in 2020; boucle d'oreille is the national flower"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Ruizia_boutoniana"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "wild_hibiscus",
+      "group": "plant",
+      "common_name": "Wild hibiscus",
+      "gdd_scientific_name": null,
+      "scientific_name": "suggested: Hibiscus genevei; Hibiscus fragilis",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered (H. fragilis, IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Cliffs and summits"
+      ],
+      "model_family": "Flowering shrub: open flowers",
+      "gdd_where": "Forest edges",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hibiscus_genevii",
+        "https://en.wikipedia.org/wiki/Hibiscus_fragilis"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "bois_clou",
+      "group": "plant",
+      "common_name": "Bois clou",
+      "gdd_scientific_name": "Eugenia species",
+      "scientific_name": null,
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Small-leaf shrub",
+      "gdd_where": "Mid forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "identity: species not confirmed"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Eugenia"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "café_marron",
+      "group": "plant",
+      "common_name": "Café marron",
+      "gdd_scientific_name": "Coffea myrtifolia, C. macrocarpa",
+      "scientific_name": null,
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Small-leaf shrub: red berries",
+      "gdd_where": "Upland forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "identity: neither species confirmed on an opened page"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Coffea"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "tree_fern",
+      "group": "plant",
+      "common_name": "Tree fern",
+      "gdd_scientific_name": "Cyathea borbonica",
+      "scientific_name": "Alsophila borbonica",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Tree fern",
+      "gdd_where": "Wet uplands, gorges",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "name: accepted as Alsophila borbonica"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cyathea_borbonica"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "birds_nest_fern",
+      "group": "plant",
+      "common_name": "Bird's nest fern",
+      "gdd_scientific_name": "Asplenium nidus",
+      "scientific_name": "Asplenium nidus",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Nest fern",
+      "gdd_where": "On trunks and rocks, wet forest",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Asplenium_nidus"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "native_orchids",
+      "group": "plant",
+      "common_name": "Native orchids",
+      "gdd_scientific_name": "Angraecum, Jumellea, Aeranthes",
+      "scientific_name": null,
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": null,
+      "habitat_zone": [
+        "Wet lowland forest",
+        "Upland forest"
+      ],
+      "model_family": "Orchid: 3 flower shapes and colours",
+      "gdd_where": "On trunks, hand lens",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [
+        "identity: Mauritian species not named"
+      ],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Angraecum",
+        "https://en.wikipedia.org/wiki/Jumellea",
+        "https://en.wikipedia.org/wiki/Aeranthes"
+      ],
+      "verified": false,
+      "notes": ""
+    },
+    {
+      "id": "native_aloe",
+      "group": "plant",
+      "common_name": "Native aloe",
+      "gdd_scientific_name": "Lomatophyllum / Aloe purpurea",
+      "scientific_name": "Aloe purpurea",
+      "status": null,
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Cliffs and summits"
+      ],
+      "model_family": "Aloe",
+      "gdd_where": "Dry rocky slopes",
+      "in_gdd": true,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Aloe_purpurea"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mascarene_coot",
+      "group": "bird",
+      "common_name": "Mascarene coot",
+      "gdd_scientific_name": null,
+      "scientific_name": "Fulica newtonii",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "c. 1700 (last recorded on Mauritius 1693)",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Mangrove and marsh",
+        "Rivers and lakes"
+      ],
+      "model_family": "Waterfowl: small (new: coot)",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mascarene_coot"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritius_wood_pigeon",
+      "group": "bird",
+      "common_name": "Mauritius wood pigeon",
+      "gdd_scientific_name": null,
+      "scientific_name": "Columba thiriouxi",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "around 1730",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Pigeon",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Columba_thiriouxi"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mauritian_turtle_dove",
+      "group": "bird",
+      "common_name": "Mauritian turtle dove",
+      "gdd_scientific_name": null,
+      "scientific_name": "Nesoenas cicur",
+      "status": "Extinct",
+      "iucn_category": "Extinct",
+      "extinction": "around 1730",
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Wet lowland forest"
+      ],
+      "model_family": "Pigeon",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Nesoenas_cicur"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mascarene_martin",
+      "group": "bird",
+      "common_name": "Mascarene martin",
+      "gdd_scientific_name": null,
+      "scientific_name": "Phedina borbonica",
+      "status": "Surviving",
+      "iucn_category": "Least Concern",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Cliffs and summits",
+        "Beach and coast"
+      ],
+      "model_family": "Songbird: small, swift shape",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mascarene_martin"
+      ],
+      "verified": false,
+      "notes": "Mauritius occurrence of this species is assumed from its name; page did not state 'main island'."
+    },
+    {
+      "id": "macchabé_skink",
+      "group": "reptile",
+      "common_name": "Macchabé skink",
+      "gdd_scientific_name": null,
+      "scientific_name": "Gongylomorphus fontenayi",
+      "status": "Threatened",
+      "iucn_category": "Endangered",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Skink: small, bronze",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Gongylomorphus_fontenayi"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "hyophorbe_vaughanii",
+      "group": "plant",
+      "common_name": "Hyophorbe vaughanii",
+      "gdd_scientific_name": null,
+      "scientific_name": "Hyophorbe vaughanii",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered (IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Swollen-trunk palm: spindle shape",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hyophorbe_vaughanii"
+      ],
+      "verified": true,
+      "notes": "Mauritian replacement for the Rodrigues spindle palm."
+    },
+    {
+      "id": "hyophorbe_amaricaulis",
+      "group": "plant",
+      "common_name": "Hyophorbe amaricaulis",
+      "gdd_scientific_name": null,
+      "scientific_name": "Hyophorbe amaricaulis",
+      "status": "Threatened",
+      "iucn_category": null,
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Swollen-trunk palm",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hyophorbe"
+      ],
+      "verified": true,
+      "notes": "One of three Hyophorbe native to Mauritius (genus page)."
+    },
+    {
+      "id": "mauritius_ebony_(île_aux_aigrettes_ebony)",
+      "group": "plant",
+      "common_name": "Mauritius ebony (Île aux Aigrettes ebony)",
+      "gdd_scientific_name": null,
+      "scientific_name": "Diospyros egrettarum",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered (IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Dry lowland forest",
+        "Islets"
+      ],
+      "model_family": "Hardwood: dark trunk, small leaves",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Diospyros_egrettarum"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "bois_dentelle",
+      "group": "plant",
+      "common_name": "Bois dentelle",
+      "gdd_scientific_name": null,
+      "scientific_name": "Elaeocarpus bojeri",
+      "status": "Threatened",
+      "iucn_category": "Critically Endangered (IUCN 2.3)",
+      "extinction": null,
+      "present_main_island_1598": true,
+      "habitat_zone": [
+        "Upland forest"
+      ],
+      "model_family": "Hardwood: tall, straight trunk",
+      "gdd_where": null,
+      "in_gdd": false,
+      "gdd_status": null,
+      "flags": [],
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Elaeocarpus_bojeri"
+      ],
+      "verified": true,
+      "notes": ""
+    }
+  ]
+}

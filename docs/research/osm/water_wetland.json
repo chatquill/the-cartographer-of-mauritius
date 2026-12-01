@@ -1,0 +1,479 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T08:57:09Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 10856204150,
+  "lat": -20.2235563,
+  "lon": 57.4808016,
+  "tags": {
+    "name": "end of the world",
+    "natural": "wetland"
+  }
+},
+{
+  "type": "node",
+  "id": 10908179053,
+  "lat": -20.1413032,
+  "lon": 57.5306657,
+  "tags": {
+    "name": "im",
+    "natural": "wetland",
+    "wetland": "tidalflat"
+  }
+},
+{
+  "type": "way",
+  "id": 22882588,
+  "center": {
+    "lat": -20.3740258,
+    "lon": 57.5050856
+  },
+  "tags": {
+    "boat": "yes",
+    "name": "Mare aux Vacoas Reservoir",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 22894669,
+  "center": {
+    "lat": -20.2597112,
+    "lon": 57.5724673
+  },
+  "tags": {
+    "name": "Valetta Lake",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 23126151,
+  "center": {
+    "lat": -20.2448550,
+    "lon": 57.5636999
+  },
+  "tags": {
+    "name": "Dickson Lake",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 23126309,
+  "center": {
+    "lat": -20.2717541,
+    "lon": 57.5441498
+  },
+  "tags": {
+    "name": "La Digue Hermitage",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 25329039,
+  "center": {
+    "lat": -20.0836986,
+    "lon": 57.5398674
+  },
+  "tags": {
+    "name": "Rivière Piram",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 42354259,
+  "center": {
+    "lat": -20.0851842,
+    "lon": 57.5185812
+  },
+  "tags": {
+    "boat": "yes",
+    "name": "Citron",
+    "natural": "water",
+    "water": "lagoon"
+  }
+},
+{
+  "type": "way",
+  "id": 126262226,
+  "center": {
+    "lat": -20.3511489,
+    "lon": 57.4634978
+  },
+  "tags": {
+    "name": "Tamarin Falls",
+    "natural": "water",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 158605915,
+  "center": {
+    "lat": -20.2558520,
+    "lon": 57.4313627
+  },
+  "tags": {
+    "name": "La Ferme Reservoir",
+    "name:fr": "Réservoir de la Ferme",
+    "natural": "water",
+    "water": "reservoir",
+    "wikidata": "Q34897072"
+  }
+},
+{
+  "type": "way",
+  "id": 170358866,
+  "center": {
+    "lat": -20.1076679,
+    "lon": 57.5808201
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "White Lotus Pond",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 170362048,
+  "center": {
+    "lat": -20.1080108,
+    "lon": 57.5800916
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Giant Water Lily Pond",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 269888814,
+  "center": {
+    "lat": -20.3506211,
+    "lon": 57.6051667
+  },
+  "tags": {
+    "landuse": "reservoir",
+    "name": "Eau Bleue Reservoir",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 304179823,
+  "center": {
+    "lat": -20.1072130,
+    "lon": 57.5787560
+  },
+  "tags": {
+    "name": "Bassin Jumeaux",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 304179824,
+  "center": {
+    "lat": -20.1070425,
+    "lon": 57.5787955
+  },
+  "tags": {
+    "name": "Bassin Jumeaux",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 351208823,
+  "center": {
+    "lat": -20.0027647,
+    "lon": 57.6533699
+  },
+  "tags": {
+    "name": "Paquet Bay",
+    "natural": "water",
+    "water": "lagoon"
+  }
+},
+{
+  "type": "way",
+  "id": 422499557,
+  "center": {
+    "lat": -20.3214661,
+    "lon": 57.5885048
+  },
+  "tags": {
+    "name": "Midlands Dam reservoir",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 422876973,
+  "center": {
+    "lat": -20.2923100,
+    "lon": 57.5804469
+  },
+  "tags": {
+    "landuse": "reservoir",
+    "name": "Piton du Milieu reservoir",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 432142744,
+  "center": {
+    "lat": -20.2199011,
+    "lon": 57.4959396
+  },
+  "tags": {
+    "name": "Bassin Diable",
+    "name:fr": "Bassin Diable",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 461155021,
+  "center": {
+    "lat": -20.3807480,
+    "lon": 57.4586928
+  },
+  "tags": {
+    "name": "Mare Longue Reservoir",
+    "natural": "water",
+    "wikidata": "Q34905830"
+  }
+},
+{
+  "type": "way",
+  "id": 472059485,
+  "center": {
+    "lat": -20.4192504,
+    "lon": 57.6297972
+  },
+  "tags": {
+    "name": "La Mare",
+    "natural": "water",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 498553908,
+  "center": {
+    "lat": -20.2061118,
+    "lon": 57.4177945
+  },
+  "tags": {
+    "name": "Swimming pool",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 507755283,
+  "center": {
+    "lat": -20.2486996,
+    "lon": 57.5223018
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Bagatelle Dam",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 777505839,
+  "center": {
+    "lat": -20.1080542,
+    "lon": 57.5798456
+  },
+  "tags": {
+    "name": "Bassin Smith",
+    "natural": "water",
+    "water": "basin"
+  }
+},
+{
+  "type": "way",
+  "id": 794751759,
+  "center": {
+    "lat": -20.3919583,
+    "lon": 57.3903957
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Ruisseau Minguel",
+    "natural": "water",
+    "tidal": "no",
+    "water": "river"
+  }
+},
+{
+  "type": "way",
+  "id": 794780324,
+  "center": {
+    "lat": -20.3884558,
+    "lon": 57.3918848
+  },
+  "tags": {
+    "name": "Ruisseau Petite Rivière Noire",
+    "natural": "water",
+    "water": "stream"
+  }
+},
+{
+  "type": "way",
+  "id": 1109167214,
+  "center": {
+    "lat": -20.1585720,
+    "lon": 57.7474223
+  },
+  "tags": {
+    "name": "Nandi Island",
+    "natural": "wetland",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 1112417178,
+  "center": {
+    "lat": -20.2716069,
+    "lon": 57.7884026
+  },
+  "tags": {
+    "name": "Anahita",
+    "natural": "water",
+    "salt": "yes",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1188211623,
+  "center": {
+    "lat": -20.1055276,
+    "lon": 57.5807832
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Red Lotus Pond",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1409274273,
+  "center": {
+    "lat": -20.1397741,
+    "lon": 57.7390739
+  },
+  "tags": {
+    "fixme": "possibly not the exact shape and position",
+    "name": "Mare Chrevettes",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1409274274,
+  "center": {
+    "lat": -20.1390608,
+    "lon": 57.7391243
+  },
+  "tags": {
+    "fixme": "possibly not the exact shape and position",
+    "name": "Mare Coq De Bois",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1409274278,
+  "center": {
+    "lat": -20.1399222,
+    "lon": 57.7372325
+  },
+  "tags": {
+    "fixme": "possibly not the exact shape and position",
+    "name": "Mare Mahogany",
+    "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1512420388,
+  "center": {
+    "lat": -20.5112327,
+    "lon": 57.4166982
+  },
+  "tags": {
+    "name": "Mercado Pond",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "relation",
+  "id": 1789151,
+  "center": {
+    "lat": -20.4182100,
+    "lon": 57.4922532
+  },
+  "tags": {
+    "description": "Cet endroit n'est pas le plus incontournable que d'autres mais si vous avez le temps je vois conseille quand même d'y jeter un coup d'œil.",
+    "name": "Grand Bassin",
+    "natural": "water",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 7419541,
+  "center": {
+    "lat": -20.3583745,
+    "lon": 57.4659347
+  },
+  "tags": {
+    "layer": "1",
+    "name": "Tamarind Falls Reservoir",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "reservoir"
+  }
+}
+
+  ]
+}

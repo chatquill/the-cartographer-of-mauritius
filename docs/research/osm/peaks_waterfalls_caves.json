@@ -1,0 +1,1621 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T08:53:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 246622701,
+  "lat": -20.2381737,
+  "lon": 57.5148382,
+  "tags": {
+    "name": "Minissy Waterfall",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 248139452,
+  "lat": -20.2804441,
+  "lon": 57.7746554,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 248643391,
+  "lat": -20.4430526,
+  "lon": 57.3859833,
+  "tags": {
+    "name": "Chamarel Waterfalls",
+    "waterway": "waterfall",
+    "wikidata": "Q1060496"
+  }
+},
+{
+  "type": "node",
+  "id": 296150500,
+  "lat": -20.4087947,
+  "lon": 57.4076919,
+  "tags": {
+    "alt_name:en": "Little Black River Peak",
+    "alt_name:fr": "Mont Piton",
+    "ele": "828",
+    "name": "Piton de la Petite Rivière Noire",
+    "name:en": "Black River Peak",
+    "name:fr": "Piton de la Petite Rivière Noire",
+    "natural": "peak",
+    "wikidata": "Q1760978",
+    "wikimedia_commons": "Category:Piton de la Petite Rivière Noire",
+    "wikipedia": "en:Piton de la Petite Rivière Noire"
+  }
+},
+{
+  "type": "node",
+  "id": 380460891,
+  "lat": -20.4046854,
+  "lon": 57.4093491,
+  "tags": {
+    "ele": "810",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 828423207,
+  "lat": -20.4334971,
+  "lon": 57.4574473,
+  "tags": {
+    "name": "Alexandra Falls",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 828423298,
+  "lat": -20.4334587,
+  "lon": 57.4571607,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 828423427,
+  "lat": -20.4228976,
+  "lon": 57.4299524,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 828423453,
+  "lat": -20.4540752,
+  "lon": 57.3213024,
+  "tags": {
+    "ele": "556",
+    "name": "Le Morne Brabant",
+    "name:de": "Le Morne Brabant",
+    "name:en": "Le Morne Brabant",
+    "name:es": "Morne Brabant",
+    "name:fr": "Morne Brabant",
+    "name:he": "לה מורן",
+    "name:hi": "ला मोर्ने ब्रबांत",
+    "name:it": "Le Morne Brabant",
+    "name:ja": "ル・モーン・ブラバン",
+    "name:ka": "ლემორნ-ბრაბანტი",
+    "name:nl": "Le Morne",
+    "name:no": "Le Morne Brabant",
+    "name:pl": "Le Morne Brabant",
+    "name:pt": "Paisagem Cultural de Le Morne",
+    "name:ru": "Ле-Морн-Брабан",
+    "name:sv": "Le Morne Brabant",
+    "name:tr": "Le Morne Brabant",
+    "name:zh": "莫纳布拉班特山",
+    "natural": "peak",
+    "short_name:zh": "莫纳山",
+    "wikidata": "Q1129992",
+    "wikimedia_commons": "Category:Le Morne Brabant",
+    "wikipedia": "en:Le Morne Brabant"
+  }
+},
+{
+  "type": "node",
+  "id": 990152933,
+  "lat": -20.4301404,
+  "lon": 57.3788630,
+  "tags": {
+    "ele": "540",
+    "name": "Piton du Canot",
+    "natural": "peak",
+    "wikidata": "Q27763598"
+  }
+},
+{
+  "type": "node",
+  "id": 990209168,
+  "lat": -20.2597580,
+  "lon": 57.4522647,
+  "tags": {
+    "ele": "740",
+    "ele:note": "720 according to wikipedia",
+    "name": "Corps de Garde",
+    "natural": "peak",
+    "wikidata": "Q2997727",
+    "wikipedia": "en:Corps de Garde"
+  }
+},
+{
+  "type": "node",
+  "id": 991417597,
+  "lat": -20.1849759,
+  "lon": 57.6427594,
+  "tags": {
+    "name": "Pont Bon Dieu",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 991418571,
+  "lat": -20.1981131,
+  "lon": 57.5288172,
+  "tags": {
+    "ele": "812",
+    "name": "Le Pouce",
+    "name:etymology:wikipedia:en": "Thumb",
+    "name:etymology:wikipedia:fr": "Pouce (anatomie)",
+    "natural": "peak",
+    "wikidata": "Q2398604",
+    "wikimedia_commons": "Category:Le Pouce",
+    "wikipedia": "en:Le Pouce"
+  }
+},
+{
+  "type": "node",
+  "id": 1006773314,
+  "lat": -20.3611505,
+  "lon": 57.7252789,
+  "tags": {
+    "ele": "490",
+    "name": "Lion Mountain",
+    "name:en": "Lion Mountain",
+    "name:fr": "Montagne du Lion",
+    "natural": "peak",
+    "wikidata": "Q27762510",
+    "wikimedia_commons": "Category:Lion Mountain, Mauritius",
+    "wikipedia": "de:Lion Mountain (Mauritius)"
+  }
+},
+{
+  "type": "node",
+  "id": 1012181018,
+  "lat": -20.4056753,
+  "lon": 57.5187174,
+  "tags": {
+    "ele": "570",
+    "name": "Trou Kanaka",
+    "natural": "volcano"
+  }
+},
+{
+  "type": "node",
+  "id": 1012181219,
+  "lat": -20.4395904,
+  "lon": 57.4673346,
+  "tags": {
+    "alt_name": "Mont Cocotte",
+    "ele": "780",
+    "name": "Montagne Cocotte",
+    "name:en": "Mount Cocotte",
+    "name:fr": "Montagne Cocotte",
+    "natural": "peak",
+    "wikipedia": "en:Montagne Cocotte"
+  }
+},
+{
+  "type": "node",
+  "id": 1012216403,
+  "lat": -20.4510832,
+  "lon": 57.4979299,
+  "tags": {
+    "ele": "715",
+    "name": "Piton Savanne",
+    "natural": "peak",
+    "wikidata": "Q27760942"
+  }
+},
+{
+  "type": "node",
+  "id": 1012761263,
+  "lat": -20.1913165,
+  "lon": 57.5561148,
+  "tags": {
+    "alt_name:en": "Peter Botte Mountain",
+    "ele": "820",
+    "name": "Pieter Both",
+    "name:etymology:wikipedia": "en:Pieter Both",
+    "natural": "peak",
+    "wikidata": "Q260580",
+    "wikimedia_commons": "Category:Pieter Both, Mountain",
+    "wikipedia": "en:Pieter Both (mountain)"
+  }
+},
+{
+  "type": "node",
+  "id": 1400168316,
+  "lat": -20.3489336,
+  "lon": 57.4645612,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 1889826847,
+  "lat": -20.3193340,
+  "lon": 57.7499230,
+  "tags": {
+    "alt_name:en": "Bambous Mountain",
+    "alt_name:fr": "Montagne Bambous",
+    "ele": "631",
+    "name": "Mount Bambou",
+    "name:fr": "Mont Bambou",
+    "natural": "peak",
+    "wikidata": "Q27764458"
+  }
+},
+{
+  "type": "node",
+  "id": 1889906942,
+  "lat": -20.3477720,
+  "lon": 57.3761450,
+  "tags": {
+    "ele": "563",
+    "name": "Tourelle du Tamarin",
+    "natural": "peak",
+    "wikidata": "Q27761003"
+  }
+},
+{
+  "type": "node",
+  "id": 1889994823,
+  "lat": -20.3106220,
+  "lon": 57.4496550,
+  "tags": {
+    "alt_name": "Trois Mamelles",
+    "alt_name:en": "Trois Mamelles mountain, Centre Peak",
+    "description": "center peak",
+    "description:fr": "pic central",
+    "ele": "629",
+    "name": "Les Trois Mamelles",
+    "name:en": "Trois Mamelles mountain",
+    "natural": "peak",
+    "short_name": "3 Mamelles",
+    "wikidata": "Q3539933",
+    "wikimedia_commons": "Category:Trois Mamelles"
+  }
+},
+{
+  "type": "node",
+  "id": 1890084044,
+  "lat": -20.1804565,
+  "lon": 57.5839651,
+  "tags": {
+    "ele": "650",
+    "name": "Calebasses Mountain",
+    "name:fr": "Montagne Calebasses",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1890598240,
+  "lat": -20.5025816,
+  "lon": 57.5169589,
+  "tags": {
+    "name": "Rochester Falls",
+    "tourism": "attraction",
+    "waterway": "waterfall",
+    "wikidata": "Q22082406",
+    "wikipedia": "en:Rochester Falls"
+  }
+},
+{
+  "type": "node",
+  "id": 1891352466,
+  "lat": -20.2076474,
+  "lon": 57.5872441,
+  "tags": {
+    "alt_name": "Ripailles Hill",
+    "name": "Mont Bar le Duc",
+    "natural": "volcano"
+  }
+},
+{
+  "type": "node",
+  "id": 1891352478,
+  "lat": -20.1569326,
+  "lon": 57.6056572,
+  "tags": {
+    "name": "Nicoliere Mountain",
+    "name:en": "Nicoliere Mountain",
+    "name:fr": "Montagne de La Nicolière",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1891361746,
+  "lat": -20.2101489,
+  "lon": 57.5116165,
+  "tags": {
+    "name": "Berthelot Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1891361747,
+  "lat": -20.2099154,
+  "lon": 57.5144389,
+  "tags": {
+    "ele": "670",
+    "name": "Guiby Peak",
+    "natural": "peak",
+    "wikidata": "Q27763688"
+  }
+},
+{
+  "type": "node",
+  "id": 1891361751,
+  "lat": -20.2106685,
+  "lon": 57.4944820,
+  "tags": {
+    "name": "Mount Ory",
+    "name:en": "Mount Ory",
+    "name:fr": "Montagne Ory",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1891371014,
+  "lat": -20.3030219,
+  "lon": 57.4311341,
+  "tags": {
+    "alt_name:fr": "Mont du Rempart",
+    "ele": "600",
+    "name": "Montagne du Rempart",
+    "name:en": "Rempart Mountain",
+    "natural": "peak",
+    "source": "http://peakery.com/montagne-du-rempart-mauritius/"
+  }
+},
+{
+  "type": "node",
+  "id": 1891371018,
+  "lat": -20.3109434,
+  "lon": 57.4500276,
+  "tags": {
+    "alt_name": "Trois Mamelles",
+    "alt_name:en": "Trois Mamelles mountain, East Peak",
+    "description": "East peak",
+    "description:fr": "pic Est",
+    "name": "Les Trois Mamelles",
+    "name:en": "Trois Mamelles mountain",
+    "natural": "peak",
+    "short_name": "3 Mamelles"
+  }
+},
+{
+  "type": "node",
+  "id": 1891371021,
+  "lat": -20.3083698,
+  "lon": 57.4450230,
+  "tags": {
+    "alt_name": "Trois Mamelles",
+    "alt_name:en": "Trois Mamelles mountain, West Peak",
+    "description": "West peak",
+    "description:fr": "pic Ouest",
+    "name": "Les Trois Mamelles",
+    "name:en": "Trois Mamelles mountain",
+    "natural": "peak",
+    "short_name": "3 Mamelles"
+  }
+},
+{
+  "type": "node",
+  "id": 1891384063,
+  "lat": -20.3351172,
+  "lon": 57.6127646,
+  "tags": {
+    "alt_name": "Mount La Selle",
+    "alt_name:fr": "Mont La Selle",
+    "name": "Laselle Mountain",
+    "name:fr": "Mont Laselle",
+    "natural": "peak",
+    "wikidata": "Q27763716"
+  }
+},
+{
+  "type": "node",
+  "id": 1891384065,
+  "lat": -20.2894605,
+  "lon": 57.5910135,
+  "tags": {
+    "alt_name:en": "Piton du Milieu Peak",
+    "ele": "589",
+    "name": "Piton du Milieu",
+    "name:en": "Piton du Milieu Mountain",
+    "name:fr": "Piton du Milieu",
+    "name:uk": "Пітон де Мільє",
+    "natural": "peak",
+    "wikidata": "Q27762556",
+    "wikipedia": "ceb:Piton du Milieu"
+  }
+},
+{
+  "type": "node",
+  "id": 1891384067,
+  "lat": -20.3179077,
+  "lon": 57.5114969,
+  "tags": {
+    "ele": "525",
+    "name": "Trou-aux-Cerfs",
+    "name:fr": "Trou-aux-Cerfs",
+    "name:lt": "Tru o Serfas",
+    "name:ru": "Тру-о-Сёрф",
+    "name:uk": "Тру-о-Сьорф",
+    "natural": "volcano",
+    "volcano:status": "extinct",
+    "wikidata": "Q429442",
+    "wikimedia_commons": "Category:Trou aux Cerfs",
+    "wikipedia": "fr:Trou-aux-Cerfs"
+  }
+},
+{
+  "type": "node",
+  "id": 1891384256,
+  "lat": -20.2761907,
+  "lon": 57.4825758,
+  "tags": {
+    "ele": "485",
+    "name": "Candos Hill",
+    "natural": "peak",
+    "wikidata": "Q27764371"
+  }
+},
+{
+  "type": "node",
+  "id": 1891469529,
+  "lat": -20.3837617,
+  "lon": 57.6817205,
+  "tags": {
+    "ele": "360",
+    "name": "Montagne des Créoles",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1892228952,
+  "lat": -20.1972200,
+  "lon": 57.5689825,
+  "tags": {
+    "alt_name": "Deux Mamelles",
+    "alt_name:en": "Deux Mamelles Mountains, East Peak",
+    "description": "East peak",
+    "description:fr": "pic Est",
+    "ele": "638",
+    "name": "Les Deux Mamelles",
+    "name:en": "Deux Mamelles Mountains",
+    "natural": "peak",
+    "short_name": "2 Mamelles"
+  }
+},
+{
+  "type": "node",
+  "id": 1893794468,
+  "lat": -20.1943599,
+  "lon": 57.5512366,
+  "tags": {
+    "name": "Creve Coeur",
+    "name:fr": "Crève-Cœur",
+    "natural": "peak",
+    "wikidata": "Q27763631"
+  }
+},
+{
+  "type": "node",
+  "id": 1893794474,
+  "lat": -20.1960749,
+  "lon": 57.5474504,
+  "tags": {
+    "name": "Grand Glacis",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1893794477,
+  "lat": -20.1956211,
+  "lon": 57.5490538,
+  "tags": {
+    "name": "Grand Peak",
+    "natural": "peak",
+    "wikidata": "Q27763683"
+  }
+},
+{
+  "type": "node",
+  "id": 2653541698,
+  "lat": -20.3347668,
+  "lon": 57.6018825,
+  "tags": {
+    "alt_name:fr": "Mont Lagrave",
+    "ele": "640",
+    "name": "Mount Lagrave",
+    "name:en": "Mount Lagrave",
+    "name:fr": "Montagne Lagrave",
+    "natural": "peak",
+    "wikidata": "Q27763711"
+  }
+},
+{
+  "type": "node",
+  "id": 2750274747,
+  "lat": -20.3407650,
+  "lon": 57.6079610,
+  "tags": {
+    "ele": "537",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 2750274851,
+  "lat": -20.3452760,
+  "lon": 57.6082000,
+  "tags": {
+    "ele": "483",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 2750653651,
+  "lat": -20.4482153,
+  "lon": 57.3579839,
+  "tags": {
+    "ele": "568",
+    "name": "La Porte Mountain",
+    "name:fr": "Montagne La Porte",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 2750653653,
+  "lat": -20.4524165,
+  "lon": 57.3590782,
+  "tags": {
+    "ele": "611",
+    "name": "Piton du Fouge",
+    "natural": "peak",
+    "wikidata": "Q27763666"
+  }
+},
+{
+  "type": "node",
+  "id": 2751467948,
+  "lat": -20.1789195,
+  "lon": 57.4952253,
+  "tags": {
+    "ele": "430",
+    "name": "Quoin Bluff",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 2751467949,
+  "lat": -20.1719259,
+  "lon": 57.4913080,
+  "tags": {
+    "ele": "320",
+    "name": "Signal Mountain",
+    "name:fr": "Montagne des Signaux",
+    "natural": "peak",
+    "wikidata": "Q27760954"
+  }
+},
+{
+  "type": "node",
+  "id": 2780151097,
+  "lat": -20.1919410,
+  "lon": 57.5117340,
+  "tags": {
+    "ele": "620",
+    "name": "Snail Rock",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 2914991515,
+  "lat": -20.2801078,
+  "lon": 57.4059487,
+  "tags": {
+    "name": "Trois Cavernes",
+    "natural": "cave_entrance",
+    "note": "Not a hamlet. A rather obscure point of interest according to source. Position doubtful.",
+    "place": "locality",
+    "source": "https://www.lexpress.mu/article/d%C3%A9couverte-patrimoine-m%C3%A9connu"
+  }
+},
+{
+  "type": "node",
+  "id": 3750415308,
+  "lat": -20.3134900,
+  "lon": 57.7558240,
+  "tags": {
+    "ele": "483",
+    "name": "Le Chat et La Souris",
+    "name:fr": "Le Chat et La Souris",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3808765595,
+  "lat": -20.4403918,
+  "lon": 57.4581503,
+  "tags": {
+    "name": "Cascade des Galets",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 3859093211,
+  "lat": -20.1638530,
+  "lon": 57.5249752,
+  "tags": {
+    "name": "Priest's Peak",
+    "name:fr": "Mont-Prêtres",
+    "natural": "peak",
+    "note": "approximate location from imagery",
+    "wikidata": "Q27762665"
+  }
+},
+{
+  "type": "node",
+  "id": 4109838884,
+  "lat": -20.3368304,
+  "lon": 57.4261340,
+  "tags": {
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4313070289,
+  "lat": -20.2184862,
+  "lon": 57.4992508,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4319934766,
+  "lat": -20.3890403,
+  "lon": 57.4169844,
+  "tags": {
+    "description": "Attested in A. Descubes 1880 map. Know to Mauritians doing trekking like Pat Loisirs group.",
+    "name": "Morne Sec",
+    "natural": "peak",
+    "source": "http://gallica.bnf.fr/ark:/12148/btv1b53065340k/f1.item"
+  }
+},
+{
+  "type": "node",
+  "id": 4360748167,
+  "lat": -20.4533758,
+  "lon": 57.4760259,
+  "tags": {
+    "name": "Bassin-Blanc",
+    "natural": "volcano",
+    "volcano:status": "extinct"
+  }
+},
+{
+  "type": "node",
+  "id": 4360760690,
+  "lat": -20.1195685,
+  "lon": 57.6274209,
+  "tags": {
+    "ele": "267",
+    "name": "Mount Piton",
+    "name:en": "Mount Piton",
+    "name:fr": "Mont Piton",
+    "natural": "volcano",
+    "volcano:status": "extinct"
+  }
+},
+{
+  "type": "node",
+  "id": 4372991943,
+  "lat": -20.3444823,
+  "lon": 57.4502511,
+  "tags": {
+    "ele": "620",
+    "name": "Simonet Mountain",
+    "name:fr": "Montagne Simonet",
+    "natural": "peak",
+    "wikidata": "Q27760956"
+  }
+},
+{
+  "type": "node",
+  "id": 4397593665,
+  "lat": -20.2670481,
+  "lon": 57.4323599,
+  "tags": {
+    "alt_name": "Mont Saint-Pierre",
+    "ele": "476",
+    "name": "Mont Saint Pierre",
+    "name:en": "Mount Saint Pierre",
+    "name:fr": "Mont Saint Pierre",
+    "natural": "peak",
+    "wikidata": "Q27760932"
+  }
+},
+{
+  "type": "node",
+  "id": 4421004670,
+  "lat": -20.3427540,
+  "lon": 57.6155960,
+  "tags": {
+    "name": "Cascade Tortue",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4421023721,
+  "lat": -20.2120824,
+  "lon": 57.4983254,
+  "tags": {
+    "ele": "691",
+    "name": "Junction peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4421111881,
+  "lat": -20.1973050,
+  "lon": 57.5681500,
+  "tags": {
+    "alt_name": "Deux Mamelles",
+    "alt_name:en": "Deux Mamelles Mountains, West Peak",
+    "description": "West peak",
+    "description:fr": "pic Ouest",
+    "ele": "642",
+    "name": "Les Deux Mamelles",
+    "name:en": "Deux Mamelles Mountains",
+    "natural": "peak",
+    "short_name": "2 Mamelles"
+  }
+},
+{
+  "type": "node",
+  "id": 4421209485,
+  "lat": -20.1761632,
+  "lon": 57.5539726,
+  "tags": {
+    "name": "Cantin Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4421248033,
+  "lat": -20.2699219,
+  "lon": 57.6684496,
+  "tags": {
+    "ele": "549",
+    "name": "Montagne Blanche",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4426379572,
+  "lat": -20.1878153,
+  "lon": 57.5816690,
+  "tags": {
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4426379918,
+  "lat": -20.1906093,
+  "lon": 57.5781446,
+  "tags": {
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4549168502,
+  "lat": -20.4030970,
+  "lon": 57.4089230,
+  "tags": {
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4566501071,
+  "lat": -20.4155542,
+  "lon": 57.4661044,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4566516718,
+  "lat": -20.3793529,
+  "lon": 57.4317587,
+  "tags": {
+    "ele": "622",
+    "name": "Brise Fer",
+    "natural": "peak",
+    "wikidata": "Q27763586"
+  }
+},
+{
+  "type": "node",
+  "id": 4566934167,
+  "lat": -20.3917029,
+  "lon": 57.4469106,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4578642741,
+  "lat": -20.3447298,
+  "lon": 57.4668376,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4601459069,
+  "lat": -20.3515249,
+  "lon": 57.4635199,
+  "tags": {
+    "name": "Tamarin Falls",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4601459209,
+  "lat": -20.3435400,
+  "lon": 57.4668529,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4601459240,
+  "lat": -20.3452778,
+  "lon": 57.4671640,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4601459284,
+  "lat": -20.3483353,
+  "lon": 57.4647279,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4601459304,
+  "lat": -20.3494845,
+  "lon": 57.4644507,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4601459512,
+  "lat": -20.4137854,
+  "lon": 57.4338606,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4601459618,
+  "lat": -20.4223836,
+  "lon": 57.4606709,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4601459625,
+  "lat": -20.4231101,
+  "lon": 57.4617867,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 4999559478,
+  "lat": -20.1112449,
+  "lon": 57.7188602,
+  "tags": {
+    "description": "Lava tube",
+    "fee": "no",
+    "name": "La Cave Madame",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 5327484343,
+  "lat": -20.4172483,
+  "lon": 57.4105918,
+  "tags": {
+    "ele": "620",
+    "ele:note": "700 to 705 according to others sources (SRTM, atlas...)",
+    "name": "Piton Saint Denis",
+    "name:fr": "Piton Saint Denis",
+    "natural": "peak",
+    "wikidata": "Q27760917"
+  }
+},
+{
+  "type": "node",
+  "id": 5330586333,
+  "lat": -20.4219354,
+  "lon": 57.4329507,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 5486034321,
+  "lat": -20.1163898,
+  "lon": 57.7098239,
+  "tags": {
+    "alt_name": "Entrance 4",
+    "fixme": "exact location",
+    "geological": "volcanic_lava_tube",
+    "name": "Princess Margaret Cave 3",
+    "natural": "cave_entrance",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 5737380656,
+  "lat": -20.5209713,
+  "lon": 57.5393729,
+  "tags": {
+    "name": "Cascade Mamzelle",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 5763609354,
+  "lat": -20.1493775,
+  "lon": 57.6212497,
+  "tags": {
+    "name": "Mount William",
+    "name:en": "Mount William",
+    "name:fr": "Mont William",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5833941497,
+  "lat": -20.4719836,
+  "lon": 57.3370725,
+  "tags": {
+    "fixme": "estimated",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 6468028847,
+  "lat": -19.9398528,
+  "lon": 57.6151881,
+  "tags": {
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 6726581984,
+  "lat": -20.1553409,
+  "lon": 57.5507139,
+  "tags": {
+    "name": "Montagne Longue",
+    "name:en": "Long Mountain",
+    "natural": "peak",
+    "wikidata": "Q27762514"
+  }
+},
+{
+  "type": "node",
+  "id": 9211954185,
+  "lat": -20.2837748,
+  "lon": 57.5885725,
+  "tags": {
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9211954216,
+  "lat": -20.1736913,
+  "lon": 57.5275361,
+  "tags": {
+    "name": "La Fenêtre",
+    "natural": "peak",
+    "note": "approximate location from imagery; could be 1 km South West"
+  }
+},
+{
+  "type": "node",
+  "id": 9211962917,
+  "lat": -20.3529862,
+  "lon": 57.5370097,
+  "tags": {
+    "ele": "685",
+    "name": "Curepipe Point",
+    "name:fr": "Pointe Curepipe",
+    "natural": "peak",
+    "wikidata": "Q27763635"
+  }
+},
+{
+  "type": "node",
+  "id": 9211962918,
+  "lat": -20.4545990,
+  "lon": 57.4971413,
+  "tags": {
+    "ele": "690",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9211962919,
+  "lat": -20.4199023,
+  "lon": 57.4914207,
+  "tags": {
+    "ele": "700",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9211962920,
+  "lat": -20.1808778,
+  "lon": 57.5555902,
+  "tags": {
+    "name": "Virgins Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9211962921,
+  "lat": -20.1707658,
+  "lon": 57.5546157,
+  "tags": {
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9225103732,
+  "lat": -20.3872434,
+  "lon": 57.5171399,
+  "tags": {
+    "name": "Mont Perruche",
+    "natural": "peak",
+    "wikidata": "Q27762625"
+  }
+},
+{
+  "type": "node",
+  "id": 9280769442,
+  "lat": -20.3042829,
+  "lon": 57.5461721,
+  "tags": {
+    "ele": "570",
+    "name": "Butte Chaumont",
+    "name:en": "Butte Chaumont",
+    "name:fr": "Butte Chaumont",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9280769457,
+  "lat": -20.3207336,
+  "lon": 57.5536930,
+  "tags": {
+    "alt_name": "Mount Ebene",
+    "ele": "560",
+    "name": "Mont Ébène",
+    "name:en": "Mount Ebene",
+    "name:fr": "Mont Ébène",
+    "natural": "peak",
+    "wikidata": "Q27763645"
+  }
+},
+{
+  "type": "node",
+  "id": 9280769533,
+  "lat": -20.3220617,
+  "lon": 57.5586390,
+  "tags": {
+    "alt_name": "Mount D'Hauvillard",
+    "ele": "550",
+    "name": "Mont d’Hauvillard",
+    "name:en": "Mount D'Hauvillard",
+    "name:fr": "Mont d’Hauvillard",
+    "natural": "peak",
+    "wikidata": "Q27763692"
+  }
+},
+{
+  "type": "node",
+  "id": 9281206067,
+  "lat": -20.0498540,
+  "lon": 57.6222825,
+  "tags": {
+    "alt_name": "Colline Forbach",
+    "ele": "140",
+    "name": "Forbach Hill",
+    "name:en": "Forbach Hill",
+    "name:fr": "Colline Forbach",
+    "natural": "peak",
+    "wikidata": "Q27763663"
+  }
+},
+{
+  "type": "node",
+  "id": 9281206166,
+  "lat": -20.3321626,
+  "lon": 57.7227893,
+  "tags": {
+    "ele": "380",
+    "name": "Mont Camizard",
+    "natural": "peak",
+    "note": "position and elevation approximative, from SRTM data"
+  }
+},
+{
+  "type": "node",
+  "id": 9281206167,
+  "lat": -20.3404069,
+  "lon": 57.7449077,
+  "tags": {
+    "ele": "270",
+    "name": "Mont Piton Rouge",
+    "natural": "peak",
+    "note": "position and elevation approximative, from SRTM data"
+  }
+},
+{
+  "type": "node",
+  "id": 9281206168,
+  "lat": -20.3448935,
+  "lon": 57.7524501,
+  "tags": {
+    "alt_name": "Mont Fendu",
+    "ele": "210",
+    "name": "Mont Brisé",
+    "natural": "peak",
+    "note": "position and elevation approximative, from SRTM data",
+    "wikidata": "Q27763584"
+  }
+},
+{
+  "type": "node",
+  "id": 9281206169,
+  "lat": -20.3474788,
+  "lon": 57.7590644,
+  "tags": {
+    "ele": "160",
+    "name": "Pointe Bambou",
+    "natural": "peak",
+    "note": "position and elevation approximative, from SRTM data"
+  }
+},
+{
+  "type": "node",
+  "id": 9297460643,
+  "lat": -20.0629730,
+  "lon": 57.6064573,
+  "tags": {
+    "ele": "140",
+    "name": "Butte aux Papayes",
+    "name:en": "Butte Aux Papayes",
+    "name:fr": "Butte aux Papayes",
+    "natural": "peak",
+    "wikidata": "Q27762615"
+  }
+},
+{
+  "type": "node",
+  "id": 9385084755,
+  "lat": -20.5206838,
+  "lon": 57.5411261,
+  "tags": {
+    "name": "Cascade",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 9385104015,
+  "lat": -20.5205245,
+  "lon": 57.5426602,
+  "tags": {
+    "name": "Cascade",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 9428288417,
+  "lat": -20.3875780,
+  "lon": 57.6231207,
+  "tags": {
+    "alt_name:en": "Vernon Hill",
+    "ele": "323",
+    "name": "Mont Vernon",
+    "name:en": "Mount Vernon",
+    "name:fr": "Mont Vernon",
+    "natural": "peak",
+    "wikidata": "Q27760907"
+  }
+},
+{
+  "type": "node",
+  "id": 9895511950,
+  "lat": -20.3378028,
+  "lon": 57.7048816,
+  "tags": {
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10141333608,
+  "lat": -20.4226899,
+  "lon": 57.4308677,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 10174795553,
+  "lat": -20.4407503,
+  "lon": 57.4416830,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 10178878213,
+  "lat": -20.2634989,
+  "lon": 57.3774531,
+  "tags": {
+    "name": "Ocean public access",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10178906625,
+  "lat": -20.2660853,
+  "lon": 57.3759558,
+  "tags": {
+    "name": "Ocean public access",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10184552675,
+  "lat": -20.1605225,
+  "lon": 57.5510944,
+  "tags": {
+    "name": "Petit Morne",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10184552676,
+  "lat": -20.1410251,
+  "lon": 57.5428201,
+  "tags": {
+    "ele": "250",
+    "name": "Long Mountain",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10184552677,
+  "lat": -20.2433436,
+  "lon": 57.6963435,
+  "tags": {
+    "ele": "410",
+    "name": "Fayence Mountain",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10184552700,
+  "lat": -20.2789603,
+  "lon": 57.7011134,
+  "tags": {
+    "ele": "485",
+    "name": "Montagne Blanche",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10184552701,
+  "lat": -20.2721414,
+  "lon": 57.7223517,
+  "tags": {
+    "ele": "323",
+    "name": "Mount Ravat",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10184552702,
+  "lat": -20.2697577,
+  "lon": 57.6918558,
+  "tags": {
+    "ele": "486",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 10241434814,
+  "lat": -20.3907765,
+  "lon": 57.4465866,
+  "tags": {
+    "name": "Cascade Mare aux Joncs",
+    "tourism": "attraction",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 10303951609,
+  "lat": -20.2917560,
+  "lon": 57.7606550,
+  "tags": {
+    "name": "Cascade",
+    "name:fr": "Cascade",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 10581036319,
+  "lat": -20.1758315,
+  "lon": 57.6255624,
+  "tags": {
+    "ele": "431",
+    "name": "Mont Nouvelle Découverte",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11259674037,
+  "lat": -20.3032460,
+  "lon": 57.4820524,
+  "tags": {
+    "name": "Caverne de Vacoas",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 11736582461,
+  "lat": -20.1167715,
+  "lon": 57.7094077,
+  "tags": {
+    "alt_name": "Entrance 1,2",
+    "geological": "volcanic_lava_tube",
+    "name": "Princess Margaret Cave 1",
+    "natural": "cave_entrance",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11736918012,
+  "lat": -20.1156799,
+  "lon": 57.7108665,
+  "tags": {
+    "alt_name": "Entrance 7",
+    "fixme": "exact location",
+    "geological": "volcanic_lava_tube",
+    "name": "Princess Margaret Cave",
+    "natural": "cave_entrance",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11736918013,
+  "lat": -20.1162441,
+  "lon": 57.7103649,
+  "tags": {
+    "alt_name": "Entrance 6",
+    "fixme": "exact location",
+    "geological": "volcanic_lava_tube",
+    "name": "Princess Margaret Cave 6",
+    "natural": "cave_entrance",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11736918014,
+  "lat": -20.1163537,
+  "lon": 57.7101946,
+  "tags": {
+    "alt_name": "Entrance 5",
+    "fixme": "exact location",
+    "geological": "volcanic_lava_tube",
+    "name": "Princess Margaret Cave 5",
+    "natural": "cave_entrance",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 11736918015,
+  "lat": -20.1166093,
+  "lon": 57.7097614,
+  "tags": {
+    "alt_name": "Entrance 3",
+    "geological": "volcanic_lava_tube",
+    "name": "Princess Margaret Cave 2",
+    "natural": "cave_entrance",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 12047549570,
+  "lat": -20.1164061,
+  "lon": 57.7098879,
+  "tags": {
+    "name": "Princess Margaret cave 4",
+    "natural": "cave_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12086754400,
+  "lat": -20.3504426,
+  "lon": 57.4638611,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 12086754404,
+  "lat": -20.3497761,
+  "lon": 57.4643460,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 12124401641,
+  "lat": -20.3722415,
+  "lon": 57.6253079,
+  "tags": {
+    "name": "Eau Bleue",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 12299758864,
+  "lat": -20.3533838,
+  "lon": 57.4652632,
+  "tags": {
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 12357443001,
+  "lat": -20.0839619,
+  "lon": 57.5215750,
+  "tags": {
+    "name": "Citron Waterfall",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 12400046276,
+  "lat": -20.4740505,
+  "lon": 57.3087273,
+  "tags": {
+    "name": "Underwater Waterall",
+    "waterway": "waterfall"
+  }
+},
+{
+  "type": "node",
+  "id": 13595361863,
+  "lat": -20.4600704,
+  "lon": 57.4866541,
+  "tags": {
+    "waterway": "waterfall"
+  }
+}
+
+  ]
+}

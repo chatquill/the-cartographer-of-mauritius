@@ -1,0 +1,1652 @@
+{
+  "_meta": {
+    "description": "Named peaks of the main island of Mauritius.",
+    "coordinates": "WGS84 decimal degrees from OpenStreetMap summit nodes (queried 2026-12-01 via Overpass API).",
+    "verified_rule": "true only when a non-OpenStreetMap page that was opened gives the same height (within 10 m) and no opened source disagrees by more than 10 m. OSM-only heights are false. hilltopviews.org.uk and peakvisor.com copy OSM and are not counted as independent.",
+    "range_rule": "Range is assigned by location using the GDD's grouping; only Le Pouce's range (Moka Range) is stated by a source.",
+    "region": "GDD macro-region number (1-12) the peak sits in, assigned by location; a game decision, not a fact.",
+    "license": "Coordinates and OSM heights: © OpenStreetMap contributors, ODbL.",
+    "terrain_note": "The Copernicus DEM will give real summit heights; treat height_m as a label, not terrain truth."
+  },
+  "peaks": [
+    {
+      "id": "piton_de_la_petite_rivière_noire",
+      "name": "Piton de la Petite Rivière Noire",
+      "alt_names": [
+        "Black River Peak"
+      ],
+      "height_m": 828,
+      "heights_by_source": [
+        {
+          "height_m": 828.0,
+          "source": "https://www.openstreetmap.org/node/296150500",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 828,
+          "source": "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+          "kind": "Wikipedia"
+        },
+        {
+          "height_m": 828,
+          "source": "https://en.wikipedia.org/wiki/Piton_de_la_Petite_Rivi%C3%A8re_Noire",
+          "kind": "Wikipedia"
+        }
+      ],
+      "range": "Black River",
+      "range_verified": false,
+      "region": 9,
+      "lat": -20.40879,
+      "lon": 57.40769,
+      "coord_source": "https://www.openstreetmap.org/node/296150500",
+      "in_gdd": true,
+      "gdd_height": "828 m",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/296150500",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+        "https://en.wikipedia.org/wiki/Piton_de_la_Petite_Rivi%C3%A8re_Noire"
+      ],
+      "verified": true,
+      "notes": "Highest point of Mauritius. A separate unnamed OSM summit 500 m to the north (node 380460891) is tagged 810 m."
+    },
+    {
+      "id": "pieter_both",
+      "name": "Pieter Both",
+      "alt_names": [],
+      "height_m": 820,
+      "heights_by_source": [
+        {
+          "height_m": 820.0,
+          "source": "https://www.openstreetmap.org/node/1012761263",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 820,
+          "source": "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+          "kind": "Wikipedia"
+        },
+        {
+          "height_m": 820,
+          "source": "https://en.wikipedia.org/wiki/Pieter_Both_(mountain)",
+          "kind": "Wikipedia"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.19132,
+      "lon": 57.55611,
+      "coord_source": "https://www.openstreetmap.org/node/1012761263",
+      "in_gdd": true,
+      "gdd_height": "820 m",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1012761263",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+        "https://en.wikipedia.org/wiki/Pieter_Both_(mountain)"
+      ],
+      "verified": true,
+      "notes": "Balanced boulder on the summit spire."
+    },
+    {
+      "id": "le_pouce",
+      "name": "Le Pouce",
+      "alt_names": [],
+      "height_m": 812,
+      "heights_by_source": [
+        {
+          "height_m": 812.0,
+          "source": "https://www.openstreetmap.org/node/991418571",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 812,
+          "source": "https://en.wikipedia.org/wiki/Le_Pouce",
+          "kind": "Wikipedia"
+        },
+        {
+          "height_m": 820,
+          "source": "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+          "kind": "Wikipedia"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": true,
+      "region": 5,
+      "lat": -20.19811,
+      "lon": 57.52882,
+      "coord_source": "https://www.openstreetmap.org/node/991418571",
+      "in_gdd": true,
+      "gdd_height": "812 m",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/991418571",
+        "https://en.wikipedia.org/wiki/Le_Pouce",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": "Sources disagree: the Le Pouce article (book reference) and OSM give 812 m; the Geography of Mauritius list gives 820 m (citing peakery). 812 m kept."
+    },
+    {
+      "id": "montagne_cocotte",
+      "name": "Montagne Cocotte",
+      "alt_names": [
+        "Mont Cocotte",
+        "Mount Cocotte"
+      ],
+      "height_m": 780,
+      "heights_by_source": [
+        {
+          "height_m": 780.0,
+          "source": "https://www.openstreetmap.org/node/1012181219",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 780,
+          "source": "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+          "kind": "Wikipedia"
+        }
+      ],
+      "range": "Black River",
+      "range_verified": false,
+      "region": 10,
+      "lat": -20.43959,
+      "lon": 57.46733,
+      "coord_source": "https://www.openstreetmap.org/node/1012181219",
+      "in_gdd": true,
+      "gdd_height": "about 780 m",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1012181219",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": "GDD puts it in the Black River range (south); range not confirmed by a source."
+    },
+    {
+      "id": "corps_de_garde",
+      "name": "Corps de Garde",
+      "alt_names": [],
+      "height_m": 720,
+      "heights_by_source": [
+        {
+          "height_m": 740.0,
+          "source": "https://www.openstreetmap.org/node/990209168",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 720,
+          "source": "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+          "kind": "Wikipedia"
+        }
+      ],
+      "range": "West (Rempart–Corps de Garde group)",
+      "range_verified": false,
+      "region": 8,
+      "lat": -20.25976,
+      "lon": 57.45226,
+      "coord_source": "https://www.openstreetmap.org/node/990209168",
+      "in_gdd": true,
+      "gdd_height": "about 720–740 m",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/990209168",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": false,
+      "notes": "Sources disagree: Wikipedia 720 m (prominence 382 m), OSM 740 m. Not settled."
+    },
+    {
+      "id": "piton_savanne",
+      "name": "Piton Savanne",
+      "alt_names": [],
+      "height_m": 715,
+      "heights_by_source": [
+        {
+          "height_m": 715.0,
+          "source": "https://www.openstreetmap.org/node/1012216403",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Grand Port–Savanne",
+      "range_verified": false,
+      "region": 12,
+      "lat": -20.45108,
+      "lon": 57.49793,
+      "coord_source": "https://www.openstreetmap.org/node/1012216403",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1012216403"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Highest summit of the Savanne range per OSM; height OSM only."
+    },
+    {
+      "id": "junction_peak",
+      "name": "Junction Peak",
+      "alt_names": [],
+      "height_m": 691,
+      "heights_by_source": [
+        {
+          "height_m": 691.0,
+          "source": "https://www.openstreetmap.org/node/4421023721",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.21208,
+      "lon": 57.49833,
+      "coord_source": "https://www.openstreetmap.org/node/4421023721",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4421023721"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "curepipe_point",
+      "name": "Curepipe Point",
+      "alt_names": [],
+      "height_m": 685,
+      "heights_by_source": [
+        {
+          "height_m": 685.0,
+          "source": "https://www.openstreetmap.org/node/9211962917",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Central plateau hills",
+      "range_verified": false,
+      "region": 7,
+      "lat": -20.35299,
+      "lon": 57.53701,
+      "coord_source": "https://www.openstreetmap.org/node/9211962917",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9211962917"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Name may be a modern survey name."
+    },
+    {
+      "id": "guiby_peak",
+      "name": "Guiby Peak",
+      "alt_names": [],
+      "height_m": 670,
+      "heights_by_source": [
+        {
+          "height_m": 670.0,
+          "source": "https://www.openstreetmap.org/node/1891361747",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.20992,
+      "lon": 57.51444,
+      "coord_source": "https://www.openstreetmap.org/node/1891361747",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891361747"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "calebasses_mountain",
+      "name": "Calebasses Mountain",
+      "alt_names": [
+        "Montagne Calebasses"
+      ],
+      "height_m": 650,
+      "heights_by_source": [
+        {
+          "height_m": 650.0,
+          "source": "https://www.openstreetmap.org/node/1890084044",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.18046,
+      "lon": 57.58397,
+      "coord_source": "https://www.openstreetmap.org/node/1890084044",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1890084044"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "les_deux_mamelles",
+      "name": "Les Deux Mamelles",
+      "alt_names": [
+        "Deux Mamelles"
+      ],
+      "height_m": 642,
+      "heights_by_source": [
+        {
+          "height_m": 642.0,
+          "source": "https://www.openstreetmap.org/node/4421111881",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 638.0,
+          "source": "https://www.openstreetmap.org/node/1892228952",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.19731,
+      "lon": 57.56815,
+      "coord_source": "https://www.openstreetmap.org/node/4421111881",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4421111881",
+        "https://www.openstreetmap.org/node/1892228952"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Twin summits: OSM 642 m and 638 m."
+    },
+    {
+      "id": "mount_lagrave",
+      "name": "Mount Lagrave",
+      "alt_names": [
+        "Montagne Lagrave"
+      ],
+      "height_m": 640,
+      "heights_by_source": [
+        {
+          "height_m": 640.0,
+          "source": "https://www.openstreetmap.org/node/2653541698",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Grand Port–Savanne",
+      "range_verified": false,
+      "region": 12,
+      "lat": -20.33477,
+      "lon": 57.60188,
+      "coord_source": "https://www.openstreetmap.org/node/2653541698",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/2653541698"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "mount_bambou",
+      "name": "Mount Bambou",
+      "alt_names": [
+        "Montagne Bambous",
+        "Bambous Mountain"
+      ],
+      "height_m": 631,
+      "heights_by_source": [
+        {
+          "height_m": 631.0,
+          "source": "https://www.openstreetmap.org/node/1889826847",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "East (Bambous)",
+      "range_verified": false,
+      "region": 2,
+      "lat": -20.31933,
+      "lon": 57.74992,
+      "coord_source": "https://www.openstreetmap.org/node/1889826847",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1889826847"
+      ],
+      "verified": false,
+      "notes": "GDD mentions the 'Bambous mountains' in region 2 but gives no height."
+    },
+    {
+      "id": "trois_mamelles",
+      "name": "Trois Mamelles",
+      "alt_names": [
+        "Les Trois Mamelles"
+      ],
+      "height_m": 629,
+      "heights_by_source": [
+        {
+          "height_m": 629.0,
+          "source": "https://www.openstreetmap.org/node/1889994823",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 629,
+          "source": "https://fr.wikipedia.org/wiki/Trois_Mamelles",
+          "kind": "Wikipedia"
+        }
+      ],
+      "range": "West (Rempart–Corps de Garde group)",
+      "range_verified": false,
+      "region": 8,
+      "lat": -20.31062,
+      "lon": 57.44965,
+      "coord_source": "https://www.openstreetmap.org/node/1889994823",
+      "in_gdd": true,
+      "gdd_height": "check height",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1889994823",
+        "https://www.openstreetmap.org/node/1891371018",
+        "https://www.openstreetmap.org/node/1891371021",
+        "https://fr.wikipedia.org/wiki/Trois_Mamelles"
+      ],
+      "verified": true,
+      "notes": "Three summits. French Wikipedia and OSM agree on 629 m for the highest. (hilltopviews shows 680 m from an older OSM edit; not independent.)"
+    },
+    {
+      "id": "brise_fer",
+      "name": "Brise Fer",
+      "alt_names": [],
+      "height_m": 622,
+      "heights_by_source": [
+        {
+          "height_m": 622.0,
+          "source": "https://www.openstreetmap.org/node/4566516718",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Black River",
+      "range_verified": false,
+      "region": 9,
+      "lat": -20.37935,
+      "lon": 57.43176,
+      "coord_source": "https://www.openstreetmap.org/node/4566516718",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4566516718"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "snail_rock",
+      "name": "Snail Rock",
+      "alt_names": [],
+      "height_m": 620,
+      "heights_by_source": [
+        {
+          "height_m": 620.0,
+          "source": "https://www.openstreetmap.org/node/2780151097",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.19194,
+      "lon": 57.51173,
+      "coord_source": "https://www.openstreetmap.org/node/2780151097",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/2780151097"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "simonet_mountain",
+      "name": "Simonet Mountain",
+      "alt_names": [
+        "Mont Simonet"
+      ],
+      "height_m": 620,
+      "heights_by_source": [
+        {
+          "height_m": 620.0,
+          "source": "https://www.openstreetmap.org/node/4372991943",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "West (Rempart–Corps de Garde group)",
+      "range_verified": false,
+      "region": 8,
+      "lat": -20.34448,
+      "lon": 57.45025,
+      "coord_source": "https://www.openstreetmap.org/node/4372991943",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4372991943"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "piton_saint_denis",
+      "name": "Piton Saint Denis",
+      "alt_names": [],
+      "height_m": 620,
+      "heights_by_source": [
+        {
+          "height_m": 620.0,
+          "source": "https://www.openstreetmap.org/node/5327484343",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Black River",
+      "range_verified": false,
+      "region": 9,
+      "lat": -20.41725,
+      "lon": 57.41059,
+      "coord_source": "https://www.openstreetmap.org/node/5327484343",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/5327484343"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "piton_du_fouge",
+      "name": "Piton du Fouge",
+      "alt_names": [],
+      "height_m": 611,
+      "heights_by_source": [
+        {
+          "height_m": 611.0,
+          "source": "https://www.openstreetmap.org/node/2750653653",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Black River",
+      "range_verified": false,
+      "region": 10,
+      "lat": -20.45242,
+      "lon": 57.35908,
+      "coord_source": "https://www.openstreetmap.org/node/2750653653",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/2750653653"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Southwest, near Le Morne/Baie du Cap."
+    },
+    {
+      "id": "montagne_du_rempart",
+      "name": "Montagne du Rempart",
+      "alt_names": [
+        "Rempart Mountain",
+        "Le Rempart"
+      ],
+      "height_m": 600,
+      "heights_by_source": [
+        {
+          "height_m": 600.0,
+          "source": "https://www.openstreetmap.org/node/1891371014",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "West (Rempart–Corps de Garde group)",
+      "range_verified": false,
+      "region": 8,
+      "lat": -20.30302,
+      "lon": 57.43113,
+      "coord_source": "https://www.openstreetmap.org/node/1891371014",
+      "in_gdd": true,
+      "gdd_height": "check height",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891371014"
+      ],
+      "verified": false,
+      "notes": "OSM gives 600 m; no independent source found. GDD marks it 'check height'."
+    },
+    {
+      "id": "piton_du_milieu",
+      "name": "Piton du Milieu",
+      "alt_names": [],
+      "height_m": 589,
+      "heights_by_source": [
+        {
+          "height_m": 589.0,
+          "source": "https://www.openstreetmap.org/node/1891384065",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Central plateau hills",
+      "range_verified": false,
+      "region": 7,
+      "lat": -20.28946,
+      "lon": 57.59101,
+      "coord_source": "https://www.openstreetmap.org/node/1891384065",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891384065"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "butte_chaumont",
+      "name": "Butte Chaumont",
+      "alt_names": [],
+      "height_m": 570,
+      "heights_by_source": [
+        {
+          "height_m": 570.0,
+          "source": "https://www.openstreetmap.org/node/9280769442",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Central plateau hills",
+      "range_verified": false,
+      "region": 7,
+      "lat": -20.30428,
+      "lon": 57.54617,
+      "coord_source": "https://www.openstreetmap.org/node/9280769442",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9280769442"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "la_porte_mountain",
+      "name": "La Porte Mountain",
+      "alt_names": [
+        "Montagne La Porte"
+      ],
+      "height_m": 568,
+      "heights_by_source": [
+        {
+          "height_m": 568.0,
+          "source": "https://www.openstreetmap.org/node/2750653651",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Black River",
+      "range_verified": false,
+      "region": 10,
+      "lat": -20.44822,
+      "lon": 57.35798,
+      "coord_source": "https://www.openstreetmap.org/node/2750653651",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/2750653651"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "tourelle_du_tamarin",
+      "name": "Tourelle du Tamarin",
+      "alt_names": [
+        "Tourelle de Tamarin"
+      ],
+      "height_m": 563,
+      "heights_by_source": [
+        {
+          "height_m": 563.0,
+          "source": "https://www.openstreetmap.org/node/1889906942",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 563,
+          "source": "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+          "kind": "Wikipedia"
+        }
+      ],
+      "range": "West (Rempart–Corps de Garde group)",
+      "range_verified": false,
+      "region": 8,
+      "lat": -20.34777,
+      "lon": 57.37615,
+      "coord_source": "https://www.openstreetmap.org/node/1889906942",
+      "in_gdd": true,
+      "gdd_height": "563 m",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1889906942",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius"
+      ],
+      "verified": true,
+      "notes": ""
+    },
+    {
+      "id": "mont_ébène",
+      "name": "Mont Ébène",
+      "alt_names": [
+        "Mount Ebene"
+      ],
+      "height_m": 560,
+      "heights_by_source": [
+        {
+          "height_m": 560.0,
+          "source": "https://www.openstreetmap.org/node/9280769457",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Central plateau hills",
+      "range_verified": false,
+      "region": 7,
+      "lat": -20.32073,
+      "lon": 57.55369,
+      "coord_source": "https://www.openstreetmap.org/node/9280769457",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9280769457"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "le_morne_brabant",
+      "name": "Le Morne Brabant",
+      "alt_names": [
+        "Le Morne",
+        "Morne Brabant"
+      ],
+      "height_m": 556,
+      "heights_by_source": [
+        {
+          "height_m": 556.0,
+          "source": "https://www.openstreetmap.org/node/828423453",
+          "kind": "OpenStreetMap ele tag"
+        },
+        {
+          "height_m": 556,
+          "source": "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+          "kind": "Wikipedia"
+        },
+        {
+          "height_m": 556,
+          "source": "https://en.wikipedia.org/wiki/Le_Morne_Brabant",
+          "kind": "Wikipedia"
+        },
+        {
+          "height_m": 555,
+          "source": "https://fr.wikipedia.org/wiki/Morne_Brabant",
+          "kind": "Wikipedia"
+        }
+      ],
+      "range": "Southwest peninsula",
+      "range_verified": false,
+      "region": 10,
+      "lat": -20.45408,
+      "lon": 57.3213,
+      "coord_source": "https://www.openstreetmap.org/node/828423453",
+      "in_gdd": true,
+      "gdd_height": "556 m",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/828423453",
+        "https://en.wikipedia.org/wiki/Geography_of_Mauritius",
+        "https://en.wikipedia.org/wiki/Le_Morne_Brabant",
+        "https://fr.wikipedia.org/wiki/Morne_Brabant"
+      ],
+      "verified": true,
+      "notes": "French Wikipedia gives 555 m."
+    },
+    {
+      "id": "mont_dhauvillard",
+      "name": "Mont d'Hauvillard",
+      "alt_names": [
+        "Mount D'Hauvillard"
+      ],
+      "height_m": 550,
+      "heights_by_source": [
+        {
+          "height_m": 550.0,
+          "source": "https://www.openstreetmap.org/node/9280769533",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Central plateau hills",
+      "range_verified": false,
+      "region": 7,
+      "lat": -20.32206,
+      "lon": 57.55864,
+      "coord_source": "https://www.openstreetmap.org/node/9280769533",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9280769533"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "montagne_blanche",
+      "name": "Montagne Blanche",
+      "alt_names": [],
+      "height_m": 549,
+      "heights_by_source": [
+        {
+          "height_m": 549.0,
+          "source": "https://www.openstreetmap.org/node/4421248033",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "East (Bambous)",
+      "range_verified": false,
+      "region": 2,
+      "lat": -20.26992,
+      "lon": 57.66845,
+      "coord_source": "https://www.openstreetmap.org/node/4421248033",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4421248033"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. A second OSM node of the same name (485 m) lies 3 km east."
+    },
+    {
+      "id": "piton_du_canot",
+      "name": "Piton du Canot",
+      "alt_names": [],
+      "height_m": 540,
+      "heights_by_source": [
+        {
+          "height_m": 540.0,
+          "source": "https://www.openstreetmap.org/node/990152933",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Black River",
+      "range_verified": false,
+      "region": 10,
+      "lat": -20.43014,
+      "lon": 57.37886,
+      "coord_source": "https://www.openstreetmap.org/node/990152933",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/990152933"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "lion_mountain",
+      "name": "Lion Mountain",
+      "alt_names": [
+        "Montagne du Lion"
+      ],
+      "height_m": 490,
+      "heights_by_source": [
+        {
+          "height_m": 490.0,
+          "source": "https://www.openstreetmap.org/node/1006773314",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Grand Port–Savanne",
+      "range_verified": false,
+      "region": 1,
+      "lat": -20.36115,
+      "lon": 57.72528,
+      "coord_source": "https://www.openstreetmap.org/node/1006773314",
+      "in_gdd": true,
+      "gdd_height": "check height",
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1006773314"
+      ],
+      "verified": false,
+      "notes": "OSM gives 490 m; no independent source found. Above Vieux Grand Port."
+    },
+    {
+      "id": "candos_hill",
+      "name": "Candos Hill",
+      "alt_names": [],
+      "height_m": 485,
+      "heights_by_source": [
+        {
+          "height_m": 485.0,
+          "source": "https://www.openstreetmap.org/node/1891384256",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Central plateau hills",
+      "range_verified": false,
+      "region": 7,
+      "lat": -20.27619,
+      "lon": 57.48258,
+      "coord_source": "https://www.openstreetmap.org/node/1891384256",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891384256"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "le_chat_et_la_souris",
+      "name": "Le Chat et la Souris",
+      "alt_names": [],
+      "height_m": 483,
+      "heights_by_source": [
+        {
+          "height_m": 483.0,
+          "source": "https://www.openstreetmap.org/node/3750415308",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "East (Bambous)",
+      "range_verified": false,
+      "region": 2,
+      "lat": -20.31349,
+      "lon": 57.75582,
+      "coord_source": "https://www.openstreetmap.org/node/3750415308",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/3750415308"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "mont_saint-pierre",
+      "name": "Mont Saint-Pierre",
+      "alt_names": [
+        "Mount Saint Pierre"
+      ],
+      "height_m": 476,
+      "heights_by_source": [
+        {
+          "height_m": 476.0,
+          "source": "https://www.openstreetmap.org/node/4397593665",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "West (Rempart–Corps de Garde group)",
+      "range_verified": false,
+      "region": 8,
+      "lat": -20.26705,
+      "lon": 57.43236,
+      "coord_source": "https://www.openstreetmap.org/node/4397593665",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4397593665"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "mont_nouvelle_découverte",
+      "name": "Mont Nouvelle Découverte",
+      "alt_names": [],
+      "height_m": 431,
+      "heights_by_source": [
+        {
+          "height_m": 431.0,
+          "source": "https://www.openstreetmap.org/node/10581036319",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 6,
+      "lat": -20.17583,
+      "lon": 57.62556,
+      "coord_source": "https://www.openstreetmap.org/node/10581036319",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/10581036319"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "quoin_bluff",
+      "name": "Quoin Bluff",
+      "alt_names": [],
+      "height_m": 430,
+      "heights_by_source": [
+        {
+          "height_m": 430.0,
+          "source": "https://www.openstreetmap.org/node/2751467948",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.17892,
+      "lon": 57.49523,
+      "coord_source": "https://www.openstreetmap.org/node/2751467948",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/2751467948"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. English name; check for a French/Creole name."
+    },
+    {
+      "id": "fayence_mountain",
+      "name": "Fayence Mountain",
+      "alt_names": [
+        "Montagne Fayence"
+      ],
+      "height_m": 410,
+      "heights_by_source": [
+        {
+          "height_m": 410.0,
+          "source": "https://www.openstreetmap.org/node/10184552677",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "East (Bambous)",
+      "range_verified": false,
+      "region": 2,
+      "lat": -20.24334,
+      "lon": 57.69634,
+      "coord_source": "https://www.openstreetmap.org/node/10184552677",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/10184552677"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "mont_camizard",
+      "name": "Mont Camizard",
+      "alt_names": [],
+      "height_m": 380,
+      "heights_by_source": [
+        {
+          "height_m": 380.0,
+          "source": "https://www.openstreetmap.org/node/9281206166",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Grand Port–Savanne",
+      "range_verified": false,
+      "region": 1,
+      "lat": -20.33216,
+      "lon": 57.72279,
+      "coord_source": "https://www.openstreetmap.org/node/9281206166",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9281206166"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Near Lion Mountain."
+    },
+    {
+      "id": "montagne_des_créoles",
+      "name": "Montagne des Créoles",
+      "alt_names": [],
+      "height_m": 360,
+      "heights_by_source": [
+        {
+          "height_m": 360.0,
+          "source": "https://www.openstreetmap.org/node/1891469529",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Grand Port–Savanne",
+      "range_verified": false,
+      "region": 1,
+      "lat": -20.38376,
+      "lon": 57.68172,
+      "coord_source": "https://www.openstreetmap.org/node/1891469529",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891469529"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Above Rivière des Créoles, Grand Port."
+    },
+    {
+      "id": "mont_vernon",
+      "name": "Mont Vernon",
+      "alt_names": [
+        "Mount Vernon"
+      ],
+      "height_m": 323,
+      "heights_by_source": [
+        {
+          "height_m": 323.0,
+          "source": "https://www.openstreetmap.org/node/9428288417",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Grand Port–Savanne",
+      "range_verified": false,
+      "region": 12,
+      "lat": -20.38758,
+      "lon": 57.62312,
+      "coord_source": "https://www.openstreetmap.org/node/9428288417",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9428288417"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "mount_ravat",
+      "name": "Mount Ravat",
+      "alt_names": [],
+      "height_m": 323,
+      "heights_by_source": [
+        {
+          "height_m": 323.0,
+          "source": "https://www.openstreetmap.org/node/10184552701",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "East (Bambous)",
+      "range_verified": false,
+      "region": 2,
+      "lat": -20.27214,
+      "lon": 57.72235,
+      "coord_source": "https://www.openstreetmap.org/node/10184552701",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/10184552701"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "signal_mountain",
+      "name": "Signal Mountain",
+      "alt_names": [
+        "Montagne des Signaux"
+      ],
+      "height_m": 320,
+      "heights_by_source": [
+        {
+          "height_m": 320.0,
+          "source": "https://www.openstreetmap.org/node/2751467949",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.17193,
+      "lon": 57.49131,
+      "coord_source": "https://www.openstreetmap.org/node/2751467949",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/2751467949"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. Overlooks Port Louis."
+    },
+    {
+      "id": "mont_piton_rouge",
+      "name": "Mont Piton Rouge",
+      "alt_names": [],
+      "height_m": 270,
+      "heights_by_source": [
+        {
+          "height_m": 270.0,
+          "source": "https://www.openstreetmap.org/node/9281206167",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "East (Bambous)",
+      "range_verified": false,
+      "region": 2,
+      "lat": -20.34041,
+      "lon": 57.74491,
+      "coord_source": "https://www.openstreetmap.org/node/9281206167",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9281206167"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "montagne_longue",
+      "name": "Montagne Longue",
+      "alt_names": [
+        "Long Mountain"
+      ],
+      "height_m": 250,
+      "heights_by_source": [
+        {
+          "height_m": 250.0,
+          "source": "https://www.openstreetmap.org/node/10184552676",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.15534,
+      "lon": 57.55071,
+      "coord_source": "https://www.openstreetmap.org/node/6726581984",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/6726581984",
+        "https://www.openstreetmap.org/node/10184552676"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. OSM has two nodes 2 km apart (one tagged 250 m); possibly a duplicate, check on the DEM."
+    },
+    {
+      "id": "mont_brisé",
+      "name": "Mont Brisé",
+      "alt_names": [
+        "Mont Fendu"
+      ],
+      "height_m": 210,
+      "heights_by_source": [
+        {
+          "height_m": 210.0,
+          "source": "https://www.openstreetmap.org/node/9281206168",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "East (Bambous)",
+      "range_verified": false,
+      "region": 2,
+      "lat": -20.34489,
+      "lon": 57.75245,
+      "coord_source": "https://www.openstreetmap.org/node/9281206168",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9281206168"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "forbach_hill",
+      "name": "Forbach Hill",
+      "alt_names": [
+        "Colline Forbach"
+      ],
+      "height_m": 140,
+      "heights_by_source": [
+        {
+          "height_m": 140.0,
+          "source": "https://www.openstreetmap.org/node/9281206067",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Northern plain hills",
+      "range_verified": false,
+      "region": 6,
+      "lat": -20.04985,
+      "lon": 57.62228,
+      "coord_source": "https://www.openstreetmap.org/node/9281206067",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9281206067"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "butte_aux_papayes",
+      "name": "Butte aux Papayes",
+      "alt_names": [],
+      "height_m": 140,
+      "heights_by_source": [
+        {
+          "height_m": 140.0,
+          "source": "https://www.openstreetmap.org/node/9297460643",
+          "kind": "OpenStreetMap ele tag"
+        }
+      ],
+      "range": "Northern plain hills",
+      "range_verified": false,
+      "region": 6,
+      "lat": -20.06297,
+      "lon": 57.60646,
+      "coord_source": "https://www.openstreetmap.org/node/9297460643",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9297460643"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD."
+    },
+    {
+      "id": "nicolière_mountain",
+      "name": "Nicolière Mountain",
+      "alt_names": [
+        "Montagne La Nicolière"
+      ],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 6,
+      "lat": -20.15693,
+      "lon": 57.60566,
+      "coord_source": "https://www.openstreetmap.org/node/1891352478",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891352478"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "berthelot_peak",
+      "name": "Berthelot Peak",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.21015,
+      "lon": 57.51162,
+      "coord_source": "https://www.openstreetmap.org/node/1891361746",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891361746"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "mount_ory",
+      "name": "Mount Ory",
+      "alt_names": [
+        "Mont Ory"
+      ],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.21067,
+      "lon": 57.49448,
+      "coord_source": "https://www.openstreetmap.org/node/1891361751",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891361751"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "laselle_mountain",
+      "name": "Laselle Mountain",
+      "alt_names": [
+        "Mount La Selle"
+      ],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Central plateau hills",
+      "range_verified": false,
+      "region": 7,
+      "lat": -20.33512,
+      "lon": 57.61276,
+      "coord_source": "https://www.openstreetmap.org/node/1891384063",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1891384063"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "crève_cœur",
+      "name": "Crève Cœur",
+      "alt_names": [
+        "Creve Coeur"
+      ],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.19436,
+      "lon": 57.55124,
+      "coord_source": "https://www.openstreetmap.org/node/1893794468",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1893794468"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "grand_peak",
+      "name": "Grand Peak",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.19562,
+      "lon": 57.54905,
+      "coord_source": "https://www.openstreetmap.org/node/1893794477",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1893794477"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "priests_peak",
+      "name": "Priest's Peak",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.16385,
+      "lon": 57.52498,
+      "coord_source": "https://www.openstreetmap.org/node/3859093211",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/3859093211"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "morne_sec",
+      "name": "Morne Sec",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Black River",
+      "range_verified": false,
+      "region": 9,
+      "lat": -20.38904,
+      "lon": 57.41698,
+      "coord_source": "https://www.openstreetmap.org/node/4319934766",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4319934766"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "cantin_peak",
+      "name": "Cantin Peak",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.17616,
+      "lon": 57.55397,
+      "coord_source": "https://www.openstreetmap.org/node/4421209485",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/4421209485"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "mount_william",
+      "name": "Mount William",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Northern plain hills",
+      "range_verified": false,
+      "region": 6,
+      "lat": -20.14938,
+      "lon": 57.62125,
+      "coord_source": "https://www.openstreetmap.org/node/5763609354",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/5763609354"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "la_fenêtre",
+      "name": "La Fenêtre",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.17369,
+      "lon": 57.52754,
+      "coord_source": "https://www.openstreetmap.org/node/9211954216",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9211954216"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "virgins_peak",
+      "name": "Virgins Peak",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.18088,
+      "lon": 57.55559,
+      "coord_source": "https://www.openstreetmap.org/node/9211962920",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9211962920"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "mont_perruche",
+      "name": "Mont Perruche",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Grand Port–Savanne",
+      "range_verified": false,
+      "region": 12,
+      "lat": -20.38724,
+      "lon": 57.51714,
+      "coord_source": "https://www.openstreetmap.org/node/9225103732",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/9225103732"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "petit_morne",
+      "name": "Petit Morne",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.16052,
+      "lon": 57.55109,
+      "coord_source": "https://www.openstreetmap.org/node/10184552675",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/10184552675"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    },
+    {
+      "id": "grand_glacis",
+      "name": "Grand Glacis",
+      "alt_names": [],
+      "height_m": null,
+      "heights_by_source": [],
+      "range": "Moka–Port Louis",
+      "range_verified": false,
+      "region": 5,
+      "lat": -20.19607,
+      "lon": 57.54745,
+      "coord_source": "https://www.openstreetmap.org/node/1893794474",
+      "in_gdd": false,
+      "gdd_height": null,
+      "source_urls": [
+        "https://www.openstreetmap.org/node/1893794474"
+      ],
+      "verified": false,
+      "notes": "Not in the GDD. No height in OSM."
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T08:56:09Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 828423325,
+  "lat": -20.5039382,
+  "lon": 57.4484679,
+  "tags": {
+    "name": "Ilot aux Sancho",
+    "place": "islet",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "way",
+  "id": 13453496,
+  "center": {
+    "lat": -20.3954783,
+    "lon": 57.7776835
+  },
+  "tags": {
+    "name": "Île aux Fouquets",
+    "natural": "coastline",
+    "place": "island",
+    "source": "PGS",
+    "wikidata": "Q3593272",
+    "wikimedia_commons": "Category:Île aux Fouquets",
+    "wikipedia": "en:Île aux Fouquets"
+  }
+},
+{
+  "type": "way",
+  "id": 13453536,
+  "center": {
+    "lat": -20.3977787,
+    "lon": 57.7707116
+  },
+  "tags": {
+    "name": "Îlot Vacoas",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q3593303"
+  }
+},
+{
+  "type": "way",
+  "id": 13453568,
+  "center": {
+    "lat": -19.9419394,
+    "lon": 57.6199931
+  },
+  "tags": {
+    "alt_name": "Coin de Mire",
+    "int_name": "Coin de Mire",
+    "name": "Coin de Mire",
+    "name:en": "Gunner's Quoin",
+    "name:fr": "Coin de Mire",
+    "natural": "coastline",
+    "old_name": "Coin de Mire",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 13453578,
+  "center": {
+    "lat": -20.3989819,
+    "lon": 57.7675564
+  },
+  "tags": {
+    "name": "Île de la Passe",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q292422",
+    "wikimedia_commons": "Category:Île de la Passe",
+    "wikipedia": "en:Île de la Passe (Mauritius)"
+  }
+},
+{
+  "type": "way",
+  "id": 13453590,
+  "center": {
+    "lat": -20.4201971,
+    "lon": 57.7332009
+  },
+  "tags": {
+    "leisure": "nature_reserve",
+    "name": "Île aux Aigrettes",
+    "name:lv": "Egreta",
+    "natural": "coastline",
+    "operator": "Mauritian Wildlife Foundation",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q292203",
+    "wikimedia_commons": "Category:Ile aux Aigrettes",
+    "wikipedia": "fr:Île aux Aigrettes"
+  }
+},
+{
+  "type": "way",
+  "id": 13453748,
+  "center": {
+    "lat": -19.8507914,
+    "lon": 57.7887082
+  },
+  "tags": {
+    "alt_name": "Île Ronde",
+    "name": "Île Ronde",
+    "name:en": "Round Island",
+    "name:fr": "Île Ronde",
+    "natural": "coastline",
+    "old_name": "Île Ronde",
+    "place": "island",
+    "wikidata": "Q1087761",
+    "wikimedia_commons": "Category:Round Island, Mauritius",
+    "wikipedia": "en:Île Ronde, Mauritius"
+  }
+},
+{
+  "type": "way",
+  "id": 13453753,
+  "center": {
+    "lat": -20.4707523,
+    "lon": 57.3373327
+  },
+  "tags": {
+    "name": "Ilôt Fourneau",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS",
+    "wikidata": "Q3593596",
+    "wikipedia": "fr:Îlot Fourneau"
+  }
+},
+{
+  "type": "way",
+  "id": 13453925,
+  "center": {
+    "lat": -20.4211310,
+    "lon": 57.3459230
+  },
+  "tags": {
+    "name": "Île aux Bénitiers",
+    "natural": "coastline",
+    "place": "islet",
+    "wikidata": "Q292204",
+    "wikimedia_commons": "Category:Île aux Bénitiers"
+  }
+},
+{
+  "type": "way",
+  "id": 13453931,
+  "center": {
+    "lat": -20.3828762,
+    "lon": 57.7878963
+  },
+  "tags": {
+    "name": "Île aux Fous",
+    "natural": "coastline",
+    "place": "island",
+    "wikidata": "Q3593271"
+  }
+},
+{
+  "type": "way",
+  "id": 13453940,
+  "center": {
+    "lat": -20.4502964,
+    "lon": 57.7109146
+  },
+  "tags": {
+    "name": "Îlot des Deux Cocos",
+    "natural": "coastline",
+    "place": "islet",
+    "source": "PGS"
+  }
+},
+{
+  "type": "way",
+  "id": 13453953,
+  "center": {
+    "lat": -20.3804922,
+    "lon": 57.7876008
+  },
+  "tags": {
+    "name": "Île Marianne",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 23006891,
+  "center": {
+    "lat": -20.3849197,
+    "lon": 57.3694213
+  },
+  "tags": {
+    "designation": "Îlot Fortier",
+    "name": "Ilot Fortier",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 267488957,
+  "center": {
+    "lat": -19.8761632,
+    "lon": 57.6571666
+  },
+  "tags": {
+    "alt_name": "Île Plate",
+    "int_name": "Flat Island",
+    "name": "Île Plate",
+    "name:en": "Flat Island",
+    "name:fr": "Île Plate",
+    "natural": "coastline",
+    "place": "island",
+    "source": "Bing Sat",
+    "wikidata": "Q730245",
+    "wikimedia_commons": "Category:Flat Island, Rivière du Rempart",
+    "wikipedia": "en:Île Plate"
+  }
+},
+{
+  "type": "way",
+  "id": 267488959,
+  "center": {
+    "lat": -19.8863955,
+    "lon": 57.6716999
+  },
+  "tags": {
+    "int_name": "Garbriel's Islet",
+    "name": "Ilot Gabriel",
+    "name:en": "Gabriel's Island",
+    "natural": "coastline",
+    "place": "island",
+    "source": "Bing Sat",
+    "wikidata": "Q277567",
+    "wikimedia_commons": "Category:Îlot Gabriel"
+  }
+},
+{
+  "type": "way",
+  "id": 267488960,
+  "center": {
+    "lat": -19.8627234,
+    "lon": 57.6574021
+  },
+  "tags": {
+    "name": "Pigeon's Rock",
+    "natural": "coastline",
+    "place": "island",
+    "source": "Bing Sat",
+    "wikidata": "Q3437603"
+  }
+},
+{
+  "type": "way",
+  "id": 267826936,
+  "center": {
+    "lat": -19.8189365,
+    "lon": 57.8055930
+  },
+  "tags": {
+    "alt_name": "Île aux Serpents",
+    "name": "Serpent Island",
+    "name:en": "Serpent Island",
+    "name:fr": "Ile aux Serpents",
+    "natural": "coastline",
+    "old_name": "Île aux Serpents",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 358481121,
+  "center": {
+    "lat": -20.3272875,
+    "lon": 57.8142431
+  },
+  "tags": {
+    "name": "Île aux Oiseaux",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 404517749,
+  "center": {
+    "lat": -20.3832639,
+    "lon": 57.7142948
+  },
+  "tags": {
+    "name": "Ile au Singe",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 404517750,
+  "center": {
+    "lat": -20.3825730,
+    "lon": 57.7157713
+  },
+  "tags": {
+    "name": "Ile au Chat",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 441922498,
+  "center": {
+    "lat": -20.1598482,
+    "lon": 57.7471715
+  },
+  "tags": {
+    "name": "Bambaros Islet",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 441922542,
+  "center": {
+    "lat": -20.1591030,
+    "lon": 57.7468128
+  },
+  "tags": {
+    "alt_name": "Île Grosse Bitte",
+    "name": "Ganesha Island",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 611244269,
+  "center": {
+    "lat": -20.3975412,
+    "lon": 57.3654062
+  },
+  "tags": {
+    "name": "Malay Island",
+    "name:fr": "Îlôt Malais",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 663152828,
+  "center": {
+    "lat": -20.3803046,
+    "lon": 57.7897407
+  },
+  "tags": {
+    "name": "Rocher des Oiseaux",
+    "natural": "coastline",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 1109167214,
+  "center": {
+    "lat": -20.1585720,
+    "lon": 57.7474223
+  },
+  "tags": {
+    "name": "Nandi Island",
+    "natural": "wetland",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 1109167215,
+  "center": {
+    "lat": -20.1584492,
+    "lon": 57.7483819
+  },
+  "tags": {
+    "name": "Shakti Island",
+    "natural": "grassland",
+    "place": "islet"
+  }
+},
+{
+  "type": "way",
+  "id": 1343409253,
+  "center": {
+    "lat": -20.1603811,
+    "lon": 57.7477361
+  },
+  "tags": {
+    "name": "Île Goyayes de Chine",
+    "place": "islet"
+  }
+},
+{
+  "type": "relation",
+  "id": 1569926,
+  "center": {
+    "lat": -20.2535690,
+    "lon": 57.5584444
+  },
+  "tags": {
+    "name": "Ile Maurice",
+    "name:ar": "جزيرة موريشيوس",
+    "name:de": "Insel Mauritius",
+    "name:en": "Isle Mauritius",
+    "name:fr": "Île Maurice",
+    "name:sl": "Otok Mavricij",
+    "name:ur": "موریشس جزیرہ",
+    "name:zh": "毛里求斯主岛",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q2656389",
+    "wikipedia": "fr:Ile Maurice"
+  }
+},
+{
+  "type": "relation",
+  "id": 5337913,
+  "center": {
+    "lat": -20.2720350,
+    "lon": 57.8038000
+  },
+  "tags": {
+    "name": "Île aux Cerfs",
+    "name:fr": "Île aux Cerfs",
+    "name:it": "Isola dei Cervi",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q292217",
+    "wikipedia": "fr:Île aux Cerfs (Maurice)"
+  }
+},
+{
+  "type": "relation",
+  "id": 13234568,
+  "center": {
+    "lat": -20.0336440,
+    "lon": 57.7005456
+  },
+  "tags": {
+    "name": "Ile d'Ambre",
+    "name:es": "Isla de Ambre",
+    "name:fr": "Ile d'Ambre",
+    "name:ja": "アンブル島",
+    "name:zh": "昂布爾島",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q292021",
+    "wikipedia": "fr:Île d'Ambre"
+  }
+}
+
+  ]
+}

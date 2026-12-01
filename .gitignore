@@ -1,0 +1,11 @@
+.godot/
+*.translation
+export_presets.cfg
+.import/
+*.tmp
+__pycache__/
+.venv/
+# raw downloaded geodata stays local; processed outputs are committed via LFS
+tools/terrain/raw/
+tools/terrain/cache/
+build/

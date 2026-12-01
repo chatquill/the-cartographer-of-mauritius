@@ -37,6 +37,7 @@ var _settle := 0.0
 @onready var arm: SpringArm3D = $CameraPivot/SpringArm
 @onready var camera: Camera3D = $CameraPivot/SpringArm/Camera
 @onready var model: Node3D = $Model
+@onready var apprentice: ApprenticeVisual = $Model/Apprentice
 @onready var sketcher: Node = $SketchController
 
 
@@ -46,7 +47,6 @@ func _ready() -> void:
 	floor_snap_length = 0.6
 	floor_constant_speed = true
 	arm.add_excluded_object(get_rid())
-	ApprenticeModel.build(model)
 	health.depleted.connect(_on_health_depleted)
 	_start_position = global_position
 	_safe_position = global_position
@@ -139,6 +139,7 @@ func _physics_process(delta: float) -> void:
 	_vertical_motion(delta, locked)
 	move_and_slide()
 	_turn_model(delta, dir)
+	apprentice.play_for(Vector2(velocity.x, velocity.z).length(), sketcher.is_sketching())
 	_check_fall()
 	if is_on_floor() and not _swimming:
 		_safe_position = global_position

@@ -4,6 +4,8 @@ extends CanvasLayer
 
 const PAGE_MAP := 0
 const PAGE_SKETCHBOOK := 1
+## Height texture size cap for the map (samples per side).
+const MAX_HEIGHT_SAMPLES := 512
 
 var _root: Control
 var _title: Label
@@ -22,6 +24,13 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	_build()
 	_root.visible = false
+	_warm_heights.call_deferred()
+
+
+func _warm_heights() -> void:
+	if Game.reveal:
+		_bounds = Game.reveal.mask.bounds
+		_heights_tex = _build_heights(Game.reveal.mask)
 
 
 func is_open() -> bool:
@@ -82,10 +91,15 @@ func _build_heights(mask: RevealMask) -> Texture2D:
 	var terrain: Node3D = Game.level.get_terrain() if Game.level and Game.level.has_method("get_terrain") else null
 	if terrain == null or not terrain.has_method("get_height"):
 		return null
-	var img := Image.create(mask.width, mask.height, false, Image.FORMAT_RF)
-	for y in mask.height:
-		for x in mask.width:
-			var w := mask.pixel_center(y * mask.width + x)
+	# The shader samples by UV, so a coarser grid is fine and keeps big maps fast.
+	var step := maxi(1, ceili(maxf(mask.width, mask.height) / float(MAX_HEIGHT_SAMPLES)))
+	var w_px := ceili(mask.width / float(step))
+	var h_px := ceili(mask.height / float(step))
+	var cell := mask.bounds.size / Vector2(w_px, h_px)
+	var img := Image.create(w_px, h_px, false, Image.FORMAT_RF)
+	for y in h_px:
+		for x in w_px:
+			var w := mask.bounds.position + (Vector2(x, y) + Vector2(0.5, 0.5)) * cell
 			img.set_pixel(x, y, Color(terrain.get_height(w.x, w.y), 0, 0))
 	return ImageTexture.create_from_image(img)
 
@@ -138,6 +152,7 @@ func _tab_button(key: String, index: int) -> Button:
 	var b := Button.new()
 	b.text = tr(key)
 	b.flat = true
+	b.focus_mode = Control.FOCUS_NONE
 	b.add_theme_font_override("font", UiStyle.handwriting())
 	b.add_theme_font_size_override("font_size", 30)
 	b.add_theme_color_override("font_color", UiStyle.PARCHMENT)

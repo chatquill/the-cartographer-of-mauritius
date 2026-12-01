@@ -56,7 +56,7 @@ func _check_stuck(delta: float, move: Vector2, before: Vector2) -> void:
 		_stuck += delta
 		if _stuck > STUCK_TIME:
 			_stuck = 0.0
-			brain.force_state(DodoBrain.State.REST)
+			brain.give_up()
 	else:
 		_stuck = 0.0
 

@@ -84,6 +84,12 @@ func force_state(new_state: State) -> void:
 		_timer = 0.0
 
 
+## Stop trying (e.g. stuck on a rock): rest, and ignore the player for a while.
+func give_up() -> void:
+	force_state(State.REST)
+	_cooldown = BORED_COOLDOWN
+
+
 func wants_to_move(pos: Vector2) -> bool:
 	match state:
 		State.REST:

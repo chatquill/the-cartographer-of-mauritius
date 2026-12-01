@@ -1,7 +1,7 @@
 extends Node
 ## Developer tool: run the game with
 ##   -- --capture=<file.png> [--capture-delay=<seconds>] [--capture-sketch]
-##      [--capture-map=<file.png>] [--capture-survey] [--capture-book=<file.png>]
+##      [--capture-first-person] [--capture-map=<file.png>] [--capture-survey] [--capture-book=<file.png>]
 ## --capture-sketch aims at the nearest creature and holds the sketch action for real.
 ## --capture-survey walks the player to the survey point and builds the cairn before the map shot.
 ## Prints status lines (CAPTURE ...) so automated runs can check the level works, then quits.
@@ -23,6 +23,9 @@ func _run() -> void:
 	await _wait(float(_args.get("--capture-delay", "6")))
 	if _args.has("--capture-sketch"):
 		await _sketch_nearest_creature()
+	if _args.has("--capture-first-person"):
+		Game.player.first_person = true
+		await _wait(0.3)
 	_report()
 	await _save(_args.get("--capture", ""))
 	var map: Node = Game.level.get_node_or_null("MapScreen") if Game.level else null
@@ -75,8 +78,7 @@ func _build_cairn() -> void:
 	if cairn == null:
 		return
 	var p: CharacterBody3D = Game.player
-	p.global_position = cairn.global_position + Vector3(1.5, 0.5, 0)
-	p.fall_tracker.reset()
+	p.teleport(cairn.global_position + Vector3(1.5, 0.5, 0))
 	await _wait(0.5)
 	Game.interact()
 	print("CAPTURE survey: north hills surveyed = %s, %s" % [Game.reveal.is_surveyed(&"test_north_hills"), Game.progress_text()])

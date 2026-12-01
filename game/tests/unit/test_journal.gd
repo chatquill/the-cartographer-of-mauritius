@@ -49,3 +49,10 @@ func test_from_dict_tolerates_missing_keys() -> void:
 	journal.from_dict({})
 	assert_eq(journal.count(Journal.Kind.CREATURE), 0)
 	assert_true(journal.has_tool(&"journal"))
+
+func test_from_dict_tolerates_wrong_shapes() -> void:
+	journal.from_dict({"entries": [1, 2], "tools": [7, "spyglass"], "travel_points": "camp"})
+	assert_eq(journal.count(Journal.Kind.CREATURE), 0)
+	assert_true(journal.has_tool(&"spyglass"))
+	assert_true(journal.has_tool(&"7"))
+	assert_eq(journal.travel_points.size(), 0)

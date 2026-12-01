@@ -68,3 +68,10 @@ func test_hurries_when_approaching() -> void:
 	var wander_speed := brain.speed()
 	brain.tick(0.1, Vector2(20, 20), Vector2(25, 20))
 	assert_gt(brain.speed(), wander_speed)
+
+func test_giving_up_rests_and_ignores_player_for_a_while() -> void:
+	brain.tick(0.1, Vector2(20, 20), Vector2(25, 20))
+	brain.give_up()
+	assert_eq(brain.state, DodoBrain.State.REST)
+	brain.tick(0.1, Vector2(20, 20), Vector2(25, 20))
+	assert_eq(brain.state, DodoBrain.State.REST)

@@ -40,11 +40,12 @@ func _ready() -> void:
 	player.set_start_position(spawn)
 	var save := Game.load_game()
 	if save:
-		player.global_position = save.player_position
+		var pos := save.player_position
+		var ground := ground_height(pos.x, pos.z)
+		if not is_nan(ground) and pos.y < ground - 0.5:
+			pos.y = ground + 0.2
+		player.teleport(pos)
 		player.set_look_yaw(save.player_yaw)
-		var ground := ground_height(save.player_position.x, save.player_position.z)
-		if not is_nan(ground) and player.global_position.y < ground - 0.5:
-			player.global_position.y = ground + 0.2
 	Game.update_player_reveal(player.global_position)
 
 

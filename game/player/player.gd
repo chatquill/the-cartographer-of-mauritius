@@ -15,6 +15,8 @@ const SHOULDER_OFFSET := 0.55
 const ARM_LENGTH := 3.2
 ## Feet deeper than this below the water surface means swimming.
 const SWIM_DEPTH := 1.15
+## Below this the player has fallen out of the world: treat it like a lethal fall.
+const KILL_DEPTH := 100.0
 const WAKE_NOTES := ["WAKE_NOTE_1", "WAKE_NOTE_2", "WAKE_NOTE_3"]
 
 @export var first_person := false
@@ -26,6 +28,7 @@ var _reveal_timer := 0.0
 var _swimming := false
 var _waking := false
 var _start_position := Vector3.ZERO
+var _safe_position := Vector3.ZERO
 
 @onready var pivot: Node3D = $CameraPivot
 @onready var arm: SpringArm3D = $CameraPivot/SpringArm
@@ -43,6 +46,7 @@ func _ready() -> void:
 	ApprenticeModel.build(model)
 	health.depleted.connect(_on_health_depleted)
 	_start_position = global_position
+	_safe_position = global_position
 	_apply_camera_mode()
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
@@ -58,6 +62,19 @@ func set_look_yaw(yaw: float) -> void:
 
 func set_start_position(pos: Vector3) -> void:
 	_start_position = pos
+	_safe_position = pos
+
+
+## Last place the player stood on the ground (saved instead of a mid-air position).
+func get_safe_position() -> Vector3:
+	return _safe_position
+
+
+func teleport(pos: Vector3) -> void:
+	global_position = pos
+	_safe_position = pos
+	velocity = Vector3.ZERO
+	fall_tracker.reset()
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -112,6 +129,10 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	_turn_model(delta, dir)
 	_check_fall()
+	if is_on_floor() and not _swimming:
+		_safe_position = global_position
+	if global_position.y < Game.water_level - KILL_DEPTH:
+		_on_health_depleted()
 	health.tick(delta, false)
 	_reveal_timer -= delta
 	if _reveal_timer <= 0.0:
@@ -149,14 +170,14 @@ func _on_health_depleted() -> void:
 	if _waking:
 		return
 	_waking = true
+	Game.lock_control()
 	if Game.hud:
 		await Game.hud.ink_fade(true)
-	global_position = Game.respawn_position(global_position, _start_position)
-	velocity = Vector3.ZERO
-	fall_tracker.reset()
+	teleport(Game.respawn_position(global_position, _start_position))
 	health.restore_full()
 	Game.update_player_reveal(global_position)
 	if Game.hud:
 		await Game.hud.ink_fade(false)
 	_waking = false
+	Game.unlock_control()
 	Game.toast(tr(WAKE_NOTES[randi() % WAKE_NOTES.size()]))

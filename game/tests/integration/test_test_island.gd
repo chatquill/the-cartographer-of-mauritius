@@ -28,9 +28,7 @@ func after_each() -> void:
 
 
 func _teleport(x: float, z: float) -> void:
-	player.global_position = Vector3(x, PlaceholderHeights.height(x, z) + 0.3, z)
-	player.velocity = Vector3.ZERO
-	player.fall_tracker.reset()
+	player.teleport(Vector3(x, PlaceholderHeights.height(x, z) + 0.3, z))
 
 
 func test_player_stands_on_the_terrain() -> void:
@@ -100,3 +98,18 @@ func test_save_then_load_restores_progress() -> void:
 	assert_true(Game.reveal.is_surveyed(&"test_south_shore"))
 	assert_almost_eq(player.global_position.x, 40.0, 0.5)
 	assert_almost_eq(player.global_position.z, 200.0, 0.5)
+
+
+func test_falling_out_of_the_world_wakes_at_camp() -> void:
+	player.teleport(Vector3(0, -150, 0))
+	await wait_seconds(3.5)
+	var camp: Vector3 = Game.travel_positions[&"test_camp"]
+	assert_lt(Vector2(player.global_position.x, player.global_position.z).distance_to(Vector2(camp.x, camp.z)), 1.0)
+	assert_gt(player.global_position.y, PlaceholderHeights.height(camp.x, camp.z) - 0.5)
+	assert_false(Game.is_control_locked())
+
+
+func test_controls_are_locked_while_waking() -> void:
+	player.global_position = Vector3(0, 80, 200)
+	await wait_seconds(4.5)
+	assert_true(Game.is_control_locked())

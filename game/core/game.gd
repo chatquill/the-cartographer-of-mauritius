@@ -8,6 +8,8 @@ signal sketch_state_changed(entry: SketchEntry, progress: float, holding: bool)
 signal map_changed
 
 const REVEAL_INTERVAL := 0.2
+const FRESH_SAVE_PATH := "user://fresh_run_save.json"
+const WAKE_LIFT := 0.3
 
 var journal := Journal.new()
 var reveal: MapReveal
@@ -28,13 +30,17 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	for arg in OS.get_cmdline_user_args():
 		if arg == "--fresh":
+			# Fresh runs (and captures) never touch the real save file.
 			_ignore_save = true
+			save_path = FRESH_SAVE_PATH
 		elif arg.begins_with("--save-path="):
 			save_path = arg.get_slice("=", 1)
 		elif arg.begins_with("--capture="):
 			var capture: Node = load("res://tools/capture.gd").new()
 			capture.name = "Capture"
 			add_child(capture)
+	if _ignore_save and FileAccess.file_exists(save_path):
+		DirAccess.remove_absolute(save_path)
 
 
 ## Called by a level as it enters the tree, before its children register themselves.
@@ -100,7 +106,12 @@ func update_player_reveal(world_position: Vector3) -> void:
 
 func respawn_position(from: Vector3, fallback: Vector3) -> Vector3:
 	var id := TravelPoints.nearest(from, travel_positions, journal.travel_points)
-	return travel_positions[id] if id != &"" else fallback
+	var pos: Vector3 = travel_positions[id] if id != &"" else fallback
+	if level and level.has_method("ground_height"):
+		var ground: float = level.ground_height(pos.x, pos.z)
+		if not is_nan(ground):
+			pos.y = ground + WAKE_LIFT
+	return pos
 
 
 func toast(text: String) -> void:
@@ -148,7 +159,7 @@ func save_game() -> bool:
 	s.mask_bytes = reveal.mask.to_bytes()
 	s.surveyed_cells = reveal.surveyed_ids()
 	s.journal = journal.to_dict()
-	s.player_position = player.global_position
+	s.player_position = player.get_safe_position()
 	s.player_yaw = player.get_look_yaw()
 	var err := s.write(save_path)
 	if err != OK:
@@ -166,10 +177,8 @@ func load_game() -> SaveGame:
 	if not reveal.load_state(s.mask_bytes, s.surveyed_cells):
 		push_warning("Save file is for a different map; starting fresh.")
 		return null
-	var unlocked_now := journal.travel_points.duplicate()
+	# Camps unlocked at start register after this (deferred), so they stay unlocked.
 	journal.from_dict(s.journal)
-	for id in unlocked_now:
-		journal.unlock_travel_point(id)
 	map_changed.emit()
 	return s
 

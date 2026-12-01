@@ -74,11 +74,18 @@ func to_dict() -> Dictionary:
 
 func from_dict(data: Dictionary) -> void:
 	_reset()
-	var e: Dictionary = data.get("entries", {})
-	for id in e:
-		entries[StringName(id)] = int(e[id]) as Kind
-	for t in data.get("tools", []):
-		add_tool(StringName(t))
-	for p in data.get("travel_points", []):
-		if not travel_points.has(StringName(p)):
-			travel_points.append(StringName(p))
+	var e = data.get("entries", {})
+	if e is Dictionary:
+		for id in e:
+			var kind := int(e[id]) if (e[id] is int or e[id] is float) else -1
+			if kind >= 0 and kind < Kind.size():
+				entries[StringName(str(id))] = kind as Kind
+	for t in _array(data.get("tools", [])):
+		add_tool(StringName(str(t)))
+	for p in _array(data.get("travel_points", [])):
+		if not travel_points.has(StringName(str(p))):
+			travel_points.append(StringName(str(p)))
+
+
+static func _array(value) -> Array:
+	return value if value is Array else []

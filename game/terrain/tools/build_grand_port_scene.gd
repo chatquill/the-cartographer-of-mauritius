@@ -13,15 +13,20 @@ const VERTEX_SPACING := 4.0
 const BOUNDS := Rect2(3 * 4096.0, 2 * 4096.0, 3 * 4096.0, 4 * 4096.0)
 const SEA_MARGIN := 8000.0
 
-# id, name, uv_scale (Terrain3D default 0.1)
+# id, name, uv_scale (Terrain3D default 0.1), albedo tint, normal depth.
+# Ids and order match tools/terrain/config.py TEXTURES and control.py.
+# Detiling rotation/shift break up repeats; stronger normals give the ground relief.
 const TEXTURES := [
-	[0, "sand", 0.12],
-	[1, "grass", 0.1],
-	[2, "forest_floor", 0.1],
-	[3, "rock", 0.05],
-	[4, "mud", 0.1],
-	[5, "river_stones", 0.1],
+	[0, "sand", 0.12, Color(1.0, 0.97, 0.92), 1.4],
+	[1, "grass", 0.18, Color(0.86, 0.95, 0.74), 1.6],
+	[2, "forest_floor", 0.2, Color(0.82, 0.8, 0.7), 1.8],
+	[3, "rock", 0.06, Color(0.82, 0.82, 0.8), 2.0],
+	[4, "mud", 0.15, Color(0.85, 0.82, 0.75), 1.6],
+	[5, "river_stones", 0.12, Color(1, 1, 1), 1.8],
+	[6, "leaf_litter", 0.22, Color(0.9, 0.86, 0.78), 1.8],
 ]
+const DETILING_ROTATION := 0.35
+const DETILING_SHIFT := 0.4
 
 
 func _initialize() -> void:
@@ -71,6 +76,8 @@ func _material() -> Terrain3DMaterial:
 	var mat := Terrain3DMaterial.new()
 	mat.show_checkered = false
 	mat.auto_shader_enabled = false
+	mat.macro_variation_enabled = true  # large-scale colour variation hides tiling
+	mat.projection_enabled = true  # side projection on steep slopes, no stretched rock
 	ResourceSaver.save(mat, MATERIAL_PATH)
 	return load(MATERIAL_PATH)
 
@@ -83,6 +90,10 @@ func _assets() -> Terrain3DAssets:
 		ta.name = t[1]
 		ta.id = t[0]
 		ta.uv_scale = t[2]
+		ta.albedo_color = t[3]
+		ta.normal_depth = t[4]
+		ta.detiling_rotation = DETILING_ROTATION
+		ta.detiling_shift = DETILING_SHIFT
 		ta.albedo_texture = load("%s/%s_albedo_height.png" % [TEX_DIR, t[1]])
 		ta.normal_texture = load("%s/%s_normal_rough.png" % [TEX_DIR, t[1]])
 		if ta.albedo_texture == null or ta.normal_texture == null:
@@ -90,6 +101,10 @@ func _assets() -> Terrain3DAssets:
 			return null
 		list.append(ta)
 	assets.texture_list = list
+	var meshes: Array[Terrain3DMeshAsset] = []
+	for i in VegetationCatalog.SPECIES.size():
+		meshes.append(VegetationCatalog.mesh_asset(i))
+	assets.mesh_list = meshes
 	ResourceSaver.save(assets, ASSETS_PATH)
 	return load(ASSETS_PATH)
 

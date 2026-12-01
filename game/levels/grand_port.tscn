@@ -25,6 +25,10 @@
 [ext_resource type="Shader" path="res://levels/sky_photo.gdshader" id="23_sky"]
 [ext_resource type="Texture2D" path="res://assets/sky/rustig_koppie_puresky_2k.hdr" id="24_hdri"]
 [ext_resource type="Script" path="res://levels/sun_from_sky.gd" id="25_sun"]
+[ext_resource type="PackedScene" path="res://world/grass/grass_short.tscn" id="36_grass"]
+[ext_resource type="PackedScene" path="res://world/grass/grass_tall.tscn" id="38_grass_tall"]
+[ext_resource type="Script" path="res://world/grass_rustle.gd" id="39_rustle"]
+[ext_resource type="Script" path="res://world/hero_trees.gd" id="37_hero"]
 [ext_resource type="PackedScene" path="res://assets/plants/fern/fern.gltf" id="30_fern"]
 [ext_resource type="PackedScene" path="res://assets/plants/calathea/calathea.gltf" id="31_calathea"]
 [ext_resource type="PackedScene" path="res://assets/plants/anthurium/anthurium.gltf" id="32_anthurium"]
@@ -101,11 +105,46 @@ forest_mask = ExtResource("22_forest_mask")
 mask_bounds = Rect2(12288, 8192, 12288, 16384)
 plants = Array[PackedScene]([ExtResource("30_fern"), ExtResource("31_calathea"), ExtResource("32_anthurium")])
 weights = PackedFloat32Array(4, 3, 1)
+density_forest = 0.7
+density_open = 0.15
+density_shore = 0.0
+density_rock = 0.05
+density_wet = 0.5
 spacing = 2.0
 forest_density = 0.7
 other_density = 0.45
 scale_range = Vector2(1.1, 2.1)
 clearing_radius = 14.0
+
+[node name="Grass" type="Node3D" parent="."]
+script = ExtResource("18_forest")
+water_mask = ExtResource("19_water")
+beach_mask = ExtResource("20_beach")
+cliff_mask = ExtResource("21_cliff")
+forest_mask = ExtResource("22_forest_mask")
+mask_bounds = Rect2(12288, 8192, 12288, 16384)
+plants = Array[PackedScene]([ExtResource("36_grass"), ExtResource("38_grass_tall")])
+patch_size = 22.0
+drive_player_global = true
+chunk_size = 16.0
+lod_ranges = PackedFloat32Array(14, 40)
+spacing = 0.62
+density_forest = 0.12
+density_open = 0.95
+density_shore = 0.1
+density_rock = 0.3
+density_wet = 0.55
+min_height = 0.8
+clearing_radius = 0.0
+scale_range = Vector2(0.7, 1.5)
+chunks_per_frame = 3
+
+[node name="HeroTrees" type="Node3D" parent="."]
+script = ExtResource("37_hero")
+placements = "res://terrain/grand_port_hero_trees.json"
+
+[node name="GrassRustle" type="AudioStreamPlayer" parent="."]
+script = ExtResource("39_rustle")
 
 [node name="Player" parent="." groups=["snap_to_ground"] instance=ExtResource("7_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20432, 5, 12621)

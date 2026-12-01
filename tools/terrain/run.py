@@ -76,22 +76,24 @@ def build() -> None:
         rd = grid.build_region(r, dem, coast, layers)
         lo, hi = min(lo, float(rd.height.min())), max(hi, float(rd.height.max()))
         name = export.region_name(r)
+        region_m = config.REGION_SIZE * config.VERTEX_SPACING
+        ctrl = control.paint(rd.height, rd.land, rd.masks, origin=(r.rx * region_m, r.rz * region_m))
         if coast.region_has_content(r):
             kept.append(r)
             export.write_raw(FULL_DIR / f"{name}.f32", rd.height, "<f4")
+            export.write_raw(FULL_DIR / f"{name}.u32", ctrl, "<u4")
             full_h.put(r, rd.height)
             for n, m in rd.masks.items():
                 full_m[n].put(r, m.astype(np.uint8) * 255)
         if in_slice:
             export.write_raw(slice_dir / f"{name}.f32", rd.height, "<f4")
-            export.write_raw(slice_dir / f"{name}.u32",
-                             control.paint(rd.height, rd.land, rd.masks), "<u4")
+            export.write_raw(slice_dir / f"{name}.u32", ctrl, "<u4")
             sl_h.put(r, rd.height)
             for n, m in rd.masks.items():
                 sl_m[n].put(r, m.astype(np.uint8) * 255)
         log.info("region %s done (%.0fs)", name, time.time() - t0)
 
-    export.write_manifest(FULL_DIR / "manifest.json", kept, has_control=False,
+    export.write_manifest(FULL_DIR / "manifest.json", kept, has_control=True,
                           heights_min=lo, heights_max=hi)
     export.write_manifest(slice_dir / "manifest.json", sorted(slice_set, key=lambda r: (r.rz, r.rx)),
                           has_control=True, heights_min=lo, heights_max=hi)

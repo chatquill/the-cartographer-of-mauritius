@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://world/foliage/foliage.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/plants/pandanus/textures/pandanus_leaf_rgba.png" id="2"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/has_normal = false
+shader_parameter/plant_height = 6.5
+shader_parameter/sway = 0.18

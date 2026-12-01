@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://world/grass/grass.gdshader" id="1_4rrka"]
+[ext_resource type="Texture2D" path="res://world/grass/grass_blades.png" id="2_vrq20"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_4rrka")
+shader_parameter/blades = ExtResource("2_vrq20")
+shader_parameter/tint_a = null
+shader_parameter/tint_b = null
+shader_parameter/wind_dir = null
+shader_parameter/wind_strength = null
+shader_parameter/wind_speed = null
+shader_parameter/fade_start = null
+shader_parameter/fade_end = null
+shader_parameter/push_radius = null
+shader_parameter/push_strength = null

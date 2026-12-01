@@ -9,7 +9,14 @@ All third-party assets here are CC0 (public domain) from [Poly Haven](https://po
 | Fern 02 | Undergrowth | https://polyhaven.com/a/fern_02 |
 | Calathea Orbifolia 01 | Undergrowth | https://polyhaven.com/a/calathea_orbifolia_01 |
 | Anthurium Botany 01 | Undergrowth | https://polyhaven.com/a/anthurium_botany_01 |
+| Jacaranda Tree | Canopy tree (tambalacoque stand-in), also the hero tree canopy | https://polyhaven.com/a/jacaranda_tree |
+| Tree Small 02 | Mid-layer tree (ebony stand-in) | https://polyhaven.com/a/tree_small_02 |
+| Pachira Aquatica 01 | Understorey shrubs | https://polyhaven.com/a/pachira_aquatica_01 |
+| Bark Brown 02 | Bark of the palm, pandanus, tree fern, hero roots, lianas | https://polyhaven.com/a/bark_brown_02 |
+| Forest Leaves 02 | Leaf-litter ground texture | https://polyhaven.com/a/forest_leaves_02 |
 | Rustig Koppie Pure Sky | Sky (HDRI) | https://polyhaven.com/a/rustig_koppie_puresky |
+
+Our own (made by our scripts, no third-party content): the palm, pandanus, tree fern, hero-tree roots, buttress roots and lianas (`tools/assets/build_*.py`), grass (`game/world/grass/build_grass.gd`) and the grass rustle sound (generated in `game/world/grass_rustle.gd`).
 
 Terrain textures are listed in `game/terrain/textures/credits.json`.
 

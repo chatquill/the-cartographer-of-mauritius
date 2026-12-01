@@ -23,16 +23,46 @@ def test_control_texture_ids_fit_five_bits():
     assert all(0 <= tid < 32 for tid, _, _ in config.TEXTURES)
 
 
-def test_paint_uses_sand_for_sea_and_forest_for_flat_land():
-    h = np.zeros((8, 8), dtype=np.float32)
+def _masks(shape):
+    return {n: np.zeros(shape, dtype=bool) for n in config.MASK_NAMES}
+
+
+def test_paint_uses_sand_for_sea_and_low_shore():
+    h = np.full((8, 8), 1.0, dtype=np.float32)
     land = np.zeros((8, 8), dtype=bool)
     land[:, 4:] = True
-    masks = {n: np.zeros((8, 8), dtype=bool) for n in config.MASK_NAMES}
+    masks = _masks(h.shape)
     masks["water"] = ~land
-    base, _, blend = control.decode(control.paint(h, land, masks))
+    base, _, _ = control.decode(control.paint(h, land, masks))
     assert (base[:, :4] == control.TEX["sand"]).all()
-    assert (base[:, 4:] == control.TEX["forest_floor"]).all()
-    assert (blend[:, 4:] == 0).all()
+    assert (base[:, 4:] == control.TEX["sand"]).all()  # 1 m above the sea: shore sand
+
+
+def test_paint_puts_leaf_litter_under_forest():
+    h = np.full((16, 16), 40.0, dtype=np.float32)
+    land = np.ones_like(h, dtype=bool)
+    masks = _masks(h.shape)
+    masks["forest"][:] = True
+    base, _, _ = control.decode(control.paint(h, land, masks))
+    assert (base == control.TEX["leaf_litter"]).all()
+
+
+def test_paint_opens_grassy_clearings_outside_the_forest_mask():
+    h = np.full((256, 256), 40.0, dtype=np.float32)
+    land = np.ones_like(h, dtype=bool)
+    base, _, _ = control.decode(control.paint(h, land, _masks(h.shape), origin=(0.0, 0.0)))
+    grass = (base == control.TEX["grass"]).mean()
+    litter = (base == control.TEX["leaf_litter"]).mean()
+    assert 0.1 < grass < 0.9
+    assert litter > 0.1
+
+
+def test_paint_is_seamless_across_region_edges():
+    h = np.full((64, 64), 40.0, dtype=np.float32)
+    land = np.ones_like(h, dtype=bool)
+    whole = control.paint(np.full((64, 128), 40.0, dtype=np.float32), np.ones((64, 128), bool), _masks((64, 128)), origin=(0.0, 0.0))
+    right = control.paint(h, land, _masks(h.shape), origin=(64 * config.VERTEX_SPACING, 0.0))
+    assert (whole[:, 64:] == right).all()
 
 
 def test_paint_puts_rock_on_cliffs_and_steep_slopes():

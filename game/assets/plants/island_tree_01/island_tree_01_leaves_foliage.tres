@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://world/foliage/foliage.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/plants/island_tree_01/textures/island_tree_01_leaves_diff-island_tree_01_leaves_alpha_rgba.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/plants/island_tree_01/textures/island_tree_01_leaves_nor_gl_1k.jpg" id="3"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/has_normal = true
+shader_parameter/plant_height = 4.7
+shader_parameter/sway = 0.12

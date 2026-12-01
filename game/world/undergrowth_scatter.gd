@@ -20,8 +20,15 @@ extends Node3D
 @export var chunk_size := 32.0
 @export var lod_ranges := PackedFloat32Array([22.0, 55.0, 110.0])
 @export var spacing := 2.6
+## Used when the terrain has no painted ground (e.g. the test island): forest mask or not.
 @export var forest_density := 0.55
 @export var other_density := 0.3
+## Per painted ground type (VegetationCatalog.Ground), used when the terrain has them.
+@export var density_forest := 0.55
+@export var density_open := 0.3
+@export var density_shore := 0.0
+@export var density_rock := 0.05
+@export var density_wet := 0.4
 @export var max_slope_deg := 40.0
 @export var min_height := 1.0
 @export var clearing_radius := 12.0
@@ -29,6 +36,11 @@ extends Node3D
 ## Height grid step inside a chunk (heights and slopes come from this grid).
 @export var grid_step := 2.0
 @export var scale_range := Vector2(0.8, 1.6)
+## With two plants: > 0 mixes them in patches of about this many metres (plant 1 where a
+## world-space noise is high, plant 0 where it is low) instead of evenly.
+@export var patch_size := 0.0
+## Push the player's position to the `player_position` shader global (grass bending).
+@export var drive_player_global := false
 ## Small plants under trees are mostly in shade already; shadows cost a lot here.
 @export var cast_shadows := false
 
@@ -39,7 +51,12 @@ var _weight_total := 0.0
 var _slope_min_normal_y := 0.0
 
 
+var _patch_noise := FastNoiseLite.new()
+
+
 func _ready() -> void:
+	_patch_noise.frequency = 1.0 / maxf(patch_size, 1.0)
+	_patch_noise.seed = 1598
 	_slope_min_normal_y = cos(deg_to_rad(max_slope_deg))
 	for key in ["water", "beach", "cliff", "forest"]:
 		var tex: Texture2D = get(key + "_mask")
@@ -71,6 +88,8 @@ func _process(_delta: float) -> void:
 	var level: Node = Game.level
 	if player == null or level == null or not level.has_method("ground_height") or _plant_lods.is_empty():
 		return
+	if drive_player_global:
+		RenderingServer.global_shader_parameter_set(&"player_position", player.global_position)
 	var centre := Vector2i(floori(player.global_position.x / chunk_size), floori(player.global_position.z / chunk_size))
 	var reach := ceili(lod_ranges[lod_ranges.size() - 1] / chunk_size)
 	var budget := chunks_per_frame
@@ -109,9 +128,12 @@ func _build_chunk(key: Vector2i, level: Node) -> Node3D:
 			var p := origin + (Vector2(i, j) + Vector2(rng.randf(), rng.randf())) * spacing
 			var roll := rng.randf()
 			var pick := _pick(rng.randf() * _weight_total)
+			if patch_size > 0.0 and plants.size() == 2:
+				var n := 0.5 + 0.5 * _patch_noise.get_noise_2d(p.x, p.y)
+				pick = 1 if rng.randf() < smoothstep(0.35, 0.65, n) else 0
 			var s := rng.randf_range(scale_range.x, scale_range.y)
 			var yaw := rng.randf() * TAU
-			if roll > (forest_density if _mask(p, "forest") else other_density):
+			if roll > _density(p, level):
 				continue
 			var h := _ground(p, origin, grid, clearings)
 			if is_nan(h):
@@ -126,6 +148,24 @@ func _build_chunk(key: Vector2i, level: Node) -> Node3D:
 		for lod in lod_ranges.size():
 			_add_mmi(chunk, _plant_lods[k][lod], per_plant[k], 0.0 if lod == 0 else lod_ranges[lod - 1], lod_ranges[lod], cast_shadows and lod == 0)
 	return chunk
+
+
+func _density(p: Vector2, level: Node) -> float:
+	var tex: int = level.ground_texture(p.x, p.y) if level.has_method("ground_texture") else -1
+	if tex < 0:
+		return forest_density if _mask(p, "forest") else other_density
+	match VegetationCatalog.ground_of(tex, 1.0):
+		VegetationCatalog.Ground.FOREST:
+			return density_forest
+		VegetationCatalog.Ground.OPEN:
+			return density_open
+		VegetationCatalog.Ground.SHORE:
+			return density_shore
+		VegetationCatalog.Ground.ROCK:
+			return density_rock
+		VegetationCatalog.Ground.WET:
+			return density_wet
+	return 0.0
 
 
 func _pick(x: float) -> int:

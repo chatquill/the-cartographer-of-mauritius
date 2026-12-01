@@ -17,8 +17,12 @@ MODELS = {  # asset id -> resolution of the textures
     "fern_02": "1k",
     "calathea_orbifolia_01": "1k",
     "anthurium_botany_01": "1k",
+    "jacaranda_tree": "1k",
+    "tree_small_02": "1k",
+    "pachira_aquatica_01": "1k",
 }
 HDRIS = {"rustig_koppie_puresky": "2k"}
+TEXTURES = {"bark_brown_02": "1k"}  # palm trunk bark
 
 
 def get_json(url):
@@ -57,6 +61,13 @@ def main():
         print(hdri)
         fetch(f["url"], RAW / "hdri" / pathlib.Path(f["url"]).name)
         credits[hdri] = f"https://polyhaven.com/a/{hdri}"
+    for tex, res in TEXTURES.items():
+        files = get_json(f"https://api.polyhaven.com/files/{tex}")
+        print(tex)
+        for key, name in (("Diffuse", "diff"), ("nor_gl", "nor_gl"), ("arm", "arm")):
+            url = files[key][res]["jpg"]["url"]
+            fetch(url, RAW / tex / pathlib.Path(url).name)
+        credits[tex] = f"https://polyhaven.com/a/{tex}"
     (RAW / "credits.json").write_text(json.dumps({"licence": "CC0 1.0", "assets": credits}, indent=2))
 
 

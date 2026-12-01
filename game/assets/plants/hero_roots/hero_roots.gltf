@@ -1,0 +1,303 @@
+{
+ "asset": {
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "HeroRootsLOD0"
+  },
+  {
+   "mesh": 1,
+   "name": "HeroRootsLOD1"
+  },
+  {
+   "mesh": 2,
+   "name": "HeroRootsLOD2"
+  }
+ ],
+ "materials": [
+  {
+   "doubleSided": true,
+   "name": "hero_root_bark",
+   "normalTexture": {
+    "index": 0
+   },
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 1
+    },
+    "metallicFactor": 0,
+    "roughnessFactor": 0.9200000166893005
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "HeroRootsLOD0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "HeroRootsLOD1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "HeroRootsLOD2",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  }
+ ],
+ "images": [
+  {
+   "mimeType": "image/jpeg",
+   "name": "bark_brown_02_nor_gl_1k",
+   "uri": "textures/bark_brown_02_nor_gl_1k.jpg"
+  },
+  {
+   "mimeType": "image/jpeg",
+   "name": "bark_brown_02_diff_1k",
+   "uri": "textures/bark_brown_02_diff_1k.jpg"
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 4058,
+   "max": [
+    4.496148109436035,
+    4.800000190734863,
+    4.294158458709717
+   ],
+   "min": [
+    -4.345906734466553,
+    -0.3356587588787079,
+    -4.905896186828613
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 4058,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 4058,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 6066,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 1150,
+   "max": [
+    4.480173587799072,
+    4.800000190734863,
+    4.293351650238037
+   ],
+   "min": [
+    -4.322749614715576,
+    -0.33138519525527954,
+    -4.904694557189941
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 1150,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 1150,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 1710,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 488,
+   "max": [
+    4.5019073486328125,
+    4.800000190734863,
+    4.291200160980225
+   ],
+   "min": [
+    -4.344907760620117,
+    -0.34439533948898315,
+    -4.901631832122803
+   ],
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 488,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 488,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 720,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteLength": 48696,
+   "byteOffset": 0,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 48696,
+   "byteOffset": 48696,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 32464,
+   "byteOffset": 97392,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 12132,
+   "byteOffset": 129856,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 13800,
+   "byteOffset": 141988,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 13800,
+   "byteOffset": 155788,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 9200,
+   "byteOffset": 169588,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3420,
+   "byteOffset": 178788,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteLength": 5856,
+   "byteOffset": 182208,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 5856,
+   "byteOffset": 188064,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 3904,
+   "byteOffset": 193920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteLength": 1440,
+   "byteOffset": 197824,
+   "target": 34963
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 199264,
+   "uri": "hero_roots.bin"
+  }
+ ]
+}

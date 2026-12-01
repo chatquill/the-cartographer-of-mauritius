@@ -9,11 +9,11 @@
 material = ExtResource("4_ilt7f")
 size = Vector2(28288, 32384)
 
-[node name="GrandPort" type="Node3D" unique_id=1116454814]
+[node name="GrandPort" type="Node3D" unique_id=1910294961]
 script = ExtResource("1_e5ca8")
 map_bounds = Rect2(12288, 8192, 12288, 16384)
 
-[node name="Terrain3D" type="Terrain3D" parent="." unique_id=1676567406]
+[node name="Terrain3D" type="Terrain3D" parent="." unique_id=1223858936]
 data_directory = "res://terrain/data/grand_port"
 material = ExtResource("2_wfiim")
 assets = ExtResource("3_1fshf")
@@ -22,7 +22,7 @@ displacement_sharpness = 0.5
 top_level = true
 metadata/_edit_lock_ = true
 
-[node name="Sea" type="MeshInstance3D" parent="." unique_id=1364557860]
+[node name="Sea" type="MeshInstance3D" parent="." unique_id=1403066937]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18432, 0, 16384)
 cast_shadow = 0
 mesh = SubResource("PlaneMesh_yx2gg")

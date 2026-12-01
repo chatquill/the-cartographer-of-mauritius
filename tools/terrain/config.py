@@ -66,6 +66,7 @@ TEXTURES = [
     (3, "rock", "rock_face_03"),
     (4, "mud", "brown_mud_leaves_01"),
     (5, "river_stones", "rocky_terrain_02"),
+    (6, "leaf_litter", "forest_leaves_02"),
 ]
 TEXTURE_RES = "2k"
 

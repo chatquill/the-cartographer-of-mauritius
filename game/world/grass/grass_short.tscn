@@ -1,0 +1,35 @@
+[gd_scene format=4]
+
+[ext_resource type="Material" path="res://world/grass/grass_material.tres" id="1_3vhma"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_etx0b"]
+_surfaces = [{
+"aabb": AABB(-0.23883413, 0, -0.23883413, 0.47766826, 0.32, 0.47766826),
+"attribute_data": PackedByteArray("AAAAAAAAgD8AAIA/AACAPwAAgD8AAAA/AAAAAAAAgD8AAIA/AAAAPwAAAAAAAAA/AAAAAAAAAD8AAIA/AAAAPwAAgD8AAAAAAAAAAAAAAD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAIA/AACAPwAAgD8AAAA/AAAAAAAAgD8AAIA/AAAAPwAAAAAAAAA/AAAAAAAAAD8AAIA/AAAAPwAAgD8AAAAAAAAAAAAAAD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAIA/AACAPwAAgD8AAAA/AAAAAAAAgD8AAIA/AAAAPwAAAAAAAAA/AAAAAAAAAD8AAIA/AAAAPwAAgD8AAAAAAAAAAAAAAD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAIA/AACAPwAAgD8AAAA/AAAAAAAAgD8AAIA/AAAAPwAAAAAAAAA/AAAAAAAAAD8AAIA/AAAAPwAAgD8AAAAAAAAAAAAAAD8AAIA/AAAAAAAAAAAAAAAA"),
+"format": 34359738391,
+"material": ExtResource("1_3vhma"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 48,
+"vertex_data": PackedByteArray("75B0vgAAAABtTpe975B0PgAAAABtTpc975B0PgrXIz5tTpc975B0vgAAAABtTpe975B0PgrXIz5tTpc975B0vgrXIz5tTpe975B0vgrXIz5tTpe975B0PgrXIz5tTpc975B0PgrXoz5tTpc975B0vgrXIz5tTpe975B0PgrXoz5tTpc975B0vgrXoz5tTpe9B+HuvQAAAADjbWK+B+HuPQAAAADjbWI+B+HuPQrXIz7jbWI+B+HuvQAAAADjbWK+B+HuPQrXIz7jbWI+B+HuvQrXIz7jbWK+B+HuvQrXIz7jbWK+B+HuPQrXIz7jbWI+B+HuPQrXoz7jbWI+B+HuvQrXIz7jbWK+B+HuPQrXoz7jbWI+B+HuvQrXoz7jbWK+bU6XPQAAAADvkHS+bU6XvQAAAADvkHQ+bU6XvQrXIz7vkHQ+bU6XPQAAAADvkHS+bU6XvQrXIz7vkHQ+bU6XPQrXIz7vkHS+bU6XPQrXIz7vkHS+bU6XvQrXIz7vkHQ+bU6XvQrXoz7vkHQ+bU6XPQrXIz7vkHS+bU6XvQrXoz7vkHQ+bU6XPQrXoz7vkHS+421iPgAAAAAH4e69421ivgAAAAAH4e49421ivgrXIz4H4e49421iPgAAAAAH4e69421ivgrXIz4H4e49421iPgrXIz4H4e69421iPgrXIz4H4e69421ivgrXIz4H4e49421ivgrXoz4H4e49421iPgrXIz4H4e69421ivgrXoz4H4e49421iPgrXoz4H4e69/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_185j0"]
+_surfaces = [{
+"aabb": AABB(-0.23883413, 0, -0.23883413, 0.47766826, 0.32, 0.47766826),
+"attribute_data": PackedByteArray("AAAAAAAAgD8AAIA/AACAPwAAgD8AAAAAAAAAAAAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAgD8AAIA/AACAPwAAgD8AAAAAAAAAAAAAgD8AAIA/AAAAAAAAAAAAAAAA"),
+"format": 34359738391,
+"material": ExtResource("1_3vhma"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 12,
+"vertex_data": PackedByteArray("75B0vgAAAABtTpe975B0PgAAAABtTpc975B0PgrXoz5tTpc975B0vgAAAABtTpe975B0PgrXoz5tTpc975B0vgrXoz5tTpe9bU6XPQAAAADvkHS+bU6XvQAAAADvkHQ+bU6XvQrXoz7vkHQ+bU6XPQAAAADvkHS+bU6XvQrXoz7vkHQ+bU6XPQrXoz7vkHS+/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+/")
+}]
+
+[node name="GrassShort" type="Node3D" unique_id=1545124965]
+
+[node name="GrassShortLOD0" type="MeshInstance3D" parent="." unique_id=415845029]
+mesh = SubResource("ArrayMesh_etx0b")
+
+[node name="GrassShortLOD1" type="MeshInstance3D" parent="." unique_id=1388628865]
+mesh = SubResource("ArrayMesh_185j0")

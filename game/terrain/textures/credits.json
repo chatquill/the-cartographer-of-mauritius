@@ -52,5 +52,14 @@
   "normal": "river_stones_normal_rough.png",
   "source": "https://polyhaven.com/a/rocky_terrain_02",
   "license": "CC0"
+ },
+ {
+  "id": 6,
+  "name": "leaf_litter",
+  "asset": "forest_leaves_02",
+  "albedo": "leaf_litter_albedo_height.png",
+  "normal": "leaf_litter_normal_rough.png",
+  "source": "https://polyhaven.com/a/forest_leaves_02",
+  "license": "CC0"
  }
 ]

@@ -96,3 +96,29 @@ func test_forty_metre_drop_wakes_the_player_at_camp() -> void:
 	var camp: Vector3 = Game.travel_positions[&"grand_port_camp"]
 	assert_lt(Vector2(player.global_position.x, player.global_position.z).distance_to(Vector2(camp.x, camp.z)), 2.0)
 	assert_eq(player.health.current, PlayerHealth.MAX_HEALTH)
+
+
+func test_hero_tree_has_walkable_hollow_with_collision() -> void:
+	var tree := HeroTree.new()
+	var x := 20800.0
+	var z := 13600.0
+	tree.position = Vector3(x, level.ground_height(x, z), z)
+	level.add_child(tree)
+	await wait_physics_frames(3)
+	var space := tree.get_world_3d().direct_space_state
+	var base := tree.global_position
+	# The trunk sits on the root plate above the hollow.
+	var down := PhysicsRayQueryParameters3D.create(base + Vector3(0, 30, 0), base)
+	var hit := space.intersect_ray(down)
+	assert_false(hit.is_empty())
+	assert_gt(hit["position"].y, base.y + 2.5)
+	# Inside the hollow, at waist height, rays outward meet roots (an open cage: 9 roots).
+	var blocked := 0
+	for k in 12:
+		var dir := Vector3.FORWARD.rotated(Vector3.UP, TAU * k / 12.0)
+		var ray := PhysicsRayQueryParameters3D.create(base + Vector3(0, 1.0, 0), base + Vector3(0, 1.0, 0) + dir * 6.0)
+		if not space.intersect_ray(ray).is_empty():
+			blocked += 1
+	assert_gte(blocked, 1)
+	assert_lt(blocked, 12)  # and there are gaps to walk in through
+	tree.queue_free()

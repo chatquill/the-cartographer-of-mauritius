@@ -56,3 +56,11 @@ func set_focus(node: Node3D) -> void:
 ## Nothing to do with full collision; kept so levels can call it for streamed terrain later.
 func refresh_collision() -> void:
 	pass
+
+
+## Base ground texture id painted at (x, z) (see tools/terrain/control.py), -1 off the map.
+func ground_texture(x: float, z: float) -> int:
+	var p := Vector3(x, 0.0, z)
+	if not terrain.data.has_regionp(p):
+		return -1
+	return terrain.data.get_control_base_id(p)

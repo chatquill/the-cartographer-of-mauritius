@@ -85,6 +85,13 @@ func ground_height(x: float, z: float) -> float:
 	return hit["position"].y if not hit.is_empty() else NAN
 
 
+## Painted ground texture id at (x, z), or -1 when the terrain has no painted ground.
+func ground_texture(x: float, z: float) -> int:
+	if _terrain and _terrain.has_method("ground_texture"):
+		return _terrain.ground_texture(x, z)
+	return -1
+
+
 func _is_land(p: Vector2) -> bool:
 	var h := ground_height(p.x, p.y)
 	return is_nan(h) or h > LAND_HEIGHT

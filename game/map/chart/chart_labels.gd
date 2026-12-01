@@ -9,15 +9,24 @@ const SIZE_MAJOR := 19
 const SIZE_NORMAL := 16
 const SIZE_SMALL := 14
 const MAJOR_PEAK_M := 550.0
+## Chart-pixel size of the small landmark symbols (see ChartPainter._draw_symbol).
+const SYMBOL_CHART_PX := 16.0
+const NO_SYMBOL_PX := 6.0
+## The sketched-peak mark drawn by the markers layer is about this big on screen.
+const SKETCH_MARK_PX := 22.0
+const SYMBOL_KINDS := [&"waterfall", &"cave", &"crater", &"crater_lake"]
 
 var geometry: ChartGeometry
 var names := MapNames.new()
 var fonts: ChartFonts
 ## Features sketched in the journal (matched by position; see map_screen).
 var sketched := {}
+## Screen rects of camps, cairns and the player: names keep clear of them too.
+var extra_marks: Array[Rect2] = []
 ## id -> {rect: Rect2 (screen px), text, font, size, feature}
 var _placed := {}
-var _placed_for := Vector3(-1, -1, -1)  # (width, height, dutch)
+var _placed_for := []  # [size, dutch, extra_marks] the placement was made for
+var _knockout := _make_knockout()
 
 
 func _draw() -> void:
@@ -35,8 +44,11 @@ func _draw() -> void:
 		var r: Rect2 = lab.rect
 		var alpha := ChartInk.label_alpha(state, is_sketched)
 		var pos := Vector2(r.position.x, r.end.y - r.size.y * 0.22)
-		# A thin paper halo keeps names legible over hills and trees.
-		draw_string_outline(lab.font, pos, lab.text, HORIZONTAL_ALIGNMENT_LEFT, -1, lab.size, 4, Color(ChartPainter.PAPER, 0.75 * alpha))
+		# Knock the hill and tree marks out from under the name, then a paper halo.
+		_knockout.bg_color = Color(ChartPainter.PAPER, 0.85 * alpha)
+		_knockout.shadow_color = Color(ChartPainter.PAPER, 0.7 * alpha)
+		draw_style_box(_knockout, r.grow_individual(2, -1, 2, -1))
+		draw_string_outline(lab.font, pos, lab.text, HORIZONTAL_ALIGNMENT_LEFT, -1, lab.size, 5, Color(ChartPainter.PAPER, 0.9 * alpha))
 		var color := Color(ChartPainter.INK, alpha)
 		draw_string(lab.font, pos, lab.text, HORIZONTAL_ALIGNMENT_LEFT, -1, lab.size, color)
 
@@ -60,12 +72,21 @@ func feature_near(world: Vector2, radius: float) -> ChartFeature:
 
 
 func invalidate() -> void:
-	_placed_for = Vector3(-1, -1, -1)
+	_placed_for = []
 	queue_redraw()
 
 
+static func _make_knockout() -> StyleBoxFlat:
+	var box := StyleBoxFlat.new()
+	box.set_corner_radius_all(6)
+	box.shadow_size = 4
+	return box
+
+
 func _ensure_placement() -> void:
-	var key := Vector3(size.x, size.y, 1.0 if names.use_dutch else 0.0)
+	if size.x < 100.0 or size.y < 100.0:
+		return  # not laid out yet
+	var key := [size, names.use_dutch, extra_marks.duplicate()]
 	if key == _placed_for:
 		return
 	_placed_for = key
@@ -79,9 +100,7 @@ func _ensure_placement() -> void:
 		var text := names.display_name(f)
 		var ts := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, fs)
 		var anchor := chart_to_screen(geometry.proj.world_to_chart(f.world))
-		if f.kind == &"peak":
-			anchor.y -= 5.0
-		items.append({"id": f.id, "anchor": anchor, "size": ts, "priority": f.priority})
+		items.append({"id": f.id, "anchor": anchor, "size": ts, "priority": f.priority, "mark": _mark(f)})
 		info[f.id] = {"text": text, "font": font, "size": fs, "feature": f}
 	var placed := LabelPlacer.place(items, Rect2(Vector2(20, 20), size - Vector2(40, 40)), _blocked())
 	_placed.clear()
@@ -91,7 +110,21 @@ func _ensure_placement() -> void:
 		_placed[id] = lab
 
 
-## Frame pieces and every place's own symbol stay clear of lettering.
+## Screen rect of a place's own symbol (its hill for a peak).
+func _mark(f: ChartFeature) -> Rect2:
+	var at := chart_to_screen(geometry.proj.world_to_chart(f.world))
+	var k := size.x / geometry.proj.chart_size.x
+	if f.kind == &"peak":
+		var hill_px := SKETCH_MARK_PX
+		var base := geometry.proj.world_to_chart(f.world)
+		for hill in geometry.hills:
+			if hill.peak and (hill.pos as Vector2).distance_to(base) < 2.0:
+				hill_px = maxf(hill_px, hill.size * k)
+		return ChartLayout.mark_rect(&"peak", at, hill_px)
+	return ChartLayout.mark_rect(f.kind, at, SYMBOL_CHART_PX * k if f.kind in SYMBOL_KINDS else NO_SYMBOL_PX)
+
+
+## Frame pieces, camps, the player and every place's own symbol stay clear of lettering.
 func _blocked() -> Array:
 	var out := []
 	var g := geometry
@@ -106,6 +139,6 @@ func _blocked() -> Array:
 	var rr := (chart_to_screen(Vector2(g.rose_radius, 0)) - chart_to_screen(Vector2.ZERO)).x * 1.1
 	out.append(Rect2(rc - Vector2(rr, rr), Vector2(rr, rr) * 2.0))
 	for f in g.features:
-		var p := chart_to_screen(g.proj.world_to_chart(f.world))
-		out.append(Rect2(p - Vector2(4, 8), Vector2(8, 10)))
+		out.append(_mark(f))
+	out.append_array(extra_marks)
 	return out

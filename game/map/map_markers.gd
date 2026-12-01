@@ -54,6 +54,12 @@ func _draw_peak(p: Vector2, label: String) -> void:
 		draw_string(_font, p + Vector2(16, 6), label, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, UiStyle.INK)
 
 
+## Where _draw_peak writes a label next to a sketch mark at p.
+func label_rect(p: Vector2, label: String) -> Rect2:
+	var ts := _font.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, 18)
+	return Rect2(p + Vector2(14, 6 - ts.y * 0.8), ts + Vector2(4, 4))
+
+
 func _draw_player(p: Vector2, yaw: float) -> void:
 	# yaw 0 faces -Z (north, up on the map).
 	var fwd := Vector2(-sin(yaw), -cos(yaw))

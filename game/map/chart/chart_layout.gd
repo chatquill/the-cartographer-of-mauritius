@@ -47,6 +47,24 @@ static func open_sea_point(dist: PackedFloat32Array, w: int, h: int, avoid: Arra
 	return best
 
 
+## Space a place's own symbol takes on screen. Peaks: the side-view hill standing on
+## its base point (`symbol` = hill size). Others: a box centred on the place.
+static func mark_rect(kind: StringName, at: Vector2, symbol: float) -> Rect2:
+	const PAD := 3.0
+	if kind == &"peak":
+		var w := symbol * 1.2
+		var h := symbol * 0.95
+		return Rect2(at.x - w * 0.5 - PAD, at.y - h - PAD, w + PAD * 2.0, h + PAD * 2.0)
+	return Rect2(at - Vector2(symbol, symbol) * 0.5 - Vector2(PAD, PAD), Vector2(symbol, symbol) + Vector2(PAD, PAD) * 2.0)
+
+
+## Largest map size with the chart's aspect (w / h) that fits `avail`, capped at `max_side`.
+static func fit_map(aspect: float, avail: Vector2, max_side: float) -> Vector2:
+	var s := Vector2(max_side * minf(aspect, 1.0), max_side * minf(1.0 / aspect, 1.0))
+	var k := minf(1.0, minf(avail.x / s.x, avail.y / s.y))
+	return (s * k).floor()
+
+
 ## Rect of a corner box of `size` inside a chart of `chart_size`, `pad` from the edges.
 static func corner_rect(corner: int, size: Vector2, chart_size: Vector2, pad: float) -> Rect2:
 	var x := pad if corner in [TOP_LEFT, BOTTOM_LEFT] else chart_size.x - pad - size.x

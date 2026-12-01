@@ -16,6 +16,7 @@ static var _strings_added := false
 
 var _root: Control
 var _title: Label
+var _tabs: HFlowContainer
 var _map_panel: PanelContainer
 var _map_image: TextureRect
 var _map_stack: Control
@@ -125,13 +126,14 @@ func _refresh() -> void:
 	var mat := _map_image.material as ShaderMaterial
 	mat.set_shader_parameter("mask", _mask_tex)
 	_markers.set("bounds", _bounds)
-	# Keep the map's real proportions (the Grand Port slice is taller than wide).
-	var aspect := _bounds.size.x / _bounds.size.y
-	_map_stack.custom_minimum_size = Vector2(MAP_SIZE * minf(aspect, 1.0), MAP_SIZE * minf(1.0 / aspect, 1.0))
+	_title.text = Game.progress_text()
+	_fit_map()
 	_match_sketches()
 	_markers.queue_redraw()
 	_labels.queue_redraw()
+	_page.queue_redraw()
 	_update_names_button()
+	_show_page(_page_index)
 
 
 ## Sketched landmarks (journal ids) are matched to chart places by position, so the
@@ -151,9 +153,39 @@ func _match_sketches() -> void:
 			chart_ids[f.id] = true
 	_labels.sketched = chart_ids
 	_markers.set("chart_ids", labelled)
-	_page.queue_redraw()
-	_title.text = Game.progress_text()
-	_show_page(_page_index)
+	var marks := _marker_rects()
+	# Sketches the chart has no place for are named by the markers layer: keep clear of them.
+	for node in get_tree().get_nodes_in_group(Sketchable.GROUP):
+		var s := node as Sketchable
+		if s and s.entry and s.entry.kind == Journal.Kind.LANDMARK and not labelled.has(s.entry.id) and Game.journal.has_entry(s.entry.id):
+			var p: Vector2 = _markers.world_to_map(Vector2(s.global_position.x, s.global_position.z))
+			marks.append(Rect2(p - Vector2(14, 12), Vector2(28, 20)))
+			marks.append(_markers.label_rect(p, s.entry.display_name()))
+	_labels.extra_marks = marks
+
+
+## Keeps the map's real proportions (the slice is taller than wide) and fits it under
+## the header in any window size.
+func _fit_map() -> void:
+	var view := _root.get_viewport_rect().size
+	var header := _title.get_combined_minimum_size().y + _tabs.get_combined_minimum_size().y
+	var avail := Vector2(view.x - 60.0, view.y - header - 110.0)
+	var size := ChartLayout.fit_map(_bounds.size.x / _bounds.size.y, avail, MAP_SIZE)
+	_map_stack.custom_minimum_size = size
+	_map_stack.size = size
+
+
+## Screen rects of camps, cairns and the player on the map, for label placement.
+func _marker_rects() -> Array[Rect2]:
+	var out: Array[Rect2] = []
+	for id in Game.journal.travel_points:
+		if Game.travel_positions.has(id):
+			var p: Vector3 = Game.travel_positions[id]
+			out.append(Rect2(_markers.world_to_map(Vector2(p.x, p.z)) - Vector2(16, 14), Vector2(32, 24)))
+	if Game.player and is_instance_valid(Game.player):
+		var pp := Game.player.global_position
+		out.append(Rect2(_markers.world_to_map(Vector2(pp.x, pp.z)) - Vector2(16, 16), Vector2(32, 32)))
+	return out
 
 
 func _show_page(index: int) -> void:
@@ -175,17 +207,22 @@ func _build() -> void:
 	column.set_anchors_preset(Control.PRESET_FULL_RECT)
 	column.add_theme_constant_override("separation", 10)
 	column.offset_top = 20
+	column.offset_left = 20
+	column.offset_right = -20
 	column.offset_bottom = -20
 	_root.add_child(column)
 
 	_title = UiStyle.ink_label("", 40)
 	_title.add_theme_color_override("font_color", UiStyle.PARCHMENT)
 	_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	column.add_child(_title)
 
-	var tabs := HBoxContainer.new()
-	tabs.alignment = BoxContainer.ALIGNMENT_CENTER
-	tabs.add_theme_constant_override("separation", 30)
+	# A flow container wraps the tabs and hints onto more lines in narrow windows.
+	var tabs := HFlowContainer.new()
+	tabs.alignment = FlowContainer.ALIGNMENT_CENTER
+	tabs.add_theme_constant_override("h_separation", 30)
+	_tabs = tabs
 	column.add_child(tabs)
 	tabs.add_child(_tab_button("TAB_MAP", PAGE_MAP))
 	tabs.add_child(_tab_button("TAB_SKETCHBOOK", PAGE_SKETCHBOOK))

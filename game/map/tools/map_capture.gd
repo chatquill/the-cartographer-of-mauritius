@@ -73,6 +73,11 @@ func _shot(map: Node, file: String) -> void:
 	print("CAPTURE map open took %.1f ms" % ((Time.get_ticks_usec() - t0) / 1000.0))
 	for i in 6:
 		await get_tree().process_frame
+	var labels: ChartLabels = map._labels
+	labels.invalidate()
+	t0 = Time.get_ticks_usec()
+	labels._ensure_placement()
+	print("CAPTURE label placement took %.1f ms" % ((Time.get_ticks_usec() - t0) / 1000.0))
 	await RenderingServer.frame_post_draw
 	var path := _out.path_join(file)
 	get_viewport().get_texture().get_image().save_png(path)

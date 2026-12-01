@@ -124,3 +124,39 @@ func test_rose_goes_to_open_sea_away_from_taken_rects() -> void:
 	var dist := DistanceField.from_mask(PackedByteArray([1, 0, 0, 0, 0, 0, 0, 0, 0, 0]), 10, 1)
 	assert_eq(ChartLayout.open_sea_point(dist, 10, 1, []), Vector2i(9, 0))
 	assert_eq(ChartLayout.open_sea_point(dist, 10, 1, [Rect2(7, 0, 3, 1)]), Vector2i(6, 0))
+
+
+# --- Marks labels must keep clear of ---
+
+func test_peak_mark_covers_the_whole_hill() -> void:
+	var mark := ChartLayout.mark_rect(&"peak", Vector2(100, 100), 20.0)
+	assert_true(mark.encloses(Rect2(88, 81, 24, 19)), "hill is 1.2 x size wide, 0.95 x size tall above its base")
+
+
+func test_point_mark_is_centred_on_its_place() -> void:
+	var mark := ChartLayout.mark_rect(&"waterfall", Vector2(50, 50), 12.0)
+	assert_true(mark.has_point(Vector2(50, 50)))
+	assert_almost_eq(mark.get_center(), Vector2(50, 50), Vector2(0.5, 0.5))
+
+
+func test_label_steps_off_its_own_peak_mark() -> void:
+	var mark := ChartLayout.mark_rect(&"peak", Vector2(100, 100), 24.0)
+	var item := _item("lion", Vector2(100, 90))
+	item["mark"] = mark
+	var placed := LabelPlacer.place([item], Rect2(0, 0, 400, 400), [mark])
+	assert_true(placed.has(&"lion"))
+	assert_false((placed[&"lion"] as Rect2).intersects(mark))
+
+
+# --- Map size on screen ---
+
+func test_map_fits_a_narrow_window() -> void:
+	var s := ChartLayout.fit_map(0.75, Vector2(500, 900), 840.0)
+	assert_lte(s.x, 500.0)
+	assert_lte(s.y, 900.0)
+	assert_almost_eq(s.x / s.y, 0.75, 0.01)
+
+
+func test_map_never_grows_past_its_maximum() -> void:
+	var s := ChartLayout.fit_map(1.5, Vector2(4000, 3000), 840.0)
+	assert_eq(s, Vector2(840, 560))

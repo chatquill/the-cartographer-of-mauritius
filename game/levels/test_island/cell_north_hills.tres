@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SurveyCell" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://map/survey_cell.gd" id="1_cell"]
+
+[resource]
+script = ExtResource("1_cell")
+id = &"test_north_hills"
+region_id = &"test_hills"
+name_key = "CELL_NORTH_HILLS"
+polygon = PackedVector2Array(-330, -40, 330, -40, 360, -200, 220, -330, 0, -380, -220, -330, -360, -200)

@@ -50,3 +50,11 @@ func test_bytes_round_trip() -> void:
 
 func test_load_bytes_rejects_wrong_size() -> void:
 	assert_false(mask.load_bytes(PackedByteArray([1, 2, 3])))
+
+func test_reveal_indices_lists_changed_pixels() -> void:
+	var idx := mask.reveal_circle_indices(Vector2(0, 0), 6.0)
+	assert_eq(idx.size(), mask.count_at_least(RevealMask.PENCIL))
+	for i in idx:
+		assert_eq(mask.get_state(i), RevealMask.PENCIL)
+	assert_eq(mask.pixel_count(), 50)
+	assert_eq(mask.get_state(-5), RevealMask.UNKNOWN)

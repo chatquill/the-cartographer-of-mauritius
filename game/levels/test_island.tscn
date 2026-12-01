@@ -1,0 +1,108 @@
+[gd_scene load_steps=26 format=3]
+
+[ext_resource type="Script" path="res://levels/level.gd" id="1_level"]
+[ext_resource type="PackedScene" path="res://levels/placeholder_terrain/placeholder_terrain.tscn" id="2_terrain"]
+[ext_resource type="Script" path="res://map/survey_cell.gd" id="3_cell_script"]
+[ext_resource type="Resource" path="res://levels/test_island/cell_north_hills.tres" id="4_cell_north"]
+[ext_resource type="Resource" path="res://levels/test_island/cell_south_shore.tres" id="5_cell_south"]
+[ext_resource type="PackedScene" path="res://player/player.tscn" id="6_player"]
+[ext_resource type="Script" path="res://world/camp.gd" id="7_camp"]
+[ext_resource type="Script" path="res://world/survey_point.gd" id="8_survey"]
+[ext_resource type="PackedScene" path="res://creatures/dodo/dodo.tscn" id="9_dodo"]
+[ext_resource type="Script" path="res://sketching/sketchable.gd" id="10_sketchable"]
+[ext_resource type="Resource" path="res://levels/test_island/landmark_lookout_hill.tres" id="11_hill"]
+[ext_resource type="Resource" path="res://levels/test_island/landmark_table_rock.tres" id="12_rock"]
+[ext_resource type="Script" path="res://ui/hud.gd" id="13_hud"]
+[ext_resource type="Script" path="res://map/map_screen.gd" id="14_map"]
+
+[sub_resource type="ProceduralSkyMaterial" id="Sky_mat"]
+sky_top_color = Color(0.32, 0.55, 0.85, 1)
+sky_horizon_color = Color(0.72, 0.82, 0.9, 1)
+ground_horizon_color = Color(0.72, 0.82, 0.9, 1)
+sun_angle_max = 20.0
+
+[sub_resource type="Sky" id="Sky_main"]
+sky_material = SubResource("Sky_mat")
+
+[sub_resource type="Environment" id="Env_main"]
+background_mode = 2
+sky = SubResource("Sky_main")
+ambient_light_source = 3
+ambient_light_energy = 0.8
+tonemap_mode = 4
+ssao_enabled = true
+fog_enabled = true
+fog_light_color = Color(0.7, 0.8, 0.9, 1)
+fog_density = 0.0012
+fog_aerial_perspective = 0.6
+
+[sub_resource type="PlaneMesh" id="Water_mesh"]
+size = Vector2(6000, 6000)
+
+[sub_resource type="StandardMaterial3D" id="Water_mat"]
+transparency = 1
+albedo_color = Color(0.12, 0.5, 0.58, 0.72)
+roughness = 0.08
+metallic_specular = 0.8
+
+[node name="TestIsland" type="Node3D"]
+script = ExtResource("1_level")
+terrain_scene = ExtResource("2_terrain")
+survey_cells = Array[ExtResource("3_cell_script")]([ExtResource("4_cell_north"), ExtResource("5_cell_south")])
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_main")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-50, -35, 0)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 1.2
+shadow_enabled = true
+directional_shadow_max_distance = 250.0
+
+[node name="TerrainSlot" type="Node3D" parent="."]
+
+[node name="Water" type="MeshInstance3D" parent="."]
+mesh = SubResource("Water_mesh")
+surface_material_override/0 = SubResource("Water_mat")
+
+[node name="Player" parent="." groups=["snap_to_ground"] instance=ExtResource("6_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 6, 300)
+
+[node name="Camp" type="Node3D" parent="." groups=["snap_to_ground"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 6, 285)
+script = ExtResource("7_camp")
+id = &"test_camp"
+unlocked_at_start = true
+radius = 6.0
+
+[node name="SurveyPoint" type="Node3D" parent="." groups=["snap_to_ground"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 74, -120)
+script = ExtResource("8_survey")
+id = &"test_lookout_cairn"
+cell_ids = Array[StringName]([&"test_north_hills"])
+radius = 4.0
+
+[node name="Dodo" parent="." groups=["snap_to_ground"] instance=ExtResource("9_dodo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 6, 294)
+zone_points = PackedVector2Array(-5, 255, 60, 250, 70, 300, 30, 312, -5, 306)
+
+[node name="Landmarks" type="Node3D" parent="."]
+
+[node name="LookoutHill" type="Node3D" parent="Landmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 77, -120)
+script = ExtResource("10_sketchable")
+entry = ExtResource("11_hill")
+max_distance = 450.0
+
+[node name="TableRock" type="Node3D" parent="Landmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -180, 40, 80)
+script = ExtResource("10_sketchable")
+entry = ExtResource("12_rock")
+max_distance = 300.0
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("13_hud")
+
+[node name="MapScreen" type="CanvasLayer" parent="."]
+script = ExtResource("14_map")

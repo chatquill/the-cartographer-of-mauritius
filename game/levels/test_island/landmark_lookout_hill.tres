@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SketchEntry" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://sketching/sketch_entry.gd" id="1_entry"]
+
+[resource]
+script = ExtResource("1_entry")
+id = &"test_lookout_hill"
+kind = 0
+name_key = "LOOKOUT_HILL_NAME"
+is_main = true

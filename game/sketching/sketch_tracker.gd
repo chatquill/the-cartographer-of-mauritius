@@ -32,10 +32,6 @@ func progress() -> float:
 	return clampf(_elapsed / HOLD_TIME, 0.0, 1.0)
 
 
-func current_target() -> StringName:
-	return _target
-
-
 func _reset() -> void:
 	_target = &""
 	_elapsed = 0.0

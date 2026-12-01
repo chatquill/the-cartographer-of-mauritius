@@ -1,0 +1,24 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://creatures/dodo/dodo.gd" id="1_dodo"]
+[ext_resource type="Script" path="res://sketching/sketchable.gd" id="2_sketchable"]
+[ext_resource type="Resource" path="res://creatures/dodo/dodo_entry.tres" id="3_entry"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_dodo"]
+radius = 0.3
+height = 0.9
+
+[node name="Dodo" type="CharacterBody3D" groups=["creature"]]
+script = ExtResource("1_dodo")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("CapsuleShape3D_dodo")
+
+[node name="Model" type="Node3D" parent="."]
+
+[node name="Sketchable" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+script = ExtResource("2_sketchable")
+entry = ExtResource("3_entry")
+max_distance = 25.0

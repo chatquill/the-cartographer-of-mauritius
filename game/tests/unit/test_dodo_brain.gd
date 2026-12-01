@@ -63,3 +63,8 @@ func test_outside_zone_heads_back_in() -> void:
 
 func test_state_name() -> void:
 	assert_eq(brain.state_name(), "wander")
+
+func test_hurries_when_approaching() -> void:
+	var wander_speed := brain.speed()
+	brain.tick(0.1, Vector2(20, 20), Vector2(25, 20))
+	assert_gt(brain.speed(), wander_speed)

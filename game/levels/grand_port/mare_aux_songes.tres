@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SketchEntry" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://sketching/sketch_entry.gd" id="1_entry"]
+
+[resource]
+script = ExtResource("1_entry")
+id = &"mare_aux_songes"
+kind = 0
+name_key = "MARE_AUX_SONGES_NAME"
+text_key = "MARE_AUX_SONGES_PAGE"
+is_main = true
+source_url = "https://en.wikipedia.org/wiki/Mare_aux_Songes"
+verified = false

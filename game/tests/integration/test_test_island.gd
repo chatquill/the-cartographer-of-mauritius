@@ -102,7 +102,8 @@ func test_save_then_load_restores_progress() -> void:
 
 func test_falling_out_of_the_world_wakes_at_camp() -> void:
 	player.teleport(Vector3(0, -150, 0))
-	await wait_seconds(3.5)
+	# 2 s settle hold (no ground below), then the fall, the fade out and back in.
+	await wait_seconds(6.0)
 	var camp: Vector3 = Game.travel_positions[&"test_camp"]
 	assert_lt(Vector2(player.global_position.x, player.global_position.z).distance_to(Vector2(camp.x, camp.z)), 1.0)
 	assert_gt(player.global_position.y, PlaceholderHeights.height(camp.x, camp.z) - 0.5)

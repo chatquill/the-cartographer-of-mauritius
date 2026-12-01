@@ -4,9 +4,13 @@ extends CharacterBody3D
 const TURN_SPEED := 5.0
 const STUCK_TIME := 2.0
 const FAR_AWAY := Vector2(1e6, 1e6)
+## Beyond this distance from the player there may be no ground collision (Terrain3D
+## only builds it near the player), so the dodo follows the terrain height instead.
+const PHYSICS_RADIUS := 48.0
 
-## Allowed zone in world x/z metres. Leave empty to use a 20 m square around the start point.
+## Allowed zone in world x/z metres. Leave empty to use a circle of zone_radius around the start.
 @export var zone_points: PackedVector2Array
+@export var zone_radius := 10.0
 @export var random_seed := 0
 
 var brain: DodoBrain
@@ -20,7 +24,9 @@ var _anim_time := 0.0
 func _ready() -> void:
 	if zone_points.size() < 3:
 		var c := Vector2(global_position.x, global_position.z)
-		zone_points = PackedVector2Array([c + Vector2(-10, -10), c + Vector2(10, -10), c + Vector2(10, 10), c + Vector2(-10, 10)])
+		zone_points = PackedVector2Array()
+		for i in 12:
+			zone_points.append(c + Vector2.from_angle(TAU * i / 12.0) * zone_radius)
 	var rng := RandomNumberGenerator.new()
 	if random_seed != 0:
 		rng.seed = random_seed
@@ -43,6 +49,10 @@ func _physics_process(delta: float) -> void:
 			move = Vector2.ZERO
 	velocity.x = move.x
 	velocity.z = move.y
+	if pos.distance_to(player_pos) > PHYSICS_RADIUS and _follow_ground(delta):
+		_face(delta, move, pos, player_pos)
+		_animate(delta, move.length() > 0.01)
+		return
 	velocity.y = 0.0 if is_on_floor() else velocity.y - gravity * delta
 	move_and_slide()
 	_check_stuck(delta, move, pos)
@@ -78,3 +88,16 @@ func _animate(delta: float, walking: bool) -> void:
 	var target_y := -0.18 if resting else 0.0
 	model.position.y = lerpf(model.position.y, target_y + (absf(sin(_anim_time)) * 0.05 if walking else 0.0), 0.2)
 	model.rotation.z = sin(_anim_time) * (0.12 if walking else 0.0)
+
+
+## Moves without physics, glued to the terrain height. False if the level can't tell heights.
+func _follow_ground(delta: float) -> bool:
+	if Game.level == null or not Game.level.has_method("ground_height"):
+		return false
+	var next := global_position + Vector3(velocity.x, 0.0, velocity.z) * delta
+	var h: float = Game.level.ground_height(next.x, next.z)
+	if is_nan(h):
+		return false
+	global_position = Vector3(next.x, h, next.z)
+	velocity.y = 0.0
+	return true

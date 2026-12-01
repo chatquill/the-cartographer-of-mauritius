@@ -21,13 +21,26 @@ func _ready() -> void:
 
 func _run() -> void:
 	await _wait(float(_args.get("--capture-delay", "6")))
-	if _args.has("--capture-sketch"):
-		await _sketch_nearest_creature()
 	if _args.has("--capture-first-person"):
 		Game.player.first_person = true
 		await _wait(0.3)
 	_report()
 	await _save(_args.get("--capture", ""))
+	if _args.has("--capture-walk"):
+		await _walk_toward_survey_point(float(_args["--capture-walk"]))
+		_report()
+		await _save(_args.get("--capture-walk-shot", ""))
+		Game.player.first_person = false
+	if _args.has("--capture-sketch"):
+		if _args.has("--capture-go-to-creature"):
+			await _go_near_creature()
+		await _sketch_nearest_creature()
+		_report()
+		await _save(_args.get("--capture-sketch-shot", ""))
+	if _args.has("--capture-slope-test"):
+		# start x, z, uphill direction x, z (Grand Port: a ~50 degree and a ~33 degree slope)
+		await _slope_walk(Vector2(18170, 13186), Vector2(1, 0), "steep ~50 deg")
+		await _slope_walk(Vector2(17240, 11774), Vector2(0.45, -0.48), "moderate ~33 deg")
 	var map: Node = Game.level.get_node_or_null("MapScreen") if Game.level else null
 	if _args.has("--capture-survey"):
 		await _build_cairn()
@@ -42,6 +55,75 @@ func _run() -> void:
 		await _wait(0.3)
 		await _save(_args["--capture-book"])
 	get_tree().quit()
+
+
+## Really walks: holds move_forward (and sprint) while facing the survey point.
+func _walk_toward_survey_point(seconds: float) -> void:
+	var p: CharacterBody3D = Game.player
+	var target: Node3D = Game.level.get_node_or_null("SurveyPoint")
+	if p == null or target == null:
+		return
+	var start := p.global_position
+	Input.action_press("move_forward")
+	Input.action_press("sprint")
+	var t := 0.0
+	var max_drop := 0.0
+	while t < seconds:
+		var to := target.global_position - p.global_position
+		p.set_look_yaw(atan2(-to.x, -to.z))
+		p.pivot.rotation.x = -0.15
+		await get_tree().physics_frame
+		t += get_physics_process_delta_time()
+	Input.action_release("move_forward")
+	Input.action_release("sprint")
+	await _wait(0.5)
+	if _args.has("--capture-walk-first-person"):
+		p.first_person = true
+		p.pivot.rotation.x = 0.12
+		await _wait(0.3)
+	print("CAPTURE walk: moved %.0f m, climbed %.1f m, health %.0f, on_floor %s" % [
+		Vector2(p.global_position.x - start.x, p.global_position.z - start.z).length(),
+		p.global_position.y - start.y, p.health.current, p.is_on_floor()])
+
+
+func _slope_walk(start: Vector2, uphill: Vector2, label: String) -> void:
+	var p: CharacterBody3D = Game.player
+	var h: float = Game.level.ground_height(start.x, start.y)
+	p.teleport(Vector3(start.x, h + 0.3, start.y))
+	await _wait(float(_args.get("--capture-settle", "1.0")))
+	var from := p.global_position
+	var dir := uphill.normalized()
+	if _args.has("--capture-trace"):
+		var space := p.get_world_3d().direct_space_state
+		for k in range(-2, 12):
+			var q := start + dir * (k * 2.0)
+			var ray := PhysicsRayQueryParameters3D.create(Vector3(q.x, 1000, q.y), Vector3(q.x, -100, q.y))
+			ray.exclude = [p.get_rid()]
+			var hit := space.intersect_ray(ray)
+			print("CAPTURE ray %s hit=%s ground=%.1f" % [q, "none" if hit.is_empty() else "%.1f" % hit["position"].y, Game.level.ground_height(q.x, q.y)])
+	p.set_look_yaw(atan2(-dir.x, -dir.y))
+	Input.action_press("move_forward")
+	for i in 12:
+		await _wait(0.5)
+		if _args.has("--capture-trace"):
+			var g: float = Game.level.ground_height(p.global_position.x, p.global_position.z)
+			print("CAPTURE trace pos=%s ground=%.1f floor=%s wall=%s" % [p.global_position.snapped(Vector3.ONE * 0.1), g, p.is_on_floor(), p.is_on_wall()])
+	Input.action_release("move_forward")
+	await _wait(0.3)
+	var moved := Vector2(p.global_position.x - from.x, p.global_position.z - from.z).dot(dir)
+	print("CAPTURE slope %s: uphill progress %.1f m, climbed %.1f m, health %.0f" % [label, moved, p.global_position.y - from.y, p.health.current])
+
+
+func _go_near_creature() -> void:
+	var p: CharacterBody3D = Game.player
+	var creatures := get_tree().get_nodes_in_group(&"creature")
+	if p == null or creatures.is_empty():
+		return
+	var c: Node3D = creatures[0]
+	var spot := c.global_position + Vector3(6, 0, 6)
+	var h: float = Game.level.ground_height(spot.x, spot.z)
+	p.teleport(Vector3(spot.x, maxf(h, 0.0) + 0.5, spot.z))
+	await _wait(4.0)
 
 
 func _sketch_nearest_creature() -> void:
@@ -81,7 +163,7 @@ func _build_cairn() -> void:
 	p.teleport(cairn.global_position + Vector3(1.5, 0.5, 0))
 	await _wait(0.5)
 	Game.interact()
-	print("CAPTURE survey: north hills surveyed = %s, %s" % [Game.reveal.is_surveyed(&"test_north_hills"), Game.progress_text()])
+	print("CAPTURE survey: cells %s surveyed = %s, %s" % [cairn.get("cell_ids"), cairn.get("cell_ids").all(func(c): return Game.reveal.is_surveyed(c)), Game.progress_text()])
 	await _wait(0.3)
 
 

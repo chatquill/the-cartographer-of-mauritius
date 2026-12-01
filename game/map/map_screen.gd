@@ -6,11 +6,16 @@ const PAGE_MAP := 0
 const PAGE_SKETCHBOOK := 1
 ## Height texture size cap for the map (samples per side).
 const MAX_HEIGHT_SAMPLES := 512
+## Longest side of the map on screen, in pixels.
+const MAP_SIZE := 860.0
+## Contour spacing: 10 m on small maps, 25 m on big ones.
+const BIG_MAP := 3000.0
 
 var _root: Control
 var _title: Label
 var _map_panel: PanelContainer
 var _map_image: TextureRect
+var _map_stack: Control
 var _markers: Control
 var _book_panel: PanelContainer
 var _page: Control
@@ -80,6 +85,10 @@ func _refresh() -> void:
 	mat.set_shader_parameter("heights", _heights_tex)
 	mat.set_shader_parameter("has_heights", _heights_tex != null)
 	_markers.set("bounds", _bounds)
+	# Keep the map's real proportions (the Grand Port slice is taller than wide).
+	var aspect := _bounds.size.x / _bounds.size.y
+	_map_stack.custom_minimum_size = Vector2(MAP_SIZE * minf(aspect, 1.0), MAP_SIZE * minf(1.0 / aspect, 1.0))
+	mat.set_shader_parameter("contour_step", 25.0 if maxf(_bounds.size.x, _bounds.size.y) > BIG_MAP else 10.0)
 	_markers.queue_redraw()
 	_page.queue_redraw()
 	_title.text = Game.progress_text()
@@ -165,8 +174,9 @@ func _build_map_page(parent: Control) -> void:
 	_map_panel.add_theme_stylebox_override("panel", UiStyle.parchment_box(3))
 	parent.add_child(_map_panel)
 	var stack := Control.new()
-	stack.custom_minimum_size = Vector2(860, 860)
+	stack.custom_minimum_size = Vector2(MAP_SIZE, MAP_SIZE)
 	_map_panel.add_child(stack)
+	_map_stack = stack
 	_map_image = TextureRect.new()
 	_map_image.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_map_image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE

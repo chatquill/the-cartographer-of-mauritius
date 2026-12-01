@@ -13,7 +13,22 @@ const OPEN_SEA_DEPTH := -40.0
 
 
 ## Ground height in metres at world X/Z. Sea floor is negative; sea level is y = 0.
+## Bilinear between the 4 surrounding vertices, matching the collision surface
+## (Terrain3D's data.get_height steps between vertices, up to metres off on slopes).
 func get_height(x: float, z: float) -> float:
+	var s := terrain.vertex_spacing
+	var gx := floorf(x / s) * s
+	var gz := floorf(z / s) * s
+	var h00 := _vertex_height(gx, gz)
+	var h10 := _vertex_height(gx + s, gz)
+	var h01 := _vertex_height(gx, gz + s)
+	var h11 := _vertex_height(gx + s, gz + s)
+	var tx := (x - gx) / s
+	var tz := (z - gz) / s
+	return lerpf(lerpf(h00, h10, tx), lerpf(h01, h11, tx), tz)
+
+
+func _vertex_height(x: float, z: float) -> float:
 	var h: float = terrain.data.get_height(Vector3(x, 0.0, z))
 	return OPEN_SEA_DEPTH if is_nan(h) else h
 
@@ -27,3 +42,17 @@ func latlon_to_ground(lat_deg: float, lon_deg: float) -> Vector3:
 	var p := GeoCoords.latlon_to_world(lat_deg, lon_deg)
 	p.y = maxf(get_height(p.x, p.z), 0.0)
 	return p
+
+
+## Full detail follows the player. Collision is built for the whole slice once, so
+## teleports and far-away creatures never wait for streamed collision.
+## 12 regions of 1024x1024 heights is about 50 MB, fine for a slice.
+func set_focus(node: Node3D) -> void:
+	terrain.clipmap_target = node
+	terrain.collision_target = node
+	terrain.collision_mode = Terrain3DCollision.FULL_GAME
+
+
+## Nothing to do with full collision; kept so levels can call it for streamed terrain later.
+func refresh_collision() -> void:
+	pass

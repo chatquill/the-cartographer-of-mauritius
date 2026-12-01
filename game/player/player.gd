@@ -17,6 +17,8 @@ const ARM_LENGTH := 3.2
 const SWIM_DEPTH := 1.15
 ## Below this the player has fallen out of the world: treat it like a lethal fall.
 const KILL_DEPTH := 100.0
+## After a teleport, hold still up to this long until there is ground under the feet.
+const SETTLE_TIME := 2.0
 const WAKE_NOTES := ["WAKE_NOTE_1", "WAKE_NOTE_2", "WAKE_NOTE_3"]
 
 @export var first_person := false
@@ -29,6 +31,7 @@ var _swimming := false
 var _waking := false
 var _start_position := Vector3.ZERO
 var _safe_position := Vector3.ZERO
+var _settle := 0.0
 
 @onready var pivot: Node3D = $CameraPivot
 @onready var arm: SpringArm3D = $CameraPivot/SpringArm
@@ -75,6 +78,9 @@ func teleport(pos: Vector3) -> void:
 	_safe_position = pos
 	velocity = Vector3.ZERO
 	fall_tracker.reset()
+	_settle = SETTLE_TIME
+	if Game.level and Game.level.has_method("on_player_teleported"):
+		Game.level.on_player_teleported()
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -114,6 +120,11 @@ func _apply_camera_mode() -> void:
 
 
 func _physics_process(delta: float) -> void:
+	if _settle > 0.0 and not _ground_below():
+		_settle -= delta
+		velocity = Vector3.ZERO
+		return
+	_settle = 0.0
 	var locked := Game.is_control_locked() or _waking
 	var input := Vector2.ZERO if locked else Input.get_vector("move_left", "move_right", "move_forward", "move_back")
 	var dir := Basis(Vector3.UP, pivot.rotation.y) * Vector3(input.x, 0, input.y)
@@ -133,6 +144,8 @@ func _physics_process(delta: float) -> void:
 		_safe_position = global_position
 	if global_position.y < Game.water_level - KILL_DEPTH:
 		_on_health_depleted()
+	elif _swimming and not _waking and Game.level and Game.level.has_method("is_open_sea") 			and Game.level.is_open_sea(global_position.x, global_position.z):
+		_wash_ashore()
 	health.tick(delta, false)
 	_reveal_timer -= delta
 	if _reveal_timer <= 0.0:
@@ -169,15 +182,32 @@ func _check_fall() -> void:
 func _on_health_depleted() -> void:
 	if _waking:
 		return
+	await _fade_and_move(Game.respawn_position(global_position, _start_position))
+	Game.toast(tr(WAKE_NOTES[randi() % WAKE_NOTES.size()]))
+
+
+## Swimming out past the reef: a wave carries the apprentice back to the last dry ground.
+func _wash_ashore() -> void:
+	await _fade_and_move(_safe_position + Vector3.UP * 0.3)
+	Game.toast(tr("WASHED_ASHORE"))
+
+
+func _fade_and_move(target: Vector3) -> void:
 	_waking = true
 	Game.lock_control()
 	if Game.hud:
 		await Game.hud.ink_fade(true)
-	teleport(Game.respawn_position(global_position, _start_position))
+	teleport(target)
 	health.restore_full()
 	Game.update_player_reveal(global_position)
 	if Game.hud:
 		await Game.hud.ink_fade(false)
 	_waking = false
 	Game.unlock_control()
-	Game.toast(tr(WAKE_NOTES[randi() % WAKE_NOTES.size()]))
+
+
+func _ground_below() -> bool:
+	var from := global_position + Vector3.UP
+	var query := PhysicsRayQueryParameters3D.create(from, from + Vector3.DOWN * 4.0)
+	query.exclude = [get_rid()]
+	return not get_world_3d().direct_space_state.intersect_ray(query).is_empty()

@@ -16,31 +16,54 @@ var _cells: Array[SurveyCell] = []
 var _cell_index := {}                 # id -> index into _cells
 var _cell_pixels: Array[PackedInt32Array] = []
 var _pixel_cell := PackedInt32Array() # pixel -> cell index, -1 for none
-var _walked := PackedInt32Array()     # pencilled pixel count per cell
+var _walkable := PackedByteArray()    # pixel -> 1 if it counts toward walking a cell
+var _walkable_total := PackedInt32Array()  # walkable pixel count per cell
+var _walked := PackedInt32Array()     # pencilled walkable pixel count per cell
 var _surveyed := {}                   # id -> true
 
 
-func _init(bounds: Rect2, pixel_size: float, cells: Array[SurveyCell], radius := DEFAULT_REVEAL_RADIUS) -> void:
+## is_walkable(world_xz) -> bool decides which pixels count toward "walked 70%"
+## (e.g. land only, so sea inside a cell is not required). Default: every pixel.
+func _init(bounds: Rect2, pixel_size: float, cells: Array[SurveyCell], radius := DEFAULT_REVEAL_RADIUS, is_walkable := Callable()) -> void:
 	mask = RevealMask.new(bounds, pixel_size)
 	reveal_radius = radius
 	_pixel_cell.resize(mask.pixel_count())
 	_pixel_cell.fill(-1)
+	_walkable.resize(mask.pixel_count())
+	_walkable.fill(0)
 	for cell in cells:
 		if cell == null or not cell.is_valid() or _cell_index.has(cell.id):
 			continue
-		_add_cell(cell)
+		_add_cell(cell, is_walkable)
 
 
-func _add_cell(cell: SurveyCell) -> void:
+func _add_cell(cell: SurveyCell, is_walkable: Callable) -> void:
 	var ci := _cells.size()
 	_cells.append(cell)
 	_cell_index[cell.id] = ci
 	var pixels := PackedInt32Array()
-	for i in mask.pixel_count():
-		if _pixel_cell[i] == -1 and cell.contains(mask.pixel_center(i)):
+	var walkable := 0
+	# Only scan the polygon's bounding box: big maps have millions of pixels.
+	var box := Rect2(cell.polygon[0], Vector2.ZERO)
+	for p in cell.polygon:
+		box = box.expand(p)
+	var x0 := clampi(floori((box.position.x - mask.bounds.position.x) / mask.pixel_size), 0, mask.width - 1)
+	var x1 := clampi(floori((box.end.x - mask.bounds.position.x) / mask.pixel_size), 0, mask.width - 1)
+	var y0 := clampi(floori((box.position.y - mask.bounds.position.y) / mask.pixel_size), 0, mask.height - 1)
+	var y1 := clampi(floori((box.end.y - mask.bounds.position.y) / mask.pixel_size), 0, mask.height - 1)
+	for y in range(y0, y1 + 1):
+		for x in range(x0, x1 + 1):
+			var i := y * mask.width + x
+			var centre := mask.pixel_center(i)
+			if _pixel_cell[i] != -1 or not cell.contains(centre):
+				continue
 			_pixel_cell[i] = ci
 			pixels.append(i)
+			if not is_walkable.is_valid() or is_walkable.call(centre):
+				_walkable[i] = 1
+				walkable += 1
 	_cell_pixels.append(pixels)
+	_walkable_total.append(walkable)
 	_walked.append(0)
 
 
@@ -58,7 +81,7 @@ func update_player_position(world: Vector2) -> void:
 	var touched := {}
 	for idx in mask.reveal_circle_indices(world, reveal_radius):
 		var ci := _pixel_cell[idx]
-		if ci >= 0:
+		if ci >= 0 and _walkable[idx] == 1:
 			_walked[ci] += 1
 			touched[ci] = true
 	for ci in touched:
@@ -73,7 +96,7 @@ func survey_cell(cell_id: StringName) -> void:
 	var ci: int = _cell_index[cell_id]
 	for idx in _cell_pixels[ci]:
 		mask.set_state(idx, RevealMask.INK)
-	_walked[ci] = _cell_pixels[ci].size()
+	_walked[ci] = _walkable_total[ci]
 	_surveyed[cell_id] = true
 	cell_surveyed.emit(cell_id)
 
@@ -93,7 +116,7 @@ func walked_fraction(cell_id: StringName) -> float:
 	if not _cell_index.has(cell_id):
 		return 0.0
 	var ci: int = _cell_index[cell_id]
-	var total := _cell_pixels[ci].size()
+	var total := _walkable_total[ci]
 	if total == 0:
 		return 0.0
 	return float(_walked[ci]) / total
@@ -125,7 +148,7 @@ func load_state(mask_bytes: PackedByteArray, surveyed: Array[StringName]) -> boo
 	for ci in _cells.size():
 		var n := 0
 		for idx in _cell_pixels[ci]:
-			if mask.get_state(idx) >= RevealMask.PENCIL:
+			if _walkable[idx] == 1 and mask.get_state(idx) >= RevealMask.PENCIL:
 				n += 1
 		_walked[ci] = n
 	for id in surveyed:

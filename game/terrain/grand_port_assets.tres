@@ -21,12 +21,14 @@ uv_scale = 0.12
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_pe5da"]
 name = "grass"
+albedo_color = Color(0.85, 1, 0.75, 1)
 id = 1
 albedo_texture = ExtResource("3_n7xua")
 normal_texture = ExtResource("4_qxq66")
 
 [sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_q53fh"]
 name = "forest_floor"
+albedo_color = Color(0.6, 0.78, 0.42, 1)
 id = 2
 albedo_texture = ExtResource("5_8tp3w")
 normal_texture = ExtResource("6_hs3cv")

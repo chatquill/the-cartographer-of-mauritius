@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SketchEntry" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://sketching/sketch_entry.gd" id="1_entry"]
+
+[resource]
+script = ExtResource("1_entry")
+id = &"ile_aux_aigrettes"
+kind = 0
+name_key = "ILE_AUX_AIGRETTES_NAME"
+text_key = "ILE_AUX_AIGRETTES_PAGE"
+is_main = true
+source_url = "https://www.openstreetmap.org/way/13453590"
+verified = true

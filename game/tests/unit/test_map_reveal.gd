@@ -88,3 +88,23 @@ func test_state_round_trip() -> void:
 func test_load_state_rejects_bad_mask() -> void:
 	var none: Array[StringName] = []
 	assert_false(reveal.load_state(PackedByteArray([0]), none))
+
+
+func test_walk_survey_counts_only_walkable_pixels() -> void:
+	# Right half of cell_a is "sea": only the left half has to be walked.
+	var land := func(p: Vector2) -> bool: return p.x < 50.0
+	var r := MapReveal.new(Rect2(0, 0, 200, 100), 5.0, _cells(), 30.0, land)
+	for x in range(10, 50, 20):
+		for y in range(10, 100, 20):
+			r.update_player_position(Vector2(x, y))
+	assert_true(r.is_surveyed(&"cell_a"))
+	# Ink still covers the whole cell, sea included.
+	assert_eq(r.mask.get_state_at(Vector2(95, 50)), RevealMask.INK)
+
+
+func test_cell_with_no_walkable_pixels_needs_a_survey_point() -> void:
+	var never := func(_p: Vector2) -> bool: return false
+	var r := MapReveal.new(Rect2(0, 0, 200, 100), 5.0, _cells(), 30.0, never)
+	r.update_player_position(Vector2(50, 50))
+	assert_false(r.is_surveyed(&"cell_a"))
+	assert_eq(r.walked_fraction(&"cell_a"), 0.0)

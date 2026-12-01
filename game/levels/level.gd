@@ -17,6 +17,12 @@ const RAY_TOP := 3000.0
 @export var survey_cells: Array[SurveyCell] = []
 ## Overrides the terrain's own map bounds when set (non-zero size).
 @export var map_bounds := Rect2()
+## Swimming over water deeper than this (or off the map) washes the player back ashore.
+@export var open_sea_depth := 6.0
+## Direction the player first looks (degrees; 0 = north, 90 = west).
+@export var start_look_yaw_deg := 0.0
+## Map pixels at or below this height (sea) don't count toward walking a survey cell.
+const LAND_HEIGHT := 0.0
 
 var _terrain: Node3D
 
@@ -33,11 +39,14 @@ func _ready() -> void:
 	if terrain_scene:
 		_terrain = terrain_scene.instantiate()
 		terrain_slot.add_child(_terrain)
-	Game.begin_level(MapReveal.new(_bounds(), map_pixel_size, survey_cells, reveal_radius))
+		if _terrain.has_method("set_focus"):
+			_terrain.set_focus(player)
+	Game.begin_level(MapReveal.new(_bounds(), map_pixel_size, survey_cells, reveal_radius, _is_land))
 	for node in get_tree().get_nodes_in_group(SNAP_GROUP):
 		snap_to_ground(node)
 	var spawn := player.global_position
 	player.set_start_position(spawn)
+	player.set_look_yaw(deg_to_rad(start_look_yaw_deg))
 	var save := Game.load_game()
 	if save:
 		var pos := save.player_position
@@ -47,6 +56,12 @@ func _ready() -> void:
 		player.teleport(pos)
 		player.set_look_yaw(save.player_yaw)
 	Game.update_player_reveal(player.global_position)
+
+
+## Called by the player after a teleport so streamed collision catches up at once.
+func on_player_teleported() -> void:
+	if _terrain and _terrain.has_method("refresh_collision"):
+		_terrain.refresh_collision()
 
 
 func get_terrain() -> Node3D:
@@ -70,7 +85,21 @@ func ground_height(x: float, z: float) -> float:
 	return hit["position"].y if not hit.is_empty() else NAN
 
 
+func _is_land(p: Vector2) -> bool:
+	var h := ground_height(p.x, p.y)
+	return is_nan(h) or h > LAND_HEIGHT
+
+
+## True where the player may not swim: deep water or past the map edge.
+func is_open_sea(x: float, z: float) -> bool:
+	var b := _bounds().grow(-50.0)
+	if not b.has_point(Vector2(x, z)):
+		return true
+	var h := ground_height(x, z)
+	return not is_nan(h) and h < -open_sea_depth
+
+
 func snap_to_ground(node: Node3D) -> void:
 	var h := ground_height(node.global_position.x, node.global_position.z)
 	if not is_nan(h):
-		node.global_position.y = h + 0.05
+		node.global_position.y = maxf(h, water_level) + float(node.get_meta(&"ground_offset", 0.05))

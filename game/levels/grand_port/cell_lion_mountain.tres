@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SurveyCell" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://map/survey_cell.gd" id="1_cell"]
+
+[resource]
+script = ExtResource("1_cell")
+id = &"gp_lion_mountain"
+region_id = &"grand_port_bay"
+name_key = "CELL_LION_MOUNTAIN"
+polygon = PackedVector2Array(16000, 9500, 21500, 9500, 21500, 14500, 16000, 14500)

@@ -1,0 +1,158 @@
+[gd_scene load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://levels/level.gd" id="1_level"]
+[ext_resource type="PackedScene" path="res://terrain/grand_port.tscn" id="2_terrain"]
+[ext_resource type="Script" path="res://map/survey_cell.gd" id="3_cell_script"]
+[ext_resource type="Resource" path="res://levels/grand_port/cell_lion_mountain.tres" id="4_cell_lion"]
+[ext_resource type="Resource" path="res://levels/grand_port/cell_grand_port_bay.tres" id="5_cell_bay"]
+[ext_resource type="Resource" path="res://levels/grand_port/cell_mare_aux_songes.tres" id="6_cell_songes"]
+[ext_resource type="PackedScene" path="res://player/player.tscn" id="7_player"]
+[ext_resource type="Script" path="res://world/camp.gd" id="8_camp"]
+[ext_resource type="Script" path="res://world/survey_point.gd" id="9_survey"]
+[ext_resource type="PackedScene" path="res://creatures/dodo/dodo.tscn" id="10_dodo"]
+[ext_resource type="Script" path="res://sketching/sketchable.gd" id="11_sketchable"]
+[ext_resource type="Resource" path="res://levels/grand_port/lion_mountain.tres" id="12_lion"]
+[ext_resource type="Resource" path="res://levels/grand_port/mare_aux_songes.tres" id="13_songes"]
+[ext_resource type="Resource" path="res://levels/grand_port/ile_aux_aigrettes.tres" id="14_aigrettes"]
+[ext_resource type="Script" path="res://ui/hud.gd" id="15_hud"]
+[ext_resource type="Script" path="res://map/map_screen.gd" id="16_map"]
+[ext_resource type="Script" path="res://world/geo_anchor.gd" id="17_geo"]
+[ext_resource type="Script" path="res://world/forest_scatter.gd" id="18_forest"]
+[ext_resource type="Texture2D" path="res://terrain/masks/grand_port_water.png" id="19_water"]
+[ext_resource type="Texture2D" path="res://terrain/masks/grand_port_beach.png" id="20_beach"]
+[ext_resource type="Texture2D" path="res://terrain/masks/grand_port_cliff.png" id="21_cliff"]
+[ext_resource type="Texture2D" path="res://terrain/masks/grand_port_forest.png" id="22_forest_mask"]
+[ext_resource type="Shader" path="res://levels/sky_clouds.gdshader" id="23_sky"]
+
+[sub_resource type="ShaderMaterial" id="Sky_mat"]
+shader = ExtResource("23_sky")
+
+[sub_resource type="Sky" id="Sky_main"]
+sky_material = SubResource("Sky_mat")
+
+[sub_resource type="Environment" id="Env_main"]
+background_mode = 2
+sky = SubResource("Sky_main")
+ambient_light_source = 3
+ambient_light_energy = 0.9
+reflected_light_source = 2
+tonemap_mode = 4
+tonemap_white = 6.0
+ssao_enabled = true
+glow_enabled = true
+glow_intensity = 0.3
+glow_bloom = 0.05
+fog_enabled = true
+fog_light_color = Color(0.66, 0.78, 0.9, 1)
+fog_sun_scatter = 0.25
+fog_density = 0.00012
+fog_aerial_perspective = 0.75
+fog_sky_affect = 0.3
+adjustment_enabled = true
+adjustment_saturation = 1.12
+
+[node name="GrandPort" type="Node3D"]
+script = ExtResource("1_level")
+terrain_scene = ExtResource("2_terrain")
+map_pixel_size = 16.0
+survey_cells = Array[ExtResource("3_cell_script")]([ExtResource("4_cell_lion"), ExtResource("5_cell_bay"), ExtResource("6_cell_songes")])
+start_look_yaw_deg = 88.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_main")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-42, 125, 0)
+light_color = Color(1, 0.95, 0.85, 1)
+light_energy = 1.3
+shadow_enabled = true
+directional_shadow_max_distance = 300.0
+
+[node name="TerrainSlot" type="Node3D" parent="."]
+
+[node name="Forest" type="Node3D" parent="."]
+script = ExtResource("18_forest")
+water_mask = ExtResource("19_water")
+beach_mask = ExtResource("20_beach")
+cliff_mask = ExtResource("21_cliff")
+forest_mask = ExtResource("22_forest_mask")
+mask_bounds = Rect2(12288, 8192, 12288, 16384)
+clearing_radius = 55.0
+
+[node name="Player" parent="." groups=["snap_to_ground"] instance=ExtResource("7_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20432, 5, 12621)
+metadata/ground_offset = 0.3
+
+[node name="Camp" type="Node3D" parent="." groups=["snap_to_ground"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20400, 5, 12614)
+script = ExtResource("8_camp")
+id = &"grand_port_camp"
+name_key = "GP_CAMP_NAME"
+unlocked_at_start = true
+radius = 6.0
+
+[node name="SurveyPoint" type="Node3D" parent="." groups=["snap_to_ground"]]
+script = ExtResource("9_survey")
+id = &"lion_mountain_cairn"
+cell_ids = Array[StringName]([&"gp_lion_mountain"])
+radius = 5.0
+
+[node name="Geo" type="Node" parent="SurveyPoint"]
+script = ExtResource("17_geo")
+latitude = -20.36115
+longitude = 57.72528
+source_url = "https://www.openstreetmap.org/node/1006773314"
+
+[node name="Dodo" parent="." groups=["snap_to_ground"] instance=ExtResource("10_dodo")]
+zone_radius = 120.0
+
+[node name="Geo" type="Node" parent="Dodo"]
+script = ExtResource("17_geo")
+latitude = -20.447
+longitude = 57.696
+source_url = "https://en.wikipedia.org/wiki/Mare_aux_Songes"
+
+[node name="Landmarks" type="Node3D" parent="."]
+
+[node name="LionMountain" type="Node3D" parent="Landmarks" groups=["snap_to_ground"]]
+script = ExtResource("11_sketchable")
+entry = ExtResource("12_lion")
+max_distance = 3000.0
+metadata/ground_offset = 12.0
+
+[node name="Geo" type="Node" parent="Landmarks/LionMountain"]
+script = ExtResource("17_geo")
+latitude = -20.36115
+longitude = 57.72528
+source_url = "https://www.openstreetmap.org/node/1006773314"
+
+[node name="MareAuxSonges" type="Node3D" parent="Landmarks" groups=["snap_to_ground"]]
+script = ExtResource("11_sketchable")
+entry = ExtResource("13_songes")
+max_distance = 500.0
+metadata/ground_offset = 3.0
+
+[node name="Geo" type="Node" parent="Landmarks/MareAuxSonges"]
+script = ExtResource("17_geo")
+latitude = -20.447
+longitude = 57.696
+source_url = "https://en.wikipedia.org/wiki/Mare_aux_Songes"
+
+[node name="IleAuxAigrettes" type="Node3D" parent="Landmarks" groups=["snap_to_ground"]]
+script = ExtResource("11_sketchable")
+entry = ExtResource("14_aigrettes")
+max_distance = 2500.0
+metadata/ground_offset = 10.0
+
+[node name="Geo" type="Node" parent="Landmarks/IleAuxAigrettes"]
+script = ExtResource("17_geo")
+latitude = -20.4202
+longitude = 57.7332
+source_url = "https://www.openstreetmap.org/way/13453590"
+verified = true
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("15_hud")
+
+[node name="MapScreen" type="CanvasLayer" parent="."]
+script = ExtResource("16_map")

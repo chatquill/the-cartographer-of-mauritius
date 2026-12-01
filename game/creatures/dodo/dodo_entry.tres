@@ -12,4 +12,4 @@ status_key = "STATUS_EXTINCT"
 text_key = "DODO_PAGE"
 is_main = false
 source_url = "https://en.wikipedia.org/wiki/Dodo"
-verified = false
+verified = true

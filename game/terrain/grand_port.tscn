@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://terrain/terrain_slice.gd" id="1_e5ca8"]
+[ext_resource type="Terrain3DMaterial" path="res://terrain/grand_port_material.tres" id="2_wfiim"]
+[ext_resource type="Terrain3DAssets" path="res://terrain/grand_port_assets.tres" id="3_1fshf"]
+[ext_resource type="Material" path="res://terrain/water/sea_material.tres" id="4_ilt7f"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_yx2gg"]
+material = ExtResource("4_ilt7f")
+size = Vector2(28288, 32384)
+
+[node name="GrandPort" type="Node3D" unique_id=1116454814]
+script = ExtResource("1_e5ca8")
+map_bounds = Rect2(12288, 8192, 12288, 16384)
+
+[node name="Terrain3D" type="Terrain3D" parent="." unique_id=1676567406]
+data_directory = "res://terrain/data/grand_port"
+material = ExtResource("2_wfiim")
+assets = ExtResource("3_1fshf")
+vertex_spacing = 4.0
+displacement_sharpness = 0.5
+top_level = true
+metadata/_edit_lock_ = true
+
+[node name="Sea" type="MeshInstance3D" parent="." unique_id=1364557860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18432, 0, 16384)
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_yx2gg")

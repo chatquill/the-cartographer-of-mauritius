@@ -1,0 +1,56 @@
+[
+ {
+  "id": 0,
+  "name": "sand",
+  "asset": "coast_sand_01",
+  "albedo": "sand_albedo_height.png",
+  "normal": "sand_normal_rough.png",
+  "source": "https://polyhaven.com/a/coast_sand_01",
+  "license": "CC0"
+ },
+ {
+  "id": 1,
+  "name": "grass",
+  "asset": "sparse_grass",
+  "albedo": "grass_albedo_height.png",
+  "normal": "grass_normal_rough.png",
+  "source": "https://polyhaven.com/a/sparse_grass",
+  "license": "CC0"
+ },
+ {
+  "id": 2,
+  "name": "forest_floor",
+  "asset": "forest_ground_04",
+  "albedo": "forest_floor_albedo_height.png",
+  "normal": "forest_floor_normal_rough.png",
+  "source": "https://polyhaven.com/a/forest_ground_04",
+  "license": "CC0"
+ },
+ {
+  "id": 3,
+  "name": "rock",
+  "asset": "rock_face_03",
+  "albedo": "rock_albedo_height.png",
+  "normal": "rock_normal_rough.png",
+  "source": "https://polyhaven.com/a/rock_face_03",
+  "license": "CC0"
+ },
+ {
+  "id": 4,
+  "name": "mud",
+  "asset": "brown_mud_leaves_01",
+  "albedo": "mud_albedo_height.png",
+  "normal": "mud_normal_rough.png",
+  "source": "https://polyhaven.com/a/brown_mud_leaves_01",
+  "license": "CC0"
+ },
+ {
+  "id": 5,
+  "name": "river_stones",
+  "asset": "rocky_terrain_02",
+  "albedo": "river_stones_albedo_height.png",
+  "normal": "river_stones_normal_rough.png",
+  "source": "https://polyhaven.com/a/rocky_terrain_02",
+  "license": "CC0"
+ }
+]

@@ -1,0 +1,70 @@
+"""Unit tests for the parts of the pipeline that do not need downloads."""
+import sys
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+import config  # noqa: E402
+import control  # noqa: E402
+import grid  # noqa: E402
+
+
+def test_control_encoding_matches_terrain3d_layout():
+    v = control.encode(np.array([3]), np.array([1]), np.array([200]), np.array([True]))
+    assert int(v[0]) == (3 << 27) | (1 << 22) | (200 << 14) | (1 << 1)
+    base, overlay, blend = control.decode(v)
+    assert (int(base[0]), int(overlay[0]), int(blend[0])) == (3, 1, 200)
+
+
+def test_control_texture_ids_fit_five_bits():
+    assert all(0 <= tid < 32 for tid, _, _ in config.TEXTURES)
+
+
+def test_paint_uses_sand_for_sea_and_forest_for_flat_land():
+    h = np.zeros((8, 8), dtype=np.float32)
+    land = np.zeros((8, 8), dtype=bool)
+    land[:, 4:] = True
+    masks = {n: np.zeros((8, 8), dtype=bool) for n in config.MASK_NAMES}
+    masks["water"] = ~land
+    base, _, blend = control.decode(control.paint(h, land, masks))
+    assert (base[:, :4] == control.TEX["sand"]).all()
+    assert (base[:, 4:] == control.TEX["forest_floor"]).all()
+    assert (blend[:, 4:] == 0).all()
+
+
+def test_paint_puts_rock_on_cliffs_and_steep_slopes():
+    h = np.tile(np.arange(16, dtype=np.float32) * 8.0, (16, 1))  # 63 degree slope
+    land = np.ones_like(h, dtype=bool)
+    masks = {n: np.zeros_like(land) for n in config.MASK_NAMES}
+    base, overlay, blend = control.decode(control.paint(h, land, masks))
+    assert (overlay[2:-2, 2:-2] == control.TEX["rock"]).all()
+    assert (blend[2:-2, 2:-2] == 255).all()
+
+
+def test_sea_depth_is_negative_and_deepens_offshore():
+    d = np.array([0.0, 600.0, config.LAGOON_WIDTH, config.DEEP_AT, 10000.0])
+    depth = grid.sea_depth(d)
+    assert (depth < 0).all()
+    assert (np.diff(depth) <= 0).all()
+    assert depth[0] == pytest.approx(-config.SEA_SHORE_DEPTH)
+    assert depth[-1] == pytest.approx(-config.SEA_DEEP_DEPTH)
+
+
+def test_region_transform_puts_pixel_centres_on_vertices():
+    r = grid.Region(3, 2)
+    t = r.transform()
+    e, n = t @ (0.5, 0.5)  # centre of the top-left pixel
+    assert (e, n) == (config.ORIGIN_E + 3 * config.REGION_METRES,
+                      config.ORIGIN_N - 2 * config.REGION_METRES)
+
+
+def test_world_utm_round_trip():
+    assert grid.utm_to_world(*grid.world_to_utm(1234.5, -987.0)) == (1234.5, -987.0)
+
+
+def test_world_box_fits_terrain3d_limits():
+    (x0, x1), (z0, z1) = config.REGION_X_RANGE, config.REGION_Z_RANGE
+    assert -16 <= x0 and x1 <= 15 and -16 <= z0 and z1 <= 15

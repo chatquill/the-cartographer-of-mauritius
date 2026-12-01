@@ -1,0 +1,11 @@
+# Python 3.14. Install with run.ps1, or: python -m venv .venv; .venv\Scripts\pip install -r requirements.txt
+affine==3.0.1
+numpy==2.5.5
+pillow==13.0.0
+psutil==7.2.2
+pyproj==3.8.0
+pytest==9.2.0
+rasterio==1.5.2
+requests==2.34.2
+scipy==1.18.1
+shapely==2.2.0

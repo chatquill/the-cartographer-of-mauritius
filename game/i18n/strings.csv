@@ -1,0 +1,4 @@
+keys,en
+MAP_PROGRESS_MANY,"Map {percent}% — {regions} regions left"
+MAP_PROGRESS_ONE,"Map {percent}% — 1 region left"
+MAP_PROGRESS_DONE,"Map {percent}% — all regions surveyed"
